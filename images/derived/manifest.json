@@ -22361,6 +22361,66 @@
       }
     ]
   },
+  "images/govinda-2791-1.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "1e7ff55d",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-2791-1-400.jpg",
+        "webp": "images/derived/govinda-2791-1-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-2791-1-800.jpg",
+        "webp": "images/derived/govinda-2791-1-800.webp"
+      }
+    ]
+  },
+  "images/govinda-2791-2.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "9934a1ed",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-2791-2-400.jpg",
+        "webp": "images/derived/govinda-2791-2-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-2791-2-800.jpg",
+        "webp": "images/derived/govinda-2791-2-800.webp"
+      }
+    ]
+  },
+  "images/govinda-2791-3.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "c6ad2fb4",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-2791-3-400.jpg",
+        "webp": "images/derived/govinda-2791-3-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-2791-3-800.jpg",
+        "webp": "images/derived/govinda-2791-3-800.webp"
+      }
+    ]
+  },
   "images/govinda-2792-1.jpg": {
     "width": 900,
     "height": 1600,
@@ -37885,7 +37945,7 @@
     "width": 900,
     "height": 1600,
     "aspect": 0.5625,
-    "v": "a0c1a0fd",
+    "v": "bc850fc9",
     "variants": [
       {
         "w": 400,
@@ -45181,6 +45241,66 @@
       }
     ]
   },
+  "images/govinda-3933-1.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "a5b207f4",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-3933-1-400.jpg",
+        "webp": "images/derived/govinda-3933-1-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-3933-1-800.jpg",
+        "webp": "images/derived/govinda-3933-1-800.webp"
+      }
+    ]
+  },
+  "images/govinda-3933-2.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "8b1b7bc8",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-3933-2-400.jpg",
+        "webp": "images/derived/govinda-3933-2-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-3933-2-800.jpg",
+        "webp": "images/derived/govinda-3933-2-800.webp"
+      }
+    ]
+  },
+  "images/govinda-3933-3.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "672a7f57",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-3933-3-400.jpg",
+        "webp": "images/derived/govinda-3933-3-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-3933-3-800.jpg",
+        "webp": "images/derived/govinda-3933-3-800.webp"
+      }
+    ]
+  },
   "images/govinda-3934-1.jpg": {
     "width": 900,
     "height": 1600,
@@ -45258,6 +45378,206 @@
         "h": 1422,
         "jpg": "images/derived/govinda-3938-1-800.jpg",
         "webp": "images/derived/govinda-3938-1-800.webp"
+      }
+    ]
+  },
+  "images/govinda-3939-1.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "0e7dc7cd",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-3939-1-400.jpg",
+        "webp": "images/derived/govinda-3939-1-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-3939-1-800.jpg",
+        "webp": "images/derived/govinda-3939-1-800.webp"
+      }
+    ]
+  },
+  "images/govinda-3940-1.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "ca34df9c",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-3940-1-400.jpg",
+        "webp": "images/derived/govinda-3940-1-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-3940-1-800.jpg",
+        "webp": "images/derived/govinda-3940-1-800.webp"
+      }
+    ]
+  },
+  "images/govinda-3941-1.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "1707f220",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-3941-1-400.jpg",
+        "webp": "images/derived/govinda-3941-1-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-3941-1-800.jpg",
+        "webp": "images/derived/govinda-3941-1-800.webp"
+      }
+    ]
+  },
+  "images/govinda-3941-2.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "8a116a9a",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-3941-2-400.jpg",
+        "webp": "images/derived/govinda-3941-2-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-3941-2-800.jpg",
+        "webp": "images/derived/govinda-3941-2-800.webp"
+      }
+    ]
+  },
+  "images/govinda-3942-1.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "656127f0",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-3942-1-400.jpg",
+        "webp": "images/derived/govinda-3942-1-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-3942-1-800.jpg",
+        "webp": "images/derived/govinda-3942-1-800.webp"
+      }
+    ]
+  },
+  "images/govinda-3943-1.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "9f4c729e",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-3943-1-400.jpg",
+        "webp": "images/derived/govinda-3943-1-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-3943-1-800.jpg",
+        "webp": "images/derived/govinda-3943-1-800.webp"
+      }
+    ]
+  },
+  "images/govinda-3944-1.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "54c9f620",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-3944-1-400.jpg",
+        "webp": "images/derived/govinda-3944-1-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-3944-1-800.jpg",
+        "webp": "images/derived/govinda-3944-1-800.webp"
+      }
+    ]
+  },
+  "images/govinda-3945-1.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "c116d5e8",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-3945-1-400.jpg",
+        "webp": "images/derived/govinda-3945-1-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-3945-1-800.jpg",
+        "webp": "images/derived/govinda-3945-1-800.webp"
+      }
+    ]
+  },
+  "images/govinda-3946-1.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "1ba60512",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-3946-1-400.jpg",
+        "webp": "images/derived/govinda-3946-1-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-3946-1-800.jpg",
+        "webp": "images/derived/govinda-3946-1-800.webp"
+      }
+    ]
+  },
+  "images/govinda-3947-1.jpg": {
+    "width": 900,
+    "height": 1600,
+    "aspect": 0.5625,
+    "v": "b131674e",
+    "variants": [
+      {
+        "w": 400,
+        "h": 711,
+        "jpg": "images/derived/govinda-3947-1-400.jpg",
+        "webp": "images/derived/govinda-3947-1-400.webp"
+      },
+      {
+        "w": 800,
+        "h": 1422,
+        "jpg": "images/derived/govinda-3947-1-800.jpg",
+        "webp": "images/derived/govinda-3947-1-800.webp"
       }
     ]
   },

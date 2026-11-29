@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-11-28T06:17:37.708Z",
-  "count": 7776,
+  "generated": "2026-11-29T06:21:52.852Z",
+  "count": 7846,
   "entries": {
     "item.9313828257.title": {
       "text": "Háčkované kancelářské šaty",
@@ -33269,8 +33269,8 @@
       "src": "839d55dbdf0b"
     },
     "item.10965098226.title": {
-      "text": "Taška ve stylu retro karavanu | Vintage dodávka ze 70. let | Cestovní taška | Boho taška s hravým designem",
-      "src": "ec1580e32af5"
+      "text": "Taška ve stylu vintage karavanu | Retro hippie karavan ze 70. let | Cestovní taška | Boho taška s hravým designem",
+      "src": "9e4b71e25e25"
     },
     "item.10965098226.description": {
       "text": "Originální cestovní taška. \nProšívaná polyesterová tkanina. \nDíky potiskům připomíná klasický kempingový karavan a je doplněna motivy divokých květin a motýlů. \nRozměry: délka 20,4 palců, výška 12 palců, šířka 9 palců \nLehká, ale s velkou kapacitou. \nSkvělý dárek. Ideální na pikniky, krátké výlety, cesty autem, jako taška na plenky, na nákupy atd. \n\nDalší retro taška ve stylu hippie – https://www.vinted.cz/items/10794296799-stay-wild-retro-camper-van-weekender-bag-boho-hippie-travel-duffel-cottagecore-mushroom-sunset\n\nMám také bavlněné prošívané tašky na jogamatky – https://www.vinted.cz/items/10615882258-quilted-yoga-mat-bag-indian-cotton-yoga-bag-boho-ethnic-unique-handmade-yoga-kit\n\nProšívaná bavlněná taška – https://www.vinted.cz/items/10600140497-cotton-quilted-tote-bag-indian-boho-ethnic-bag\n\n#retro #camper #cestování #boho #vintage #hippie #netradiční #Vánoce #svátky #dárky #blackfriday #oldschool #klasika",
@@ -33344,10 +33344,6 @@
       "text": "161 kusů",
       "src": "488a18a9e046"
     },
-    "text.537b3274202c": {
-      "text": "Plakát formátu A3: Krišna Govinda",
-      "src": "537b3274202c"
-    },
     "text.70bde784e045": {
       "text": "1739 kusů na prodej · 176 prodáno",
       "src": "70bde784e045"
@@ -33355,6 +33351,278 @@
     "text.8f6c0135abc6": {
       "text": "Letní plážové šaty s výstřihem do V a na ramínka",
       "src": "8f6c0135abc6"
+    },
+    "text.30ac84f78214": {
+      "text": "Šaty z pleteniny s vintage bohémským potiskem | Retro móda ve stylu Y2K | Boho-hippie | teplé zimní vlněné šaty",
+      "src": "30ac84f78214"
+    },
+    "text.7dec16b495a2": {
+      "text": "Himalájské dědictví. Om v tradiční rituální lidové umělecké formě pocházející z Himalájí (oblast Kumaon v indickém státě Uttarakhand). Tradičně…",
+      "src": "7dec16b495a2"
+    },
+    "text.26e4c3322e60": {
+      "text": "Nepál set Náhrdelník, náušnice a náramek černé korálky",
+      "src": "26e4c3322e60",
+      "via": "govinda-cs"
+    },
+    "text.f43c4592fb5c": {
+      "text": "Nepál set Náhrdelník, náušnice a náramek lapis lazuli",
+      "src": "f43c4592fb5c",
+      "via": "govinda-cs"
+    },
+    "text.6c72a2a616dd": {
+      "text": "Nepál set Náhrdelník, náušnice, prsten a náramek zelené kameny",
+      "src": "6c72a2a616dd",
+      "via": "govinda-cs"
+    },
+    "text.60f6e77a7706": {
+      "text": "Nepál set Náušnice, prsten a náramek z tygřího oka",
+      "src": "60f6e77a7706",
+      "via": "govinda-cs"
+    },
+    "text.65574bb4f1aa": {
+      "text": "Nepál set náušnice, prsten a náramek z tygřího oka. Kameny i sestava šperků pochází z Nepálu.",
+      "src": "65574bb4f1aa",
+      "via": "govinda-cs"
+    },
+    "text.e47e4feb0eb5": {
+      "text": "Nepál set Náušnice a náramek z růženínu",
+      "src": "e47e4feb0eb5",
+      "via": "govinda-cs"
+    },
+    "text.d4032513eb9c": {
+      "text": "Nepál set náušnice a náramek z růženínu. Kameny i sestava šperků pochází z Nepálu.",
+      "src": "d4032513eb9c",
+      "via": "govinda-cs"
+    },
+    "text.6156e998c9bb": {
+      "text": "Nepál set Náušnice a náramek z měsíčního kamene",
+      "src": "6156e998c9bb",
+      "via": "govinda-cs"
+    },
+    "text.c796b8da8f3a": {
+      "text": "Nepál set náušnice a náramek z měsíčního kamene. Kameny i sestava šperků pochází z Nepálu.",
+      "src": "c796b8da8f3a",
+      "via": "govinda-cs"
+    },
+    "text.b0937a6e9129": {
+      "text": "Nepál set Náušnice a náramek s tyrkysem (2 typy)",
+      "src": "b0937a6e9129",
+      "via": "govinda-cs"
+    },
+    "text.0e6c04f77618": {
+      "text": "Nepál set Náušnice a náramek z tyrkysu",
+      "src": "0e6c04f77618",
+      "via": "govinda-cs"
+    },
+    "text.2bd1f0f15774": {
+      "text": "Nepál set náušnice a náramek z tyrkysu. Kameny i sestava šperků pochází z Nepálu.",
+      "src": "2bd1f0f15774",
+      "via": "govinda-cs"
+    },
+    "text.77166f7a5846": {
+      "text": "Med květový pastový 950 g",
+      "src": "77166f7a5846",
+      "via": "govinda-cs"
+    },
+    "text.43a53e0b756d": {
+      "text": "Med květový pastovaný od českého včelaře.",
+      "src": "43a53e0b756d",
+      "via": "govinda-cs"
+    },
+    "text.95a64d3173fa": {
+      "text": "Med medovicový 950 g",
+      "src": "95a64d3173fa",
+      "via": "govinda-cs"
+    },
+    "text.fe0ed7462418": {
+      "text": "Med květový 950 g",
+      "src": "fe0ed7462418",
+      "via": "govinda-cs"
+    },
+    "text.4b497091c6e2": {
+      "text": "36 kusů",
+      "src": "4b497091c6e2"
+    },
+    "text.f8211dea7a76": {
+      "text": "326 kusů",
+      "src": "f8211dea7a76"
+    },
+    "text.310bdfaf514d": {
+      "text": "Strana 1 z 41",
+      "src": "310bdfaf514d"
+    },
+    "text.a4e855914ca8": {
+      "text": "Strana 2 z 41",
+      "src": "a4e855914ca8"
+    },
+    "text.71563bee1398": {
+      "text": "Strana 3 z 41",
+      "src": "71563bee1398"
+    },
+    "text.4df0cb1d569a": {
+      "text": "Strana 4 z 41",
+      "src": "4df0cb1d569a"
+    },
+    "text.edec0fad9d36": {
+      "text": "Strana 5 z 41",
+      "src": "edec0fad9d36"
+    },
+    "text.f73da9019ed0": {
+      "text": "Strana 6 z 41",
+      "src": "f73da9019ed0"
+    },
+    "text.0be7ba80969d": {
+      "text": "Strana 7 z 41",
+      "src": "0be7ba80969d"
+    },
+    "text.52d61a70e43b": {
+      "text": "Strana 8 z 41",
+      "src": "52d61a70e43b"
+    },
+    "text.95d0fc7fd4b2": {
+      "text": "Strana 9 z 41",
+      "src": "95d0fc7fd4b2"
+    },
+    "text.2601bb5ca4e1": {
+      "text": "Strana 10 z 41",
+      "src": "2601bb5ca4e1"
+    },
+    "text.11363cff8290": {
+      "text": "Strana 11 z 41",
+      "src": "11363cff8290"
+    },
+    "text.290fe4700249": {
+      "text": "Strana 12 z 41",
+      "src": "290fe4700249"
+    },
+    "text.9a69ce1f98e9": {
+      "text": "Strana 13 z 41",
+      "src": "9a69ce1f98e9"
+    },
+    "text.1ed9aa89b6f4": {
+      "text": "Strana 14 z 41",
+      "src": "1ed9aa89b6f4"
+    },
+    "text.4a444966364a": {
+      "text": "Strana 15 z 41",
+      "src": "4a444966364a"
+    },
+    "text.1a4e0ae24ed4": {
+      "text": "Strana 16 z 41",
+      "src": "1a4e0ae24ed4"
+    },
+    "text.868947cf763f": {
+      "text": "Strana 17 z 41",
+      "src": "868947cf763f"
+    },
+    "text.bd23eb0217f3": {
+      "text": "Strana 18 z 41",
+      "src": "bd23eb0217f3"
+    },
+    "text.fd8ae231966a": {
+      "text": "Strana 19 z 41",
+      "src": "fd8ae231966a"
+    },
+    "text.0bc6b421a31e": {
+      "text": "Strana 20 z 41",
+      "src": "0bc6b421a31e"
+    },
+    "text.4d289bd8bd4a": {
+      "text": "Strana 21 z 41",
+      "src": "4d289bd8bd4a"
+    },
+    "text.cab17561011b": {
+      "text": "Strana 22 z 41",
+      "src": "cab17561011b"
+    },
+    "text.faa95b775fec": {
+      "text": "Strana 23 z 41",
+      "src": "faa95b775fec"
+    },
+    "text.8257becf3b54": {
+      "text": "Strana 24 z 41",
+      "src": "8257becf3b54"
+    },
+    "text.157bfec62bec": {
+      "text": "Strana 25 z 41",
+      "src": "157bfec62bec"
+    },
+    "text.42c5c1206962": {
+      "text": "Strana 26 z 41",
+      "src": "42c5c1206962"
+    },
+    "text.29a939a190dc": {
+      "text": "Strana 27 z 41",
+      "src": "29a939a190dc"
+    },
+    "text.ac6385ae7225": {
+      "text": "Strana 28 z 41",
+      "src": "ac6385ae7225"
+    },
+    "text.e9dc5baff3ba": {
+      "text": "Strana 29 z 41",
+      "src": "e9dc5baff3ba"
+    },
+    "text.5102d0bd8706": {
+      "text": "Strana 30 z 41",
+      "src": "5102d0bd8706"
+    },
+    "text.ab3b72d7ca0a": {
+      "text": "Strana 31 z 41",
+      "src": "ab3b72d7ca0a"
+    },
+    "text.89730a4845e0": {
+      "text": "Strana 32 z 41",
+      "src": "89730a4845e0"
+    },
+    "text.1e349e3dd3d3": {
+      "text": "Strana 33 z 41",
+      "src": "1e349e3dd3d3"
+    },
+    "text.8a4c7fb6d720": {
+      "text": "Strana 34 z 41",
+      "src": "8a4c7fb6d720"
+    },
+    "text.d6ab911f9383": {
+      "text": "Strana 35 z 41",
+      "src": "d6ab911f9383"
+    },
+    "text.6069f8b7f371": {
+      "text": "Strana 36 z 41",
+      "src": "6069f8b7f371"
+    },
+    "text.b1bb22c78fa4": {
+      "text": "Strana 37 z 41",
+      "src": "b1bb22c78fa4"
+    },
+    "text.a098ce39fd1c": {
+      "text": "Strana 38 z 41",
+      "src": "a098ce39fd1c"
+    },
+    "text.462d4852e6b7": {
+      "text": "Strana 39 z 41",
+      "src": "462d4852e6b7"
+    },
+    "text.722ab5f471b4": {
+      "text": "Strana 40 z 41",
+      "src": "722ab5f471b4"
+    },
+    "text.ca6c8d03f35f": {
+      "text": "Strana 41 z 41",
+      "src": "ca6c8d03f35f"
+    },
+    "text.537b3274202c": {
+      "text": "Plakát formátu A3: Krišna Govinda",
+      "src": "537b3274202c"
+    },
+    "text.475ce536c9cb": {
+      "text": "1750 kusů na prodej · 176 prodáno",
+      "src": "475ce536c9cb"
+    },
+    "text.702d856a92f9": {
+      "text": "28 Šríla Prabhupáda v knihovně.",
+      "src": "702d856a92f9"
     },
     "text.1052f2eb7249": {
       "text": "Plakát formátu A2: Krišna Govinda se vrací z lesa",
@@ -33364,17 +33632,45 @@
       "text": "Plakát formátu A3: Krišna Govinda se vrací z lesa",
       "src": "9c6d4a4d7c3d"
     },
-    "text.30ac84f78214": {
-      "text": "Šaty z pleteniny s vintage bohémským potiskem | Retro móda ve stylu Y2K | Boho-hippie | teplé zimní vlněné šaty",
-      "src": "30ac84f78214"
+    "text.42ef322b4d71": {
+      "text": "Šrímad Bhágavatam 10. zpěv \"Nejvyšší dobro\", 4. díl",
+      "src": "42ef322b4d71"
+    },
+    "text.4e0b9445b507": {
+      "text": "Šrímad Bhágavatam 10. zpěv \"Nejvyšší dobro\", 2. díl",
+      "src": "4e0b9445b507"
+    },
+    "text.d4f90edc95ed": {
+      "text": "Nakupujte indické oblečení, šperky a bytové doplňky v Evropě, strana 41",
+      "src": "d4f90edc95ed"
     },
     "text.95afd31227cc": {
-      "text": "Kršna Govinda, „pastýř“, se vrací z lesa ke svým rodičům, Jasódě a Nandovi Maharádžovi.",
+      "text": "Kršna Govinda, „pastýř“, se vrací z lesa ke svým rodičům, Jasódě a Nandovi Mahárádžovi.",
       "src": "95afd31227cc"
     },
-    "text.7dec16b495a2": {
-      "text": "Himalájské dědictví. Om v tradiční rituální lidové umělecké formě pocházející z Himalájí (oblast Kumaon v indickém státě Uttarakhand). Tradičně…",
-      "src": "7dec16b495a2"
+    "text.16852c38228b": {
+      "text": "Dílo *Šrímad Bhágavatam* od Šrí Šrímada A.C. Bhaktivedanta Swamiho Prabhupády vrcholí v desátém zpěvu, jehož čtvrtá část popisuje…",
+      "src": "16852c38228b"
+    },
+    "text.2d15a5e1223c": {
+      "text": "Sada z Nepálu, která se skládá z náhrdelníku, náušnic a náramku z černých korálků s vyřezávaným onyxem uprostřed náramku. Jak…",
+      "src": "2d15a5e1223c"
+    },
+    "text.be2c2f128e96": {
+      "text": "Nepálská sada složená z náhrdelníku, náušnic a náramku z kamenů lapis lazuli. Jak kameny, tak i tato sada šperků pocházejí z…",
+      "src": "be2c2f128e96"
+    },
+    "text.252ca7014ce2": {
+      "text": "Nepálská sada složená z náhrdelníku, náušnic, prstenu a náramku, vše vyrobené ze zelených kamenů. Jak kameny, tak i tato sada šperků pocházejí…",
+      "src": "252ca7014ce2"
+    },
+    "text.2df7c1edd185": {
+      "text": "Nepálská sada složená z náušnic a náramku s tyrkysy. Jak kameny, tak i šperková sada pocházejí z Nepálu. Vyberte si ze dvou variant,…",
+      "src": "2df7c1edd185"
+    },
+    "text.c24fe661d41c": {
+      "text": "Šrí Šrímad A.C. Bhaktivedanta Swami Prabhupáda. Druhý svazek 10. zpěvu popisuje mládí Pána Šrí Krišny, během něhož…",
+      "src": "c24fe661d41c"
     }
   }
 }
