@@ -10,9 +10,37 @@
     "  since    the date this string first appeared on the site",
     "  changed  the date its English last changed; equals `since` until it is edited"
   ],
-  "generated": "2026-11-30T06:18:27.821Z",
-  "count": 4699,
+  "generated": "2026-12-01T06:18:25.961Z",
+  "count": 4704,
   "entries": {
+    "item.11035584675.title": {
+      "text": "Wool Beanie and Gloves Gift For Her Set | Warm hat and gloves by Beverly Hills Polo Club",
+      "src": "34620f8a69a2",
+      "where": "item 11035584675 — title",
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
+    },
+    "item.11035584675.description": {
+      "text": "For women. Cream coloured set of a beanie cap and gloves from Beverly Hills Polo Club.\nMade with soft blend of wool.\nGreat gift set.\n\nFast shipping. I welcome you to my profile for more gift ideas of new items -\n\nCopper bottle and glass gift set - www.vinted.cz/items/10796332946-pure-copper-bottle-and-tumbler-ayurveda-gift-set-indian-healing-spiritual-100-copper\n\nBoho quilted cotton tote bag - www.vinted.cz/items/10600140497-cotton-quilted-tote-bag-indian-boho-ethnic-bag\n\nBillabong trousers - www.vinted.cz/items/11013154880-billabong-fleece-pants-warm-winter-trousers-winter-hiking-casual-warm-pants\n\nLong Suzani jacket - www.vinted.cz/items/10741164106-vintage-indian-kashmiri-coat-winter-coat-ethnic-jacket-unique-dark-academia-boho-winter-jacket\n\nRetro travel duffel - https://www.vinted.cz/items/10794296799-stay-wild-retro-camper-van-weekender-bag-boho-hippie-travel-duffel-cottagecore-mushroom-sunset\n\nUnique quilted cotton yoga mat bag - www.vinted.cz/items/10686079177-cotton-quilted-yoga-mat-bag-gym-bag-indian-handmade-yoga-bag-boho-bag\n\n#woollen #wool #giftbox",
+      "src": "2e462ba0d2ab",
+      "where": "item 11035584675 — description",
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
+    },
+    "attr.condition.new-with-tags": {
+      "text": "New with tags",
+      "src": "3f4d0f75317f",
+      "where": "condition — used across the shop",
+      "since": "",
+      "changed": ""
+    },
+    "attr.color.cream": {
+      "text": "Cream",
+      "src": "d5398ba40fe2",
+      "where": "color — used across the shop",
+      "since": "",
+      "changed": ""
+    },
     "item.11023971971.title": {
       "text": "Warm wool sweater | Winter knit jumper | Relaxed oversize fit sweater | Woollen sweater",
       "src": "dcc729ae158a",
@@ -27,37 +55,9 @@
       "since": "2026-11-30",
       "changed": "2026-11-30"
     },
-    "attr.condition.new-with-tags": {
-      "text": "New with tags",
-      "src": "3f4d0f75317f",
-      "where": "condition — used across the shop",
-      "since": "",
-      "changed": ""
-    },
     "attr.color.pink": {
       "text": "Pink",
       "src": "bd38ed773240",
-      "where": "color — used across the shop",
-      "since": "",
-      "changed": ""
-    },
-    "item.11023800420.title": {
-      "text": "Woollen Beanie and Gloves Gift Set | Warm winter cap and gloves set",
-      "src": "781a2edd96dc",
-      "where": "item 11023800420 — title",
-      "since": "2026-11-30",
-      "changed": "2026-11-30"
-    },
-    "item.11023800420.description": {
-      "text": "The women’s set from Beverly Hills Polo Club includes a hat and gloves. \nMade of a soft blend of wool. \nPerfect gift set. \n\nI ship immediately. I invite you to my profile for more gift ideas (new) - \nBoho quilted cotton tote bag - https://www.vinted.cz/items/10600140497-cotton-quilted-tote-bag-indian-boho-ethnic-bag\n\nBillabong trousers - https://www.vinted.cz/items/11013154880-billabong-fleece-pants-warm-winter-trousers-winter-hiking-casual-warm-pants\n\nQuilted camper van bag - https://www.vinted.cz/items/10965098226-vintage-camper-van-bag-retro-hippie-70s-van-travel-duffel-bag-boho-christmas-gift-bag\n\nLong Suzani Coat - https://www.vinted.cz/items/10741164106-vintage-indian-kashmiri-coat-winter-coat-ethnic-jacket-unique-dark-academia-boho-winter-jacket\n\nCopper bottle and glass set - https://www.vinted.cz/items/10796332946-pure-copper-bottle-and-tumbler-ayurveda-gift-set-indian-healing-spiritual-100-copper\n\nUnique quilted cotton yoga mat bag - https://www.vinted.cz/items/10686079177-cotton-quilted-yoga-mat-bag-gym-bag-indian-handmade-yoga-bag-boho-bag\n\n#woollen #wool #giftbox",
-      "src": "2dc605bd2255",
-      "where": "item 11023800420 — description",
-      "since": "2026-11-30",
-      "changed": "2026-11-30"
-    },
-    "attr.color.cream": {
-      "text": "Cream",
-      "src": "d5398ba40fe2",
       "where": "color — used across the shop",
       "since": "",
       "changed": ""
@@ -156,27 +156,6 @@
     "attr.color.navy": {
       "text": "Navy",
       "src": "fb2fc1b3b8cc",
-      "where": "color — used across the shop",
-      "since": "",
-      "changed": ""
-    },
-    "item.10965098226.title": {
-      "text": "Vintage Camper Van Bag | Retro Hippie 70s Van | Travel Duffel Bag | Boho Christmas gift bag",
-      "src": "01bca534c558",
-      "where": "item 10965098226 — title",
-      "since": "2026-11-26",
-      "changed": "2026-11-30"
-    },
-    "item.10965098226.description": {
-      "text": "Whimsical duffel bag. \nQuilted polyester fabric. \nPrints make it look like a classic camper van, along with prints of wildflowers and butterflies. \nSize 20.4 inches in length, 12 inches in height, 9 inches in width \nLightweight yet large capacity. \nGreat gift. Perfect for picnics, short travel, road trips, diaper bag, shopping trips etc. \n\nAnother retro hippie duffel - https://www.vinted.cz/items/10794296799-stay-wild-retro-camper-van-weekender-bag-boho-hippie-travel-duffel-cottagecore-mushroom-sunset\n\nI also have cotton quilted yoga mat bags - https://www.vinted.cz/items/10615882258-quilted-yoga-mat-bag-indian-cotton-yoga-bag-boho-ethnic-unique-handmade-yoga-kit\n\nQuilted cotton tote - https://www.vinted.cz/items/10600140497-cotton-quilted-tote-bag-indian-boho-ethnic-bag\n\n#retro #camper #travel #boho #vintage #hippie #whimsical #christmas #holidays #gifting #blackfriday #oldschool #classic",
-      "src": "4a3d51543638",
-      "where": "item 10965098226 — description",
-      "since": "2026-11-26",
-      "changed": "2026-11-26"
-    },
-    "attr.color.multicolour": {
-      "text": "Multicolour",
-      "src": "a95a6359e765",
       "where": "color — used across the shop",
       "since": "",
       "changed": ""
@@ -342,6 +321,13 @@
       "since": "2026-11-17",
       "changed": "2026-11-17"
     },
+    "attr.color.multicolour": {
+      "text": "Multicolour",
+      "src": "a95a6359e765",
+      "where": "color — used across the shop",
+      "since": "",
+      "changed": ""
+    },
     "item.10836497802.title": {
       "text": "Rustic Boho Ring with Jingle Balls | Chunky Y2K Grunge Silver Ring | Indie Vintage Jewellery",
       "src": "c27a7ea93428",
@@ -364,11 +350,11 @@
       "changed": ""
     },
     "item.10796332946.title": {
-      "text": "Pure Copper Bottle and Tumbler | Ayurveda Gift Set | Indian Healing Spiritual 100% Copper",
-      "src": "15d969872ac9",
+      "text": "Pure Copper Bottle and Tumbler | Ayurveda Gift Set | Indian Healing 100% copper bottle and glass",
+      "src": "888b04226d8d",
       "where": "item 10796332946 — title",
       "since": "2026-11-14",
-      "changed": "2026-11-14"
+      "changed": "2026-12-01"
     },
     "item.10796332946.description": {
       "text": "1 bottle and 1 glass made from 100% pure copper handcrafted by skilled artisans in India, Almora, Himalayas (see print on bottle). \nThe Copper Gift Set is a premium, thoughtful gift, supports natural living, and quality craftsmanship. \nCopper ions remove harmful bacteria and viruses, offering crisp fresh water. \nIn ancient ayurveda, copper supports balancing of energies in the body. \nIdeally, store water overnight in the bottle and drink from glass in the morning. \nClean with lemon and water to remove built up patina over time. \nDurable and eco-friendly alternative to plastic products.\nDon’t store acidic beverages.\nDon’t use hot or boiling water.\nDon’t place in the dishwasher.\nDon’t use abrasive scrubbers or harsh chemicals.\n\nI also have a magnetic copper jewellery set of bracelet and ring - https://www.vinted.cz/items/10775609402-magnetic-copper-bracelet-and-ring-indian-ayurveda-copper-healing-jewellery\n\nAnd I have a bedside copper jar with a tumbler - https://www.vinted.cz/items/10522603322-pure-hammered-copper-bedside-water-bottle-with-tumbler-lid-ayurveda-copper-bottle-with-glass-lid\n\n#copper #hindu #ayurveda #india #gift #handmade #authentic #spiritual #healing #home #natural #mindful #yoga #ecofriendly #sustainable",
@@ -5004,12 +4990,12 @@
       "since": "2026-11-30",
       "changed": "2026-11-30"
     },
-    "text.5d77c0f0c554": {
-      "text": "499 pieces",
-      "src": "5d77c0f0c554",
+    "text.4de618990339": {
+      "text": "500 pieces",
+      "src": "4de618990339",
       "where": "page text — first seen on index.html",
-      "since": "2026-11-30",
-      "changed": "2026-11-30"
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
     },
     "text.7f80a29b8b31": {
       "text": "kurtas · sarees · sets",
@@ -5193,12 +5179,12 @@
       "since": "",
       "changed": ""
     },
-    "text.fc4a0d5248e7": {
-      "text": "1752 pieces for sale · 178 sold",
-      "src": "fc4a0d5248e7",
+    "text.78461c3c56c0": {
+      "text": "1751 pieces for sale · 180 sold",
+      "src": "78461c3c56c0",
       "where": "page text — first seen on index.html",
-      "since": "2026-11-30",
-      "changed": "2026-11-30"
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
     },
     "text.f46ea5ea90b2": {
       "text": "Open the wardrobe →",
@@ -7209,23 +7195,23 @@
       "since": "2026-08-28",
       "changed": "2026-08-28"
     },
-    "text.fea856223973": {
-      "text": "10 people have saved this on Vinted",
-      "src": "fea856223973",
+    "text.a6ee34c2fe9c": {
+      "text": "88 people have saved this on Vinted",
+      "src": "a6ee34c2fe9c",
       "where": "page text — first seen on wardrobe.html",
-      "since": "",
-      "changed": ""
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
     },
-    "text.b441aa807047": {
-      "text": "Hot pink colour and soft warm wool blend fabric sweater. Size label says M but fits L to XL as well thanks to stretchy oversize fit. Armpit to…",
-      "src": "b441aa807047",
+    "text.204102f56716": {
+      "text": "For women. Cream coloured set of a beanie cap and gloves from Beverly Hills Polo Club. Made with soft blend of wool. Great gift set. Fast shipping.…",
+      "src": "204102f56716",
       "where": "page text — first seen on wardrobe.html",
-      "since": "2026-11-30",
-      "changed": "2026-11-30"
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
     },
-    "text.7a927da33390": {
-      "text": "New with tags · Pink · M",
-      "src": "7a927da33390",
+    "text.eeeb49f03ce7": {
+      "text": "New with tags · Cream · One size",
+      "src": "eeeb49f03ce7",
       "where": "page text — first seen on wardrobe.html",
       "since": "2026-11-30",
       "changed": "2026-11-30"
@@ -7244,30 +7230,30 @@
       "since": "",
       "changed": ""
     },
-    "text.44d21be6c9ef": {
-      "text": "95 people have saved this on Vinted",
-      "src": "44d21be6c9ef",
+    "text.fb5938a595ff": {
+      "text": "23 people have saved this on Vinted",
+      "src": "fb5938a595ff",
       "where": "page text — first seen on wardrobe.html",
-      "since": "2026-11-12",
-      "changed": "2026-11-12"
+      "since": "2026-11-01",
+      "changed": "2026-11-01"
     },
-    "text.997145c82e1c": {
-      "text": "The women’s set from Beverly Hills Polo Club includes a hat and gloves. Made of a soft blend of wool. Perfect gift set. I ship immediately. I invite…",
-      "src": "997145c82e1c",
-      "where": "page text — first seen on wardrobe.html",
-      "since": "2026-11-30",
-      "changed": "2026-11-30"
-    },
-    "text.eeeb49f03ce7": {
-      "text": "New with tags · Cream · One size",
-      "src": "eeeb49f03ce7",
+    "text.b441aa807047": {
+      "text": "Hot pink colour and soft warm wool blend fabric sweater. Size label says M but fits L to XL as well thanks to stretchy oversize fit. Armpit to…",
+      "src": "b441aa807047",
       "where": "page text — first seen on wardrobe.html",
       "since": "2026-11-30",
       "changed": "2026-11-30"
     },
-    "text.afd99cda0a21": {
-      "text": "5 people have saved this on Vinted",
-      "src": "afd99cda0a21",
+    "text.7a927da33390": {
+      "text": "New with tags · Pink · M",
+      "src": "7a927da33390",
+      "where": "page text — first seen on wardrobe.html",
+      "since": "2026-11-30",
+      "changed": "2026-11-30"
+    },
+    "text.fea856223973": {
+      "text": "10 people have saved this on Vinted",
+      "src": "fea856223973",
       "where": "page text — first seen on wardrobe.html",
       "since": "",
       "changed": ""
@@ -7286,12 +7272,12 @@
       "since": "2026-11-30",
       "changed": "2026-11-30"
     },
-    "text.d9239828b2de": {
-      "text": "20 people have saved this on Vinted",
-      "src": "d9239828b2de",
+    "text.5eec6b71b8e5": {
+      "text": "27 people have saved this on Vinted",
+      "src": "5eec6b71b8e5",
       "where": "page text — first seen on wardrobe.html",
-      "since": "2026-09-30",
-      "changed": "2026-09-30"
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
     },
     "text.1dd3988f5570": {
       "text": "100% wool. Blending retro college style with authentic pro-cycling heritage. Late-2000s / Y2K athletic varsity aesthetic featuring a two-tone light…",
@@ -7475,13 +7461,6 @@
       "since": "2026-09-17",
       "changed": "2026-09-17"
     },
-    "text.fb5938a595ff": {
-      "text": "23 people have saved this on Vinted",
-      "src": "fb5938a595ff",
-      "where": "page text — first seen on wardrobe.html",
-      "since": "2026-11-01",
-      "changed": "2026-11-01"
-    },
     "text.c80ac46e6ac2": {
       "text": "Made in India. Vintage floral ceramic tiles wall hook up with 3 rounded hooks. Rich cobalt blue and golden yellow detailing. Vintage-inspired black…",
       "src": "c80ac46e6ac2",
@@ -7496,27 +7475,6 @@
       "since": "2026-11-27",
       "changed": "2026-11-27"
     },
-    "text.c8fc0302bce9": {
-      "text": "64 people have saved this on Vinted",
-      "src": "c8fc0302bce9",
-      "where": "page text — first seen on wardrobe.html",
-      "since": "2026-10-22",
-      "changed": "2026-10-22"
-    },
-    "text.9f31b77fc204": {
-      "text": "Whimsical duffel bag. Quilted polyester fabric. Prints make it look like a classic camper van, along with prints of wildflowers and butterflies.…",
-      "src": "9f31b77fc204",
-      "where": "page text — first seen on wardrobe.html",
-      "since": "2026-11-26",
-      "changed": "2026-11-26"
-    },
-    "text.84a1642387bf": {
-      "text": "New without tags · Multicolour",
-      "src": "84a1642387bf",
-      "where": "page text — first seen on wardrobe.html",
-      "since": "",
-      "changed": ""
-    },
     "text.839d55dbdf0b": {
       "text": "Set of three handwoven bamboo storage baskets. The first and third photos are illustrated use cases. Traditional Indian craftsmanship. Each basket…",
       "src": "839d55dbdf0b",
@@ -7530,6 +7488,13 @@
       "where": "page text — first seen on wardrobe.html",
       "since": "2026-11-25",
       "changed": "2026-11-25"
+    },
+    "text.d47f70e3ba7a": {
+      "text": "6 people have saved this on Vinted",
+      "src": "d47f70e3ba7a",
+      "where": "page text — first seen on wardrobe.html",
+      "since": "",
+      "changed": ""
     },
     "text.8ffb4fc2db93": {
       "text": "Flowy, long scarf with handprinted Om 🕉️, spiritual symbols and Om Namah Shivay. Made from super soft fabric, Rayon. Unisex. I have 3 other colours…",
@@ -7706,12 +7671,12 @@
       "since": "2026-11-22",
       "changed": "2026-11-22"
     },
-    "text.1580775213e8": {
-      "text": "14 people have saved this on Vinted",
-      "src": "1580775213e8",
+    "text.008ec7ed40fb": {
+      "text": "15 people have saved this on Vinted",
+      "src": "008ec7ed40fb",
       "where": "page text — first seen on wardrobe.html",
-      "since": "",
-      "changed": ""
+      "since": "2026-08-26",
+      "changed": "2026-08-26"
     },
     "text.85ba36a07b11": {
       "text": "2-in-1 pure copper bottle with lid that functions as a glass. It is for bedside tables, office desks (not for carrying but for placing on tables.…",
@@ -7748,12 +7713,12 @@
       "since": "2026-11-20",
       "changed": "2026-11-20"
     },
-    "text.49e52eb1d879": {
-      "text": "28 people have saved this on Vinted",
-      "src": "49e52eb1d879",
+    "text.eb24e095f164": {
+      "text": "31 people have saved this on Vinted",
+      "src": "eb24e095f164",
       "where": "page text — first seen on wardrobe.html",
-      "since": "2026-11-29",
-      "changed": "2026-11-29"
+      "since": "2026-09-19",
+      "changed": "2026-09-19"
     },
     "text.769b98d861ad": {
       "text": "Elevate yoga, Pilates or gym sessions with with Quilted Cotton Yoga Mat Bag, handcrafted in India by skilled artisans. Featuring floral and paisley…",
@@ -7762,12 +7727,12 @@
       "since": "2026-11-17",
       "changed": "2026-11-17"
     },
-    "text.008ec7ed40fb": {
-      "text": "15 people have saved this on Vinted",
-      "src": "008ec7ed40fb",
+    "text.84a1642387bf": {
+      "text": "New without tags · Multicolour",
+      "src": "84a1642387bf",
       "where": "page text — first seen on wardrobe.html",
-      "since": "2026-08-26",
-      "changed": "2026-08-26"
+      "since": "",
+      "changed": ""
     },
     "text.26bd4243b5ac": {
       "text": "Boho, maximalist, vintage-inspired ring. Texture meets movement 🪩 Has lovely features of wide textured band with 4 dangling polished ball charms…",
@@ -7916,12 +7881,12 @@
       "since": "2026-11-15",
       "changed": "2026-11-15"
     },
-    "text.ce049cc90b04": {
-      "text": "110 people have saved this on Vinted",
-      "src": "ce049cc90b04",
+    "text.14ad415c95ea": {
+      "text": "113 people have saved this on Vinted",
+      "src": "14ad415c95ea",
       "where": "page text — first seen on wardrobe.html",
-      "since": "2026-11-29",
-      "changed": "2026-11-29"
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
     },
     "text.ab5c416f0192": {
       "text": "1 bottle and 1 glass made from 100% pure copper handcrafted by skilled artisans in India, Almora, Himalayas (see print on bottle). The Copper Gift…",
@@ -7937,12 +7902,12 @@
       "since": "2026-11-14",
       "changed": "2026-11-14"
     },
-    "text.c200aa4ec86c": {
-      "text": "37 people have saved this on Vinted",
-      "src": "c200aa4ec86c",
+    "text.40abbd38e579": {
+      "text": "38 people have saved this on Vinted",
+      "src": "40abbd38e579",
       "where": "page text — first seen on wardrobe.html",
-      "since": "2026-11-09",
-      "changed": "2026-11-09"
+      "since": "2026-10-17",
+      "changed": "2026-10-17"
     },
     "text.bf57e32ecfc9": {
       "text": "Free-spirited style with “Stay Wild” Retro Camper Van Duffel Bag. Super soft cotton and polyester blend fabric. Nostalgic 70s hippie vibes with cosy…",
@@ -7951,12 +7916,12 @@
       "since": "2026-11-14",
       "changed": "2026-11-14"
     },
-    "text.e2e582bd73c4": {
-      "text": "82 people have saved this on Vinted",
-      "src": "e2e582bd73c4",
+    "text.0e43bc0666d9": {
+      "text": "85 people have saved this on Vinted",
+      "src": "0e43bc0666d9",
       "where": "page text — first seen on wardrobe.html",
-      "since": "2026-11-30",
-      "changed": "2026-11-30"
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
     },
     "text.b581911a7388": {
       "text": "Hammered copper bracelet and ring set with magnets. Adjustable bracelet. Unisex design. In ancient ayurveda, copper helps in healing by balancing…",
@@ -7964,6 +7929,20 @@
       "where": "page text — first seen on wardrobe.html",
       "since": "2026-11-13",
       "changed": "2026-11-13"
+    },
+    "text.2971862d4fbe": {
+      "text": "11 people have saved this on Vinted",
+      "src": "2971862d4fbe",
+      "where": "page text — first seen on wardrobe.html",
+      "since": "2026-09-05",
+      "changed": "2026-09-05"
+    },
+    "text.f0c66d57facf": {
+      "text": "Bought in Japan. One of a kind manga interpretation of Franz Kafka, graphic novel in English, paperback, 176 pages. Nine Kafka stories including The…",
+      "src": "f0c66d57facf",
+      "where": "page text — first seen on wardrobe.html",
+      "since": "2026-11-12",
+      "changed": "2026-11-12"
     },
     "text.1f830fdb0960": {
       "text": "reviews on Vinted",
@@ -8111,20 +8090,6 @@
       "where": "page text — first seen on wardrobe/10.html",
       "since": "2026-08-27",
       "changed": "2026-08-27"
-    },
-    "text.2edffcc38242": {
-      "text": "Peacock Keyring with a Colourful Wing, 3 types",
-      "src": "2edffcc38242",
-      "where": "page text — first seen on wardrobe/10.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.488a78e19a7d": {
-      "text": "Peacock keyring with a coloured wing, available in three versions to choose from based on the wing colour – red, pink and yellow.",
-      "src": "488a78e19a7d",
-      "where": "page text — first seen on wardrobe/10.html",
-      "since": "",
-      "changed": ""
     },
     "text.e88278ef3060": {
       "text": "Peacock Keyring with a coloured eye, 3 types",
@@ -8637,6 +8602,13 @@
       "since": "",
       "changed": ""
     },
+    "text.284fe089cff9": {
+      "text": "Picture of Prabhupada, 18.5 x 13 cm",
+      "src": "284fe089cff9",
+      "where": "page text — first seen on wardrobe/10.html",
+      "since": "",
+      "changed": ""
+    },
     "text.435567b14289": {
       "text": "← Previous",
       "src": "435567b14289",
@@ -8657,13 +8629,6 @@
       "where": "page text — first seen on wardrobe/11.html",
       "since": "2026-08-27",
       "changed": "2026-08-27"
-    },
-    "text.284fe089cff9": {
-      "text": "Picture of Prabhupada, 18.5 x 13 cm",
-      "src": "284fe089cff9",
-      "where": "page text — first seen on wardrobe/11.html",
-      "since": "",
-      "changed": ""
     },
     "text.7debb7512a2c": {
       "text": "Damodar picture, 18.5 x 13 cm",
@@ -9190,6 +9155,20 @@
       "since": "",
       "changed": ""
     },
+    "text.1307e40f4724": {
+      "text": "Bindi, size 7, pink/green",
+      "src": "1307e40f4724",
+      "where": "page text — first seen on wardrobe/11.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.d7bf46b54cff": {
+      "text": "Stick-on bindi; can be reused. Available in two colours.",
+      "src": "d7bf46b54cff",
+      "where": "page text — first seen on wardrobe/11.html",
+      "since": "",
+      "changed": ""
+    },
     "text.11363cff8290": {
       "text": "Page 11 of 41",
       "src": "11363cff8290",
@@ -9203,20 +9182,6 @@
       "where": "page text — first seen on wardrobe/12.html",
       "since": "2026-08-27",
       "changed": "2026-08-27"
-    },
-    "text.1307e40f4724": {
-      "text": "Bindi, size 7, pink/green",
-      "src": "1307e40f4724",
-      "where": "page text — first seen on wardrobe/12.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.d7bf46b54cff": {
-      "text": "Stick-on bindi; can be reused. Available in two colours.",
-      "src": "d7bf46b54cff",
-      "where": "page text — first seen on wardrobe/12.html",
-      "since": "",
-      "changed": ""
     },
     "text.06f86ff4c2d8": {
       "text": "Bindi, size 5, black",
@@ -9638,6 +9603,20 @@
       "since": "",
       "changed": ""
     },
+    "text.e65cfd8141f9": {
+      "text": "Turtle Ring 7",
+      "src": "e65cfd8141f9",
+      "where": "page text — first seen on wardrobe/12.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.3319010a9dd4": {
+      "text": "A lovely gift or ornament. The tortoise is a symbol of wisdom and longevity.",
+      "src": "3319010a9dd4",
+      "where": "page text — first seen on wardrobe/12.html",
+      "since": "",
+      "changed": ""
+    },
     "text.290fe4700249": {
       "text": "Page 12 of 41",
       "src": "290fe4700249",
@@ -9651,20 +9630,6 @@
       "where": "page text — first seen on wardrobe/13.html",
       "since": "2026-08-27",
       "changed": "2026-08-27"
-    },
-    "text.e65cfd8141f9": {
-      "text": "Turtle Ring 7",
-      "src": "e65cfd8141f9",
-      "where": "page text — first seen on wardrobe/13.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.3319010a9dd4": {
-      "text": "A lovely gift or ornament. The tortoise is a symbol of wisdom and longevity.",
-      "src": "3319010a9dd4",
-      "where": "page text — first seen on wardrobe/13.html",
-      "since": "",
-      "changed": ""
     },
     "text.98ab175ef330": {
       "text": "Turtle Ring 6",
@@ -10156,6 +10121,20 @@
       "since": "",
       "changed": ""
     },
+    "text.e692bcd932a5": {
+      "text": "Small Jagannath, Baladev and Subhadra sticker",
+      "src": "e692bcd932a5",
+      "where": "page text — first seen on wardrobe/13.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.2166f928c38a": {
+      "text": "Nálepka Jagannáth, Baladév and Subhadra.",
+      "src": "2166f928c38a",
+      "where": "page text — first seen on wardrobe/13.html",
+      "since": "",
+      "changed": ""
+    },
     "text.9a69ce1f98e9": {
       "text": "Page 13 of 41",
       "src": "9a69ce1f98e9",
@@ -10169,20 +10148,6 @@
       "where": "page text — first seen on wardrobe/14.html",
       "since": "2026-08-27",
       "changed": "2026-08-27"
-    },
-    "text.e692bcd932a5": {
-      "text": "Small Jagannath, Baladev and Subhadra sticker",
-      "src": "e692bcd932a5",
-      "where": "page text — first seen on wardrobe/14.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.2166f928c38a": {
-      "text": "Nálepka Jagannáth, Baladév and Subhadra.",
-      "src": "2166f928c38a",
-      "where": "page text — first seen on wardrobe/14.html",
-      "since": "",
-      "changed": ""
     },
     "text.1f8b635f7192": {
       "text": "Crystal prayer bead pouch counter",
@@ -10709,6 +10674,13 @@
       "since": "",
       "changed": ""
     },
+    "text.16f7b65ee515": {
+      "text": "Herbal Incense Sticks – Large Pack",
+      "src": "16f7b65ee515",
+      "where": "page text — first seen on wardrobe/14.html",
+      "since": "",
+      "changed": ""
+    },
     "text.1ed9aa89b6f4": {
       "text": "Page 14 of 41",
       "src": "1ed9aa89b6f4",
@@ -10722,13 +10694,6 @@
       "where": "page text — first seen on wardrobe/15.html",
       "since": "2026-08-27",
       "changed": "2026-08-27"
-    },
-    "text.16f7b65ee515": {
-      "text": "Herbal Incense Sticks – Large Pack",
-      "src": "16f7b65ee515",
-      "where": "page text — first seen on wardrobe/15.html",
-      "since": "",
-      "changed": ""
     },
     "text.420087672122": {
       "text": "Everest Incense Sticks – Large Pack",
@@ -11262,6 +11227,13 @@
       "since": "",
       "changed": ""
     },
+    "text.5ebdc4fecb38": {
+      "text": "Bindi, size 9, burgundy",
+      "src": "5ebdc4fecb38",
+      "where": "page text — first seen on wardrobe/15.html",
+      "since": "",
+      "changed": ""
+    },
     "text.4a444966364a": {
       "text": "Page 15 of 41",
       "src": "4a444966364a",
@@ -11275,13 +11247,6 @@
       "where": "page text — first seen on wardrobe/16.html",
       "since": "2026-08-27",
       "changed": "2026-08-27"
-    },
-    "text.5ebdc4fecb38": {
-      "text": "Bindi, size 9, burgundy",
-      "src": "5ebdc4fecb38",
-      "where": "page text — first seen on wardrobe/16.html",
-      "since": "",
-      "changed": ""
     },
     "text.9ac087bc2d3f": {
       "text": "Bindi, size 11, red",
@@ -11885,6 +11850,20 @@
       "since": "",
       "changed": ""
     },
+    "text.b38c140fdfce": {
+      "text": "Japa pouch featuring Jagannath, Baladev and Subhadra, embroidered",
+      "src": "b38c140fdfce",
+      "where": "page text — first seen on wardrobe/16.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.0a25c2e00ebf": {
+      "text": "A cotton japa bag for a rosary. It has a zipped pocket. Embroidered on both sides: Jagannath on the front and the Maha Mantra on the back.",
+      "src": "0a25c2e00ebf",
+      "where": "page text — first seen on wardrobe/16.html",
+      "since": "",
+      "changed": ""
+    },
     "text.1a4e0ae24ed4": {
       "text": "Page 16 of 41",
       "src": "1a4e0ae24ed4",
@@ -11898,20 +11877,6 @@
       "where": "page text — first seen on wardrobe/17.html",
       "since": "2026-08-27",
       "changed": "2026-08-27"
-    },
-    "text.b38c140fdfce": {
-      "text": "Japa pouch featuring Jagannath, Baladev and Subhadra, embroidered",
-      "src": "b38c140fdfce",
-      "where": "page text — first seen on wardrobe/17.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.0a25c2e00ebf": {
-      "text": "A cotton japa bag for a rosary. It has a zipped pocket. Embroidered on both sides: Jagannath on the front and the Maha Mantra on the back.",
-      "src": "0a25c2e00ebf",
-      "where": "page text — first seen on wardrobe/17.html",
-      "since": "",
-      "changed": ""
     },
     "text.200a192103fe": {
       "text": "Liquid turmeric 7 g",
@@ -12466,6 +12431,20 @@
       "since": "",
       "changed": ""
     },
+    "text.47bad8a1f9b0": {
+      "text": "Floral-patterned shawl, 20% wool, brown/green",
+      "src": "47bad8a1f9b0",
+      "where": "page text — first seen on wardrobe/17.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.0b27da14accb": {
+      "text": "A delicate shawl for any occasion. It will liven up your outfit. Made from a comfortable blend of 20% wool and 80% viscose.",
+      "src": "0b27da14accb",
+      "where": "page text — first seen on wardrobe/17.html",
+      "since": "",
+      "changed": ""
+    },
     "text.868947cf763f": {
       "text": "Page 17 of 41",
       "src": "868947cf763f",
@@ -12479,20 +12458,6 @@
       "where": "page text — first seen on wardrobe/18.html",
       "since": "2026-09-02",
       "changed": "2026-09-02"
-    },
-    "text.47bad8a1f9b0": {
-      "text": "Floral-patterned shawl, 20% wool, brown/green",
-      "src": "47bad8a1f9b0",
-      "where": "page text — first seen on wardrobe/18.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.0b27da14accb": {
-      "text": "A delicate shawl for any occasion. It will liven up your outfit. Made from a comfortable blend of 20% wool and 80% viscose.",
-      "src": "0b27da14accb",
-      "where": "page text — first seen on wardrobe/18.html",
-      "since": "",
-      "changed": ""
     },
     "text.fc965ed3e5f3": {
       "text": "Bead holders with 4 coloured beads",
@@ -12977,6 +12942,20 @@
       "since": "",
       "changed": ""
     },
+    "text.ac559ee0dd64": {
+      "text": "Bhagavad-gítá Zoals Ze Is - Softbound (Duch Edition)",
+      "src": "ac559ee0dd64",
+      "where": "page text — first seen on wardrobe/18.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.ade88547c3c2": {
+      "text": "This is the softbound edition of the Bhagavad-Gita As It Is in Dutch language. The sacred conversation of Krishna with Arjuna on the battlefield of...",
+      "src": "ade88547c3c2",
+      "where": "page text — first seen on wardrobe/18.html",
+      "since": "",
+      "changed": ""
+    },
     "text.bd23eb0217f3": {
       "text": "Page 18 of 41",
       "src": "bd23eb0217f3",
@@ -12990,20 +12969,6 @@
       "where": "page text — first seen on wardrobe/19.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.ac559ee0dd64": {
-      "text": "Bhagavad-gítá Zoals Ze Is - Softbound (Duch Edition)",
-      "src": "ac559ee0dd64",
-      "where": "page text — first seen on wardrobe/19.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.ade88547c3c2": {
-      "text": "This is the softbound edition of the Bhagavad-Gita As It Is in Dutch language. The sacred conversation of Krishna with Arjuna on the battlefield of...",
-      "src": "ade88547c3c2",
-      "where": "page text — first seen on wardrobe/19.html",
-      "since": "",
-      "changed": ""
     },
     "text.7ca866b347a4": {
       "text": "ŚRĪ ĪŚOPANIṢAD (German Edition)",
@@ -13460,6 +13425,20 @@
       "since": "",
       "changed": ""
     },
+    "text.851f61c6adf1": {
+      "text": "12 cm teaspoon, 6 types",
+      "src": "851f61c6adf1",
+      "where": "page text — first seen on wardrobe/19.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.f9551393cdaf": {
+      "text": "A stainless steel spoon suitable not only for communion sets. Choose from 6 different types, depending on the handle decoration.",
+      "src": "f9551393cdaf",
+      "where": "page text — first seen on wardrobe/19.html",
+      "since": "",
+      "changed": ""
+    },
     "text.fd8ae231966a": {
       "text": "Page 19 of 41",
       "src": "fd8ae231966a",
@@ -13474,19 +13453,12 @@
       "since": "2026-08-27",
       "changed": "2026-08-27"
     },
-    "text.2971862d4fbe": {
-      "text": "11 people have saved this on Vinted",
-      "src": "2971862d4fbe",
+    "text.ccccc0b9f647": {
+      "text": "8 people have saved this on Vinted",
+      "src": "ccccc0b9f647",
       "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-09-05",
-      "changed": "2026-09-05"
-    },
-    "text.f0c66d57facf": {
-      "text": "Bought in Japan. One of a kind manga interpretation of Franz Kafka, graphic novel in English, paperback, 176 pages. Nine Kafka stories including The…",
-      "src": "f0c66d57facf",
-      "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-11-12",
-      "changed": "2026-11-12"
+      "since": "",
+      "changed": ""
     },
     "text.2b43bdd15206": {
       "text": "Vintage indian coat jacket made by traditional skilled artisans. Made in Kashmir, India. Raw silk as base in magenta pink. Dense, intricate Aari…",
@@ -13516,12 +13488,12 @@
       "since": "",
       "changed": ""
     },
-    "text.5e0b85f87a6f": {
-      "text": "136 people have saved this on Vinted",
-      "src": "5e0b85f87a6f",
+    "text.a6a491ed94b8": {
+      "text": "139 people have saved this on Vinted",
+      "src": "a6a491ed94b8",
       "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-11-30",
-      "changed": "2026-11-30"
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
     },
     "text.495201cc569f": {
       "text": "Quilted yoga mat bag. Unique hand block printed design handmade by skilled artisans in Rajasthan India. Quilted stitching gives it structure,…",
@@ -13572,12 +13544,12 @@
       "since": "2026-09-22",
       "changed": "2026-09-22"
     },
-    "text.9508cc440ce9": {
-      "text": "92 people have saved this on Vinted",
-      "src": "9508cc440ce9",
+    "text.44d21be6c9ef": {
+      "text": "95 people have saved this on Vinted",
+      "src": "44d21be6c9ef",
       "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-11-30",
-      "changed": "2026-11-30"
+      "since": "2026-11-12",
+      "changed": "2026-11-12"
     },
     "text.d05957081f76": {
       "text": "Quilted yoga mat bag hand made by skilled artisans in Rajasthan India. 100% cotton and hand block print. Quilted stitching gives it structure,…",
@@ -13592,6 +13564,13 @@
       "where": "page text — first seen on wardrobe/2.html",
       "since": "2026-11-01",
       "changed": "2026-11-01"
+    },
+    "text.d0040ed4cb13": {
+      "text": "112 people have saved this on Vinted",
+      "src": "d0040ed4cb13",
+      "where": "page text — first seen on wardrobe/2.html",
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
     },
     "text.0781b414e2e0": {
       "text": "Beautiful hand block printed tote bag, crafted by skilled artisans from Rajasthan India. Each piece is printed by hand, making every tote unique and…",
@@ -13614,19 +13593,19 @@
       "since": "2026-10-30",
       "changed": "2026-10-30"
     },
+    "text.c8fc0302bce9": {
+      "text": "64 people have saved this on Vinted",
+      "src": "c8fc0302bce9",
+      "where": "page text — first seen on wardrobe/2.html",
+      "since": "2026-10-22",
+      "changed": "2026-10-22"
+    },
     "text.d15780ef0498": {
       "text": "Large Indian block print quilted tote handmade by skilled artisans in Rajasthan India. Spacious size - 18*18 inches. Quilted stitching gives it…",
       "src": "d15780ef0498",
       "where": "page text — first seen on wardrobe/2.html",
       "since": "2026-10-30",
       "changed": "2026-10-30"
-    },
-    "text.98e0b2824309": {
-      "text": "29 people have saved this on Vinted",
-      "src": "98e0b2824309",
-      "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-09-12",
-      "changed": "2026-09-12"
     },
     "text.0de06ad1c77f": {
       "text": "Handcrafted in Rajasthan India. Cotton quilted yoga mat bag. 100% cotton. Has a comfortable adjustable shoulder strap. Lightweight but spacious.…",
@@ -13719,13 +13698,6 @@
       "since": "2026-11-01",
       "changed": "2026-11-01"
     },
-    "text.40abbd38e579": {
-      "text": "38 people have saved this on Vinted",
-      "src": "40abbd38e579",
-      "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-10-17",
-      "changed": "2026-10-17"
-    },
     "text.53d9c2054dd4": {
       "text": "Blue Pottery Ceramic Tile Wall Crafted by Skilled Artisans in Jaipur, India. Features beautifully hand-painted ceramic tiles with a vibrant floral…",
       "src": "53d9c2054dd4",
@@ -13740,12 +13712,12 @@
       "since": "2026-10-24",
       "changed": "2026-10-24"
     },
-    "text.f5447734a3df": {
-      "text": "51 people have saved this on Vinted",
-      "src": "f5447734a3df",
+    "text.ac0e628ebacf": {
+      "text": "53 people have saved this on Vinted",
+      "src": "ac0e628ebacf",
       "where": "page text — first seen on wardrobe/2.html",
-      "since": "",
-      "changed": ""
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
     },
     "text.bbdc5e20ea3d": {
       "text": "Carry yoga essentials in style with this Handmade Quilted Cotton Yoga Mat Bag, beautifully handcrafted by skilled artisans in Jaipur, India. Made…",
@@ -13771,6 +13743,13 @@
     "text.2f1561dfcb63": {
       "text": "Very good · Multicolour",
       "src": "2f1561dfcb63",
+      "where": "page text — first seen on wardrobe/2.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.afd99cda0a21": {
+      "text": "5 people have saved this on Vinted",
+      "src": "afd99cda0a21",
       "where": "page text — first seen on wardrobe/2.html",
       "since": "",
       "changed": ""
@@ -13809,13 +13788,6 @@
       "where": "page text — first seen on wardrobe/2.html",
       "since": "2026-10-17",
       "changed": "2026-10-17"
-    },
-    "text.ccccc0b9f647": {
-      "text": "8 people have saved this on Vinted",
-      "src": "ccccc0b9f647",
-      "where": "page text — first seen on wardrobe/2.html",
-      "since": "",
-      "changed": ""
     },
     "text.0fb9a3e84ec5": {
       "text": "A cornerstone of modern social science education: the 40th anniversary edition from Oxford University Press of C. Wright Mills' seminal text. A…",
@@ -13943,6 +13915,20 @@
       "since": "2026-10-08",
       "changed": "2026-10-08"
     },
+    "text.65357a0d4c80": {
+      "text": "Authentic Toms Nepal ankle boots. Mid calf. Size: 36 Very good condition, worn a few times. Clean, no damage. Brown-gray suede leather + canvas and…",
+      "src": "65357a0d4c80",
+      "where": "page text — first seen on wardrobe/2.html",
+      "since": "2026-10-07",
+      "changed": "2026-10-07"
+    },
+    "text.45023b4bf515": {
+      "text": "Very good · Multicolour · 36",
+      "src": "45023b4bf515",
+      "where": "page text — first seen on wardrobe/2.html",
+      "since": "2026-10-07",
+      "changed": "2026-10-07"
+    },
     "text.a4e855914ca8": {
       "text": "Page 2 of 41",
       "src": "a4e855914ca8",
@@ -13956,20 +13942,6 @@
       "where": "page text — first seen on wardrobe/20.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.851f61c6adf1": {
-      "text": "12 cm teaspoon, 6 types",
-      "src": "851f61c6adf1",
-      "where": "page text — first seen on wardrobe/20.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.f9551393cdaf": {
-      "text": "A stainless steel spoon suitable not only for communion sets. Choose from 6 different types, depending on the handle decoration.",
-      "src": "f9551393cdaf",
-      "where": "page text — first seen on wardrobe/20.html",
-      "since": "",
-      "changed": ""
     },
     "text.879e7b8d60d3": {
       "text": "Men’s shirt with fine stripes, short sleeves",
@@ -14503,6 +14475,13 @@
       "since": "",
       "changed": ""
     },
+    "text.e971bc9caf85": {
+      "text": "Red bindi, 2.3 cm, with eyelets",
+      "src": "e971bc9caf85",
+      "where": "page text — first seen on wardrobe/20.html",
+      "since": "",
+      "changed": ""
+    },
     "text.0bc6b421a31e": {
       "text": "Page 20 of 41",
       "src": "0bc6b421a31e",
@@ -14516,13 +14495,6 @@
       "where": "page text — first seen on wardrobe/21.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.e971bc9caf85": {
-      "text": "Red bindi, 2.3 cm, with eyelets",
-      "src": "e971bc9caf85",
-      "where": "page text — first seen on wardrobe/21.html",
-      "since": "",
-      "changed": ""
     },
     "text.6da6740d0f42": {
       "text": "Coloured bindi, 1.6 cm",
@@ -15000,6 +14972,13 @@
       "since": "",
       "changed": ""
     },
+    "text.c9431e827755": {
+      "text": "Pure Musk Incense Sticks",
+      "src": "c9431e827755",
+      "where": "page text — first seen on wardrobe/21.html",
+      "since": "",
+      "changed": ""
+    },
     "text.4d289bd8bd4a": {
       "text": "Page 21 of 41",
       "src": "4d289bd8bd4a",
@@ -15013,13 +14992,6 @@
       "where": "page text — first seen on wardrobe/22.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.c9431e827755": {
-      "text": "Pure Musk Incense Sticks",
-      "src": "c9431e827755",
-      "where": "page text — first seen on wardrobe/22.html",
-      "since": "",
-      "changed": ""
     },
     "text.955f608491f0": {
       "text": "Radha Krishna with Gopi, 9 x 12 cm",
@@ -15511,6 +15483,20 @@
       "since": "",
       "changed": ""
     },
+    "text.c8dcf944a152": {
+      "text": "Onyx Bracelet",
+      "src": "c8dcf944a152",
+      "where": "page text — first seen on wardrobe/22.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.72fe2d8611dd": {
+      "text": "A protective stone that wards off and shields you from negativity deliberately directed at you. The piece you receive may vary slightly in colour…",
+      "src": "72fe2d8611dd",
+      "where": "page text — first seen on wardrobe/22.html",
+      "since": "",
+      "changed": ""
+    },
     "text.cab17561011b": {
       "text": "Page 22 of 41",
       "src": "cab17561011b",
@@ -15524,20 +15510,6 @@
       "where": "page text — first seen on wardrobe/23.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.c8dcf944a152": {
-      "text": "Onyx Bracelet",
-      "src": "c8dcf944a152",
-      "where": "page text — first seen on wardrobe/23.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.72fe2d8611dd": {
-      "text": "A protective stone that wards off and shields you from negativity deliberately directed at you. The piece you receive may vary slightly in colour…",
-      "src": "72fe2d8611dd",
-      "where": "page text — first seen on wardrobe/23.html",
-      "since": "",
-      "changed": ""
     },
     "text.a1b27d3f99ae": {
       "text": "3D image of Krishna and Radha amongst the gopis",
@@ -15973,6 +15945,20 @@
       "since": "",
       "changed": ""
     },
+    "text.eddc685dc275": {
+      "text": "Nasal rinse pot – stainless steel",
+      "src": "eddc685dc275",
+      "where": "page text — first seen on wardrobe/23.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.eed74031dd47": {
+      "text": "This high-quality stainless steel pot is designed for rinsing the nose with salt water, which cleans the inside of the nose. It is used in cases of…",
+      "src": "eed74031dd47",
+      "where": "page text — first seen on wardrobe/23.html",
+      "since": "",
+      "changed": ""
+    },
     "text.faa95b775fec": {
       "text": "Page 23 of 41",
       "src": "faa95b775fec",
@@ -15986,20 +15972,6 @@
       "where": "page text — first seen on wardrobe/24.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.eddc685dc275": {
-      "text": "Nasal rinse pot – stainless steel",
-      "src": "eddc685dc275",
-      "where": "page text — first seen on wardrobe/24.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.eed74031dd47": {
-      "text": "This high-quality stainless steel pot is designed for rinsing the nose with salt water, which cleans the inside of the nose. It is used in cases of…",
-      "src": "eed74031dd47",
-      "where": "page text — first seen on wardrobe/24.html",
-      "since": "",
-      "changed": ""
     },
     "text.62749640ddef": {
       "text": "Nasal rinse pot – copper",
@@ -16316,6 +16288,20 @@
       "since": "",
       "changed": ""
     },
+    "text.4c015b2a5899": {
+      "text": "Kantimála 2nd class, gold, between the rollers",
+      "src": "4c015b2a5899",
+      "where": "page text — first seen on wardrobe/24.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.972dcc58bb5f": {
+      "text": "A double-strand kantimala with gold beads, made from the sacred tulasi plant. It offers protection.",
+      "src": "972dcc58bb5f",
+      "where": "page text — first seen on wardrobe/24.html",
+      "since": "",
+      "changed": ""
+    },
     "text.8257becf3b54": {
       "text": "Page 24 of 41",
       "src": "8257becf3b54",
@@ -16329,20 +16315,6 @@
       "where": "page text — first seen on wardrobe/25.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.4c015b2a5899": {
-      "text": "Kantimála 2nd class, gold, between the rollers",
-      "src": "4c015b2a5899",
-      "where": "page text — first seen on wardrobe/25.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.972dcc58bb5f": {
-      "text": "A double-strand kantimala with gold beads, made from the sacred tulasi plant. It offers protection.",
-      "src": "972dcc58bb5f",
-      "where": "page text — first seen on wardrobe/25.html",
-      "since": "",
-      "changed": ""
     },
     "text.5c604c3b3745": {
       "text": "Kantimála, 2nd row, 3 brown, 1 oval bead",
@@ -16953,6 +16925,13 @@
       "since": "",
       "changed": ""
     },
+    "text.331d37d31bd7": {
+      "text": "Boys’ set with spirals, sizes 22 and 26",
+      "src": "331d37d31bd7",
+      "where": "page text — first seen on wardrobe/25.html",
+      "since": "",
+      "changed": ""
+    },
     "text.157bfec62bec": {
       "text": "Page 25 of 41",
       "src": "157bfec62bec",
@@ -16966,13 +16945,6 @@
       "where": "page text — first seen on wardrobe/26.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.331d37d31bd7": {
-      "text": "Boys’ set with spirals, sizes 22 and 26",
-      "src": "331d37d31bd7",
-      "where": "page text — first seen on wardrobe/26.html",
-      "since": "",
-      "changed": ""
     },
     "text.df51bc3951f8": {
       "text": "Boys’ set with camels, sizes 22 and 26",
@@ -17569,6 +17541,20 @@
       "since": "",
       "changed": ""
     },
+    "text.f3a902fb8c6f": {
+      "text": "Kantimála 1st series, small/large plait",
+      "src": "f3a902fb8c6f",
+      "where": "page text — first seen on wardrobe/26.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.312b1111bb71": {
+      "text": "A single-row kantimala made from tulas beads in three strands plaited together. It both adorns and protects.",
+      "src": "312b1111bb71",
+      "where": "page text — first seen on wardrobe/26.html",
+      "since": "",
+      "changed": ""
+    },
     "text.42c5c1206962": {
       "text": "Page 26 of 41",
       "src": "42c5c1206962",
@@ -17582,20 +17568,6 @@
       "where": "page text — first seen on wardrobe/27.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.f3a902fb8c6f": {
-      "text": "Kantimála 1st series, small/large plait",
-      "src": "f3a902fb8c6f",
-      "where": "page text — first seen on wardrobe/27.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.312b1111bb71": {
-      "text": "A single-row kantimala made from tulas beads in three strands plaited together. It both adorns and protects.",
-      "src": "312b1111bb71",
-      "where": "page text — first seen on wardrobe/27.html",
-      "since": "",
-      "changed": ""
     },
     "text.c2628f1c1afc": {
       "text": "Keshar Chandan large incense sticks",
@@ -18192,6 +18164,13 @@
       "since": "",
       "changed": ""
     },
+    "text.a7f231995ecb": {
+      "text": "Large Parampara, 7.5 x 26 cm",
+      "src": "a7f231995ecb",
+      "where": "page text — first seen on wardrobe/27.html",
+      "since": "",
+      "changed": ""
+    },
     "text.29a939a190dc": {
       "text": "Page 27 of 41",
       "src": "29a939a190dc",
@@ -18205,13 +18184,6 @@
       "where": "page text — first seen on wardrobe/28.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.a7f231995ecb": {
-      "text": "Large Parampara, 7.5 x 26 cm",
-      "src": "a7f231995ecb",
-      "where": "page text — first seen on wardrobe/28.html",
-      "since": "",
-      "changed": ""
     },
     "text.915a862afd0c": {
       "text": "Parampara, medium, 5 x 16 cm",
@@ -18759,6 +18731,20 @@
       "since": "",
       "changed": ""
     },
+    "text.97cca2caef19": {
+      "text": "Key rack",
+      "src": "97cca2caef19",
+      "where": "page text — first seen on wardrobe/28.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.2a069b07f667": {
+      "text": "A wooden hook, for keys, for example. The design is decorated with coloured sand beneath the glass.",
+      "src": "2a069b07f667",
+      "where": "page text — first seen on wardrobe/28.html",
+      "since": "",
+      "changed": ""
+    },
     "text.ac6385ae7225": {
       "text": "Page 28 of 41",
       "src": "ac6385ae7225",
@@ -18772,20 +18758,6 @@
       "where": "page text — first seen on wardrobe/29.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.97cca2caef19": {
-      "text": "Key rack",
-      "src": "97cca2caef19",
-      "where": "page text — first seen on wardrobe/29.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.2a069b07f667": {
-      "text": "A wooden hook, for keys, for example. The design is decorated with coloured sand beneath the glass.",
-      "src": "2a069b07f667",
-      "where": "page text — first seen on wardrobe/29.html",
-      "since": "",
-      "changed": ""
     },
     "text.ef07c5c43e44": {
       "text": "Bhakta white trousers, sizes 26 to 32",
@@ -19284,20 +19256,6 @@
       "since": "2026-08-27",
       "changed": "2026-08-27"
     },
-    "text.65357a0d4c80": {
-      "text": "Authentic Toms Nepal ankle boots. Mid calf. Size: 36 Very good condition, worn a few times. Clean, no damage. Brown-gray suede leather + canvas and…",
-      "src": "65357a0d4c80",
-      "where": "page text — first seen on wardrobe/3.html",
-      "since": "2026-10-07",
-      "changed": "2026-10-07"
-    },
-    "text.45023b4bf515": {
-      "text": "Very good · Multicolour · 36",
-      "src": "45023b4bf515",
-      "where": "page text — first seen on wardrobe/3.html",
-      "since": "2026-10-07",
-      "changed": "2026-10-07"
-    },
     "text.0a512232b6fb": {
       "text": "Material is rayon, very soft, light and flowy. Printed with sacred Hindu mantra symbols, Hare Rama Hare Krishna and Ganesha. Perfect for festival…",
       "src": "0a512232b6fb",
@@ -19339,13 +19297,6 @@
       "where": "page text — first seen on wardrobe/3.html",
       "since": "2026-10-02",
       "changed": "2026-10-02"
-    },
-    "text.d47f70e3ba7a": {
-      "text": "6 people have saved this on Vinted",
-      "src": "d47f70e3ba7a",
-      "where": "page text — first seen on wardrobe/3.html",
-      "since": "",
-      "changed": ""
     },
     "text.f179c431b033": {
       "text": "Authentic Indian woollen textile and embroidery. Orange poncho handwoven from pure wool in Kashmir, India. Traditional ethnic geometric embroidery…",
@@ -19857,6 +19808,13 @@
       "where": "page text — first seen on wardrobe/3.html",
       "since": "2026-09-10",
       "changed": "2026-09-10"
+    },
+    "text.5ee232bfc35f": {
+      "text": "Carved elephant, 6.5 cm, light/dark",
+      "src": "5ee232bfc35f",
+      "where": "page text — first seen on wardrobe/3.html",
+      "since": "2026-11-15",
+      "changed": "2026-11-15"
     },
     "text.71563bee1398": {
       "text": "Page 3 of 41",
@@ -20495,6 +20453,20 @@
       "since": "",
       "changed": ""
     },
+    "text.a1ca72794d92": {
+      "text": "Dark blue-magenta viscose sari with a collar, on sale",
+      "src": "a1ca72794d92",
+      "where": "page text — first seen on wardrobe/30.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.e76898fc7cbe": {
+      "text": "An elegant and delicate viscose sari with a choli, size 85–90/M–L. Material: synthetic fibre blend",
+      "src": "e76898fc7cbe",
+      "where": "page text — first seen on wardrobe/30.html",
+      "since": "",
+      "changed": ""
+    },
     "text.5102d0bd8706": {
       "text": "Page 30 of 41",
       "src": "5102d0bd8706",
@@ -20508,20 +20480,6 @@
       "where": "page text — first seen on wardrobe/31.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.a1ca72794d92": {
-      "text": "Dark blue-magenta viscose sari with a collar, on sale",
-      "src": "a1ca72794d92",
-      "where": "page text — first seen on wardrobe/31.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.e76898fc7cbe": {
-      "text": "An elegant and delicate viscose sari with a choli, size 85–90/M–L. Material: synthetic fibre blend",
-      "src": "e76898fc7cbe",
-      "where": "page text — first seen on wardrobe/31.html",
-      "since": "",
-      "changed": ""
     },
     "text.c8fbcf21a9f9": {
       "text": "Čaitanja-čaritámrita RU - celý set",
@@ -21146,6 +21104,20 @@
       "since": "",
       "changed": ""
     },
+    "text.5c87c8850e52": {
+      "text": "Women’s white kurta with colourful embroidery, long sleeves",
+      "src": "5c87c8850e52",
+      "where": "page text — first seen on wardrobe/31.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.01d8b8e15e28": {
+      "text": "A richly embroidered blouse made from a comfortable, lightweight cotton fabric. Available in a range of embroidery colours. See photo",
+      "src": "01d8b8e15e28",
+      "where": "page text — first seen on wardrobe/31.html",
+      "since": "",
+      "changed": ""
+    },
     "text.ab3b72d7ca0a": {
       "text": "Page 31 of 41",
       "src": "ab3b72d7ca0a",
@@ -21159,20 +21131,6 @@
       "where": "page text — first seen on wardrobe/32.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.5c87c8850e52": {
-      "text": "Women’s white kurta with colourful embroidery, long sleeves",
-      "src": "5c87c8850e52",
-      "where": "page text — first seen on wardrobe/32.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.01d8b8e15e28": {
-      "text": "A richly embroidered blouse made from a comfortable, lightweight cotton fabric. Available in a range of embroidery colours. See photo",
-      "src": "01d8b8e15e28",
-      "where": "page text — first seen on wardrobe/32.html",
-      "since": "",
-      "changed": ""
     },
     "text.a28af69c953f": {
       "text": "Accessories – árati set, 28 cm in diameter (without shell)",
@@ -21741,6 +21699,13 @@
       "since": "",
       "changed": ""
     },
+    "text.a12225792fd2": {
+      "text": "Single bedspread.",
+      "src": "a12225792fd2",
+      "where": "page text — first seen on wardrobe/32.html",
+      "since": "",
+      "changed": ""
+    },
     "text.89730a4845e0": {
       "text": "Page 32 of 41",
       "src": "89730a4845e0",
@@ -21754,13 +21719,6 @@
       "where": "page text — first seen on wardrobe/33.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.a12225792fd2": {
-      "text": "Single bedspread.",
-      "src": "a12225792fd2",
-      "where": "page text — first seen on wardrobe/33.html",
-      "since": "",
-      "changed": ""
     },
     "text.1c5c62662000": {
       "text": "Whole coriander seeds, 20 g",
@@ -22371,6 +22329,20 @@
       "since": "",
       "changed": ""
     },
+    "text.591766e01cf6": {
+      "text": "Viscose sari in pink, purple and green",
+      "src": "591766e01cf6",
+      "where": "page text — first seen on wardrobe/33.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.e07412492a0d": {
+      "text": "Viscose sari, flowing fabric, sheer.",
+      "src": "e07412492a0d",
+      "where": "page text — first seen on wardrobe/33.html",
+      "since": "",
+      "changed": ""
+    },
     "text.1e349e3dd3d3": {
       "text": "Page 33 of 41",
       "src": "1e349e3dd3d3",
@@ -22384,20 +22356,6 @@
       "where": "page text — first seen on wardrobe/34.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.591766e01cf6": {
-      "text": "Viscose sari in pink, purple and green",
-      "src": "591766e01cf6",
-      "where": "page text — first seen on wardrobe/34.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.e07412492a0d": {
-      "text": "Viscose sari, flowing fabric, sheer.",
-      "src": "e07412492a0d",
-      "where": "page text — first seen on wardrobe/34.html",
-      "since": "",
-      "changed": ""
     },
     "text.23ec0777e699": {
       "text": "Orange viscose sari",
@@ -23029,6 +22987,20 @@
       "since": "",
       "changed": ""
     },
+    "text.3b3fdd3b0a74": {
+      "text": "Nektar oddanosti",
+      "src": "3b3fdd3b0a74",
+      "where": "page text — first seen on wardrobe/34.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.feef5e9c84ef": {
+      "text": "Śrī Śrīmad A.C. Bhaktivedanta Śrīla Prabhupāda A Comprehensive Study of the *Bhakti-rasāmrita-sindhu*, or ‘Nectar Extracted from the Ocean of…",
+      "src": "feef5e9c84ef",
+      "where": "page text — first seen on wardrobe/34.html",
+      "since": "",
+      "changed": ""
+    },
     "text.8a4c7fb6d720": {
       "text": "Page 34 of 41",
       "src": "8a4c7fb6d720",
@@ -23042,20 +23014,6 @@
       "where": "page text — first seen on wardrobe/35.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.3b3fdd3b0a74": {
-      "text": "Nektar oddanosti",
-      "src": "3b3fdd3b0a74",
-      "where": "page text — first seen on wardrobe/35.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.feef5e9c84ef": {
-      "text": "Śrī Śrīmad A.C. Bhaktivedanta Śrīla Prabhupāda A Comprehensive Study of the *Bhakti-rasāmrita-sindhu*, or ‘Nectar Extracted from the Ocean of…",
-      "src": "feef5e9c84ef",
-      "where": "page text — first seen on wardrobe/35.html",
-      "since": "",
-      "changed": ""
     },
     "text.80d3e7e05b68": {
       "text": "Vyása-púja 2002",
@@ -23603,6 +23561,13 @@
       "since": "",
       "changed": ""
     },
+    "text.bcaa2bc7080d": {
+      "text": "15 cm Rádha Krishna notebooks, various colours",
+      "src": "bcaa2bc7080d",
+      "where": "page text — first seen on wardrobe/35.html",
+      "since": "",
+      "changed": ""
+    },
     "text.d6ab911f9383": {
       "text": "Page 35 of 41",
       "src": "d6ab911f9383",
@@ -23616,13 +23581,6 @@
       "where": "page text — first seen on wardrobe/36.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.bcaa2bc7080d": {
-      "text": "15 cm Rádha Krishna notebooks, various colours",
-      "src": "bcaa2bc7080d",
-      "where": "page text — first seen on wardrobe/36.html",
-      "since": "",
-      "changed": ""
     },
     "text.ed02ac9279fb": {
       "text": "Jagannath, Subhadra, Baladev 5 x 7 cm",
@@ -24205,6 +24163,20 @@
       "since": "",
       "changed": ""
     },
+    "text.1cc820dbf883": {
+      "text": "Girls’ set – blouse and skirt",
+      "src": "1cc820dbf883",
+      "where": "page text — first seen on wardrobe/36.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.ff043da98709": {
+      "text": "Girls’ set – blouse and tie-up skirt. Bud print. The blouse fastens with a button at the back of the neck.",
+      "src": "ff043da98709",
+      "where": "page text — first seen on wardrobe/36.html",
+      "since": "",
+      "changed": ""
+    },
     "text.6069f8b7f371": {
       "text": "Page 36 of 41",
       "src": "6069f8b7f371",
@@ -24218,20 +24190,6 @@
       "where": "page text — first seen on wardrobe/37.html",
       "since": "2026-09-16",
       "changed": "2026-09-16"
-    },
-    "text.1cc820dbf883": {
-      "text": "Girls’ set – blouse and skirt",
-      "src": "1cc820dbf883",
-      "where": "page text — first seen on wardrobe/37.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.ff043da98709": {
-      "text": "Girls’ set – blouse and tie-up skirt. Bud print. The blouse fastens with a button at the back of the neck.",
-      "src": "ff043da98709",
-      "where": "page text — first seen on wardrobe/37.html",
-      "since": "",
-      "changed": ""
     },
     "text.86ee6b878cee": {
       "text": "Women’s kurta with embroidery, short sleeves, S",
@@ -24513,6 +24471,41 @@
       "since": "",
       "changed": ""
     },
+    "text.781a2edd96dc": {
+      "text": "Woollen Beanie and Gloves Gift Set | Warm winter cap and gloves set",
+      "src": "781a2edd96dc",
+      "where": "page text — first seen on wardrobe/37.html",
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
+    },
+    "text.997145c82e1c": {
+      "text": "The women’s set from Beverly Hills Polo Club includes a hat and gloves. Made of a soft blend of wool. Perfect gift set. I ship immediately. I invite…",
+      "src": "997145c82e1c",
+      "where": "page text — first seen on wardrobe/37.html",
+      "since": "2026-11-30",
+      "changed": "2026-11-30"
+    },
+    "text.8acc5df684d6": {
+      "text": "Ask for something similar",
+      "src": "8acc5df684d6",
+      "where": "page text — first seen on wardrobe/37.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.01bca534c558": {
+      "text": "Vintage Camper Van Bag | Retro Hippie 70s Van | Travel Duffel Bag | Boho Christmas gift bag",
+      "src": "01bca534c558",
+      "where": "page text — first seen on wardrobe/37.html",
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
+    },
+    "text.9f31b77fc204": {
+      "text": "Whimsical duffel bag. Quilted polyester fabric. Prints make it look like a classic camper van, along with prints of wildflowers and butterflies.…",
+      "src": "9f31b77fc204",
+      "where": "page text — first seen on wardrobe/37.html",
+      "since": "2026-11-26",
+      "changed": "2026-11-26"
+    },
     "text.35c7dd358338": {
       "text": "Retro Camper Van Bag | Boho Hippie Travel Duffel | Whimsical Bag",
       "src": "35c7dd358338",
@@ -24540,13 +24533,6 @@
       "where": "page text — first seen on wardrobe/37.html",
       "since": "2026-11-21",
       "changed": "2026-11-21"
-    },
-    "text.8acc5df684d6": {
-      "text": "Ask for something similar",
-      "src": "8acc5df684d6",
-      "where": "page text — first seen on wardrobe/37.html",
-      "since": "",
-      "changed": ""
     },
     "text.a1102c22b21f": {
       "text": "Quilted Camper Van Bag | Hippie Retro Weekender Duffel | Whimsical Boho Vintage Bag",
@@ -24617,6 +24603,13 @@
       "where": "page text — first seen on wardrobe/37.html",
       "since": "2026-11-11",
       "changed": "2026-11-11"
+    },
+    "text.c200aa4ec86c": {
+      "text": "37 people have saved this on Vinted",
+      "src": "c200aa4ec86c",
+      "where": "page text — first seen on wardrobe/37.html",
+      "since": "2026-11-09",
+      "changed": "2026-11-09"
     },
     "text.8b150ffe1be2": {
       "text": "Magnetic copper bracelet and ring set. Beautiful hammered texture. Bracelet has 6 magnets and ring has 2. Unisex. Adjustable bracelet. Ring is…",
@@ -24954,20 +24947,6 @@
       "since": "2026-10-23",
       "changed": "2026-10-23"
     },
-    "text.09c3e08aa012": {
-      "text": "Retro Quilted Camper Van Bag | Whimsical Travel Bag | Boho Hippie Weekender Duffel Bag | Diaper Bag",
-      "src": "09c3e08aa012",
-      "where": "page text — first seen on wardrobe/37.html",
-      "since": "2026-10-22",
-      "changed": "2026-10-22"
-    },
-    "text.7f3b1e61e0fd": {
-      "text": "Cute retro camper van shaped duffel bag with a vibrant 2D quilted underwater reef design. Features colorful coral, starfish, seashells, and fish.…",
-      "src": "7f3b1e61e0fd",
-      "where": "page text — first seen on wardrobe/37.html",
-      "since": "2026-10-21",
-      "changed": "2026-10-21"
-    },
     "text.b1bb22c78fa4": {
       "text": "Page 37 of 41",
       "src": "b1bb22c78fa4",
@@ -24981,6 +24960,20 @@
       "where": "page text — first seen on wardrobe/38.html",
       "since": "2026-09-27",
       "changed": "2026-09-27"
+    },
+    "text.09c3e08aa012": {
+      "text": "Retro Quilted Camper Van Bag | Whimsical Travel Bag | Boho Hippie Weekender Duffel Bag | Diaper Bag",
+      "src": "09c3e08aa012",
+      "where": "page text — first seen on wardrobe/38.html",
+      "since": "2026-10-22",
+      "changed": "2026-10-22"
+    },
+    "text.7f3b1e61e0fd": {
+      "text": "Cute retro camper van shaped duffel bag with a vibrant 2D quilted underwater reef design. Features colorful coral, starfish, seashells, and fish.…",
+      "src": "7f3b1e61e0fd",
+      "where": "page text — first seen on wardrobe/38.html",
+      "since": "2026-10-21",
+      "changed": "2026-10-21"
     },
     "text.cc8177c524f4": {
       "text": "Quilted Retro Hippie Van Travel Bag | Whimsical Duffel Bag | Weekender Bag",
@@ -25184,6 +25177,13 @@
       "where": "page text — first seen on wardrobe/38.html",
       "since": "2026-11-30",
       "changed": "2026-11-30"
+    },
+    "text.1580775213e8": {
+      "text": "14 people have saved this on Vinted",
+      "src": "1580775213e8",
+      "where": "page text — first seen on wardrobe/38.html",
+      "since": "",
+      "changed": ""
     },
     "text.af2b0830d7cb": {
       "text": "Ajustable and unisex as fits both me and my husband. Traditional healing appeal. The idea is that magnets pull on the iron in blood to boost…",
@@ -25514,13 +25514,6 @@
       "since": "2026-09-21",
       "changed": "2026-09-21"
     },
-    "text.eb24e095f164": {
-      "text": "31 people have saved this on Vinted",
-      "src": "eb24e095f164",
-      "where": "page text — first seen on wardrobe/38.html",
-      "since": "2026-09-19",
-      "changed": "2026-09-19"
-    },
     "text.8b308ec11633": {
       "text": "Silver tone crescent moon &amp; mushroom ring 🍄🌙 Beautiful fairycore / grunge aesthetic ring. Material copper, silver coating. Adjustable by lightly…",
       "src": "8b308ec11633",
@@ -25752,20 +25745,6 @@
       "since": "2026-09-08",
       "changed": "2026-09-08"
     },
-    "text.45bddf2db3c9": {
-      "text": "Feminist Keychain Boho Gifts Frida Kahlo metal enamel keychain Hippie Vibes",
-      "src": "45bddf2db3c9",
-      "where": "page text — first seen on wardrobe/38.html",
-      "since": "2026-09-09",
-      "changed": "2026-09-09"
-    },
-    "text.9fc0558178d9": {
-      "text": "Unique accessory. Art and feminism of Frida Kahlo on a keychain.",
-      "src": "9fc0558178d9",
-      "where": "page text — first seen on wardrobe/38.html",
-      "since": "2026-09-05",
-      "changed": "2026-09-05"
-    },
     "text.a098ce39fd1c": {
       "text": "Page 38 of 41",
       "src": "a098ce39fd1c",
@@ -25779,6 +25758,20 @@
       "where": "page text — first seen on wardrobe/39.html",
       "since": "2026-10-21",
       "changed": "2026-10-21"
+    },
+    "text.45bddf2db3c9": {
+      "text": "Feminist Keychain Boho Gifts Frida Kahlo metal enamel keychain Hippie Vibes",
+      "src": "45bddf2db3c9",
+      "where": "page text — first seen on wardrobe/39.html",
+      "since": "2026-09-09",
+      "changed": "2026-09-09"
+    },
+    "text.9fc0558178d9": {
+      "text": "Unique accessory. Art and feminism of Frida Kahlo on a keychain.",
+      "src": "9fc0558178d9",
+      "where": "page text — first seen on wardrobe/39.html",
+      "since": "2026-09-05",
+      "changed": "2026-09-05"
     },
     "text.02ed3e0f3581": {
       "text": "Boho Jewellery Vintage Tribal Earrings 925 Sterling Silver",
@@ -25905,6 +25898,13 @@
       "where": "page text — first seen on wardrobe/39.html",
       "since": "2026-10-01",
       "changed": "2026-10-01"
+    },
+    "text.d9239828b2de": {
+      "text": "20 people have saved this on Vinted",
+      "src": "d9239828b2de",
+      "where": "page text — first seen on wardrobe/39.html",
+      "since": "2026-09-30",
+      "changed": "2026-09-30"
     },
     "text.2000e314544b": {
       "text": "Master the ancient art of strategy with this complete magnetic folding Go game set featuring a portable board and full magnetic black and white…",
@@ -26480,20 +26480,6 @@
       "since": "",
       "changed": ""
     },
-    "text.5b7302b0a1ea": {
-      "text": "Hindu Spiritual Jewellery Bracelet | Tibetan Buddhist | Yoga Meditation Boho Hippie Vintage Retro",
-      "src": "5b7302b0a1ea",
-      "where": "page text — first seen on wardrobe/39.html",
-      "since": "2026-09-30",
-      "changed": "2026-09-30"
-    },
-    "text.0a39450815cc": {
-      "text": "Beautiful spiritual beaded meditation bracelet. Made with natural material of dark brown Rudraksh seeds and light brown Bodhi tree seed beads.…",
-      "src": "0a39450815cc",
-      "where": "page text — first seen on wardrobe/39.html",
-      "since": "",
-      "changed": ""
-    },
     "text.462d4852e6b7": {
       "text": "Page 39 of 41",
       "src": "462d4852e6b7",
@@ -26507,13 +26493,6 @@
       "where": "page text — first seen on wardrobe/4.html",
       "since": "2026-08-27",
       "changed": "2026-08-27"
-    },
-    "text.5ee232bfc35f": {
-      "text": "Carved elephant, 6.5 cm, light/dark",
-      "src": "5ee232bfc35f",
-      "where": "page text — first seen on wardrobe/4.html",
-      "since": "2026-11-15",
-      "changed": "2026-11-15"
     },
     "text.7f2dd98a90a2": {
       "text": "Carved elephant, 4 cm",
@@ -27040,6 +27019,13 @@
       "since": "",
       "changed": ""
     },
+    "text.95b0f2bfde76": {
+      "text": "The New York Times called it the kind of book that can be life changing, and millions of readers agree. Narrated by Death itself, this Number 1…",
+      "src": "95b0f2bfde76",
+      "where": "page text — first seen on wardrobe/4.html",
+      "since": "",
+      "changed": ""
+    },
     "text.4df0cb1d569a": {
       "text": "Page 4 of 41",
       "src": "4df0cb1d569a",
@@ -27053,6 +27039,20 @@
       "where": "page text — first seen on wardrobe/40.html",
       "since": "2026-11-08",
       "changed": "2026-11-08"
+    },
+    "text.5b7302b0a1ea": {
+      "text": "Hindu Spiritual Jewellery Bracelet | Tibetan Buddhist | Yoga Meditation Boho Hippie Vintage Retro",
+      "src": "5b7302b0a1ea",
+      "where": "page text — first seen on wardrobe/40.html",
+      "since": "2026-09-30",
+      "changed": "2026-09-30"
+    },
+    "text.0a39450815cc": {
+      "text": "Beautiful spiritual beaded meditation bracelet. Made with natural material of dark brown Rudraksh seeds and light brown Bodhi tree seed beads.…",
+      "src": "0a39450815cc",
+      "where": "page text — first seen on wardrobe/40.html",
+      "since": "",
+      "changed": ""
     },
     "text.0ea51c7d69f9": {
       "text": "Spiritual meditation bracelet | Tibetan Buddhist Jewellery| Rudraksh Yoga Mala",
@@ -27127,6 +27127,13 @@
     "text.52290345df10": {
       "text": "Bestseller Albert Camus The Stranger Nobel Prize Winner Vintage International Edition",
       "src": "52290345df10",
+      "where": "page text — first seen on wardrobe/40.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.f5447734a3df": {
+      "text": "51 people have saved this on Vinted",
+      "src": "f5447734a3df",
       "where": "page text — first seen on wardrobe/40.html",
       "since": "",
       "changed": ""
@@ -27579,6 +27586,13 @@
       "since": "2026-09-26",
       "changed": "2026-09-26"
     },
+    "text.98e0b2824309": {
+      "text": "29 people have saved this on Vinted",
+      "src": "98e0b2824309",
+      "where": "page text — first seen on wardrobe/40.html",
+      "since": "2026-09-12",
+      "changed": "2026-09-12"
+    },
     "text.e9439b41ae1f": {
       "text": "This is a handcrafted boho statement necklace featuring intricate beadwork, stones, and a fabric applique base, handmade in Nigeria. Features a…",
       "src": "e9439b41ae1f",
@@ -27775,27 +27789,6 @@
       "since": "",
       "changed": ""
     },
-    "text.7bc205f2e6ca": {
-      "text": "Mango Gold Metallic Cami Top | Size M",
-      "src": "7bc205f2e6ca",
-      "where": "page text — first seen on wardrobe/40.html",
-      "since": "2026-08-27",
-      "changed": "2026-08-27"
-    },
-    "text.72a4712ad5ae": {
-      "text": "Pretty gold metallic vest top from Mango. Subtle shimmer running through it — light-catching and elegant without being over the top. A versatile…",
-      "src": "72a4712ad5ae",
-      "where": "page text — first seen on wardrobe/40.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.bd7fcc8373f6": {
-      "text": "Very good · Gold · M",
-      "src": "bd7fcc8373f6",
-      "where": "page text — first seen on wardrobe/40.html",
-      "since": "",
-      "changed": ""
-    },
     "text.722ab5f471b4": {
       "text": "Page 40 of 41",
       "src": "722ab5f471b4",
@@ -27809,6 +27802,27 @@
       "where": "page text — first seen on wardrobe/41.html",
       "since": "2026-11-29",
       "changed": "2026-11-29"
+    },
+    "text.7bc205f2e6ca": {
+      "text": "Mango Gold Metallic Cami Top | Size M",
+      "src": "7bc205f2e6ca",
+      "where": "page text — first seen on wardrobe/41.html",
+      "since": "2026-08-27",
+      "changed": "2026-08-27"
+    },
+    "text.72a4712ad5ae": {
+      "text": "Pretty gold metallic vest top from Mango. Subtle shimmer running through it — light-catching and elegant without being over the top. A versatile…",
+      "src": "72a4712ad5ae",
+      "where": "page text — first seen on wardrobe/41.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.bd7fcc8373f6": {
+      "text": "Very good · Gold · M",
+      "src": "bd7fcc8373f6",
+      "where": "page text — first seen on wardrobe/41.html",
+      "since": "",
+      "changed": ""
     },
     "text.fbe6c501a7de": {
       "text": "Purple Wrap Midi Dress",
@@ -27963,13 +27977,6 @@
       "where": "page text — first seen on wardrobe/5.html",
       "since": "2026-08-27",
       "changed": "2026-08-27"
-    },
-    "text.95b0f2bfde76": {
-      "text": "The New York Times called it the kind of book that can be life changing, and millions of readers agree. Narrated by Death itself, this Number 1…",
-      "src": "95b0f2bfde76",
-      "where": "page text — first seen on wardrobe/5.html",
-      "since": "",
-      "changed": ""
     },
     "text.588babf0f0ab": {
       "text": "Physicist detective Manabu Yukawa travels to a struggling seaside resort town for a mining conference, only to be pulled into a murder investigation…",
@@ -28237,6 +28244,13 @@
       "since": "",
       "changed": ""
     },
+    "text.49e52eb1d879": {
+      "text": "28 people have saved this on Vinted",
+      "src": "49e52eb1d879",
+      "where": "page text — first seen on wardrobe/5.html",
+      "since": "2026-11-29",
+      "changed": "2026-11-29"
+    },
     "text.9bf6907d7225": {
       "text": "Product Details • Blue Indian ethnic motifs print fit &amp; flare dress • Halter neck • Sleeveless • Maxi length in flared hem • Cotton fabric Size L…",
       "src": "9bf6907d7225",
@@ -28314,6 +28328,13 @@
       "since": "",
       "changed": ""
     },
+    "text.eeb96019d372": {
+      "text": "22 people have saved this on Vinted",
+      "src": "eeb96019d372",
+      "where": "page text — first seen on wardrobe/5.html",
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
+    },
     "text.90f447df7d89": {
       "text": "Gold-toned jewellery set featuring a dramatic layered collar necklace, matching hoop earrings, a structured cuff bracelet, and a statement ring.…",
       "src": "90f447df7d89",
@@ -28324,6 +28345,13 @@
     "text.a8ad75f4d1ef": {
       "text": "For sale is a beautiful pair of multicolor seed bead earrings, 2.75&quot; long and 1&quot; wide, with silvertone hardware. Beautiful and unique boho pair.",
       "src": "a8ad75f4d1ef",
+      "where": "page text — first seen on wardrobe/5.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.f5883811728a": {
+      "text": "Strap Material - Stainless Steel Strap Color - Silver Function - Analog Lock Mechanism - 3 Piece Sliding Clasp Movement - Quartz Dial Color - Silver…",
+      "src": "f5883811728a",
       "where": "page text — first seen on wardrobe/5.html",
       "since": "",
       "changed": ""
@@ -28341,13 +28369,6 @@
       "where": "page text — first seen on wardrobe/6.html",
       "since": "2026-08-27",
       "changed": "2026-08-27"
-    },
-    "text.f5883811728a": {
-      "text": "Strap Material - Stainless Steel Strap Color - Silver Function - Analog Lock Mechanism - 3 Piece Sliding Clasp Movement - Quartz Dial Color - Silver…",
-      "src": "f5883811728a",
-      "where": "page text — first seen on wardrobe/6.html",
-      "since": "",
-      "changed": ""
     },
     "text.d6f6e8527bcb": {
       "text": "Shown here both cleaned and oxidised versions. The earring is stamped with 925, which is a standard hallmark indicating the piece is made of 92.5%…",
@@ -28804,6 +28825,20 @@
       "since": "",
       "changed": ""
     },
+    "text.3c86c6f6ad34": {
+      "text": "Vrinda Creation Necklace with clear and red stones and earrings",
+      "src": "3c86c6f6ad34",
+      "where": "page text — first seen on wardrobe/6.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.a2434c3c80c0": {
+      "text": "A new collection from Vrinda Creation, an Indian designer now based in the Czech Republic. Each piece of jewellery is unique; only one item is…",
+      "src": "a2434c3c80c0",
+      "where": "page text — first seen on wardrobe/6.html",
+      "since": "",
+      "changed": ""
+    },
     "text.f73da9019ed0": {
       "text": "Page 6 of 41",
       "src": "f73da9019ed0",
@@ -28817,20 +28852,6 @@
       "where": "page text — first seen on wardrobe/7.html",
       "since": "2026-08-27",
       "changed": "2026-08-27"
-    },
-    "text.3c86c6f6ad34": {
-      "text": "Vrinda Creation Necklace with clear and red stones and earrings",
-      "src": "3c86c6f6ad34",
-      "where": "page text — first seen on wardrobe/7.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.a2434c3c80c0": {
-      "text": "A new collection from Vrinda Creation, an Indian designer now based in the Czech Republic. Each piece of jewellery is unique; only one item is…",
-      "src": "a2434c3c80c0",
-      "where": "page text — first seen on wardrobe/7.html",
-      "since": "",
-      "changed": ""
     },
     "text.fb610a8da818": {
       "text": "Vrinda Creation: Gold-plated metal necklace and earrings",
@@ -29812,6 +29833,13 @@
       "since": "",
       "changed": ""
     },
+    "text.e51d42de7487": {
+      "text": "Plain petticoat, size S, various colours",
+      "src": "e51d42de7487",
+      "where": "page text — first seen on wardrobe/8.html",
+      "since": "",
+      "changed": ""
+    },
     "text.52d61a70e43b": {
       "text": "Page 8 of 41",
       "src": "52d61a70e43b",
@@ -29825,13 +29853,6 @@
       "where": "page text — first seen on wardrobe/9.html",
       "since": "2026-08-27",
       "changed": "2026-08-27"
-    },
-    "text.e51d42de7487": {
-      "text": "Plain petticoat, size S, various colours",
-      "src": "e51d42de7487",
-      "where": "page text — first seen on wardrobe/9.html",
-      "since": "",
-      "changed": ""
     },
     "text.5f4294c81a09": {
       "text": "Petticoat with ruffles, size XL, various colours",
@@ -30344,6 +30365,20 @@
       "since": "",
       "changed": ""
     },
+    "text.2edffcc38242": {
+      "text": "Peacock Keyring with a Colourful Wing, 3 types",
+      "src": "2edffcc38242",
+      "where": "page text — first seen on wardrobe/9.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.488a78e19a7d": {
+      "text": "Peacock keyring with a coloured wing, available in three versions to choose from based on the wing colour – red, pink and yellow.",
+      "src": "488a78e19a7d",
+      "where": "page text — first seen on wardrobe/9.html",
+      "since": "",
+      "changed": ""
+    },
     "text.95d0fc7fd4b2": {
       "text": "Page 9 of 41",
       "src": "95d0fc7fd4b2",
@@ -30610,16 +30645,16 @@
       "since": "",
       "changed": ""
     },
-    "text.61b65619d87a": {
-      "text": "Nine West",
-      "src": "61b65619d87a",
+    "text.52b9f565921c": {
+      "text": "Beverly Hills Polo Club",
+      "src": "52b9f565921c",
       "where": "page text — first seen on wardrobe/fashion.html",
       "since": "2026-11-30",
       "changed": "2026-11-30"
     },
-    "text.52b9f565921c": {
-      "text": "Beverly Hills Polo Club",
-      "src": "52b9f565921c",
+    "text.61b65619d87a": {
+      "text": "Nine West",
+      "src": "61b65619d87a",
       "where": "page text — first seen on wardrobe/fashion.html",
       "since": "2026-11-30",
       "changed": "2026-11-30"
@@ -30637,13 +30672,6 @@
       "where": "page text — first seen on wardrobe/fashion.html",
       "since": "2026-09-21",
       "changed": "2026-09-21"
-    },
-    "text.b59b72be37f3": {
-      "text": "Alternative",
-      "src": "b59b72be37f3",
-      "where": "page text — first seen on wardrobe/fashion.html",
-      "since": "2026-09-02",
-      "changed": "2026-09-02"
     },
     "text.ee2349eb6fb3": {
       "text": "varanasi",
@@ -30679,6 +30707,13 @@
       "where": "page text — first seen on wardrobe/fashion.html",
       "since": "2026-11-20",
       "changed": "2026-11-20"
+    },
+    "text.b59b72be37f3": {
+      "text": "Alternative",
+      "src": "b59b72be37f3",
+      "where": "page text — first seen on wardrobe/fashion.html",
+      "since": "2026-09-02",
+      "changed": "2026-09-02"
     },
     "text.20cfc09493a9": {
       "text": "Kashmir",
@@ -31030,13 +31065,6 @@
       "since": "2026-09-05",
       "changed": "2026-09-05"
     },
-    "text.f7ad5370dd4b": {
-      "text": "Nida Mahmood",
-      "src": "f7ad5370dd4b",
-      "where": "page text — first seen on wardrobe/fashion/10.html",
-      "since": "",
-      "changed": ""
-    },
     "text.b22d43921f5c": {
       "text": "Page 10 of 11",
       "src": "b22d43921f5c",
@@ -31050,6 +31078,13 @@
       "where": "page text — first seen on wardrobe/fashion/11.html",
       "since": "2026-11-05",
       "changed": "2026-11-05"
+    },
+    "text.f7ad5370dd4b": {
+      "text": "Nida Mahmood",
+      "src": "f7ad5370dd4b",
+      "where": "page text — first seen on wardrobe/fashion/11.html",
+      "since": "",
+      "changed": ""
     },
     "text.c3209e63b8a6": {
       "text": "SATYA PAUL",

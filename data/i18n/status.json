@@ -1,24 +1,24 @@
 {
   "_comment": "Written by scripts/translate.mjs. Derived — safe to delete, rebuilt each run.",
-  "generated": "2026-11-30T06:18:34.672Z",
-  "sources": 4699,
+  "generated": "2026-12-01T06:18:31.589Z",
+  "sources": 4704,
   "exhausted": false,
   "keys": [
     {
       "n": 1,
       "ok": true,
-      "used": 124181,
+      "used": 139987,
       "limit": 500000,
-      "left": 375819,
-      "pct": 0.248362
+      "left": 360013,
+      "pct": 0.279974
     }
   ],
   "languages": [
     {
       "lang": "ru",
       "name": "Русский",
-      "total": 4699,
-      "translated": 4699,
+      "total": 4704,
+      "translated": 4704,
       "missing": 0,
       "overridden": 0,
       "stale": 0,
@@ -28,8 +28,8 @@
     {
       "lang": "fr",
       "name": "Français",
-      "total": 4699,
-      "translated": 4699,
+      "total": 4704,
+      "translated": 4704,
       "missing": 0,
       "overridden": 0,
       "stale": 0,
@@ -39,8 +39,8 @@
     {
       "lang": "de",
       "name": "Deutsch",
-      "total": 4699,
-      "translated": 4699,
+      "total": 4704,
+      "translated": 4704,
       "missing": 0,
       "overridden": 0,
       "stale": 0,
@@ -50,8 +50,8 @@
     {
       "lang": "it",
       "name": "Italiano",
-      "total": 4699,
-      "translated": 4699,
+      "total": 4704,
+      "translated": 4704,
       "missing": 0,
       "overridden": 0,
       "stale": 0,
@@ -61,8 +61,8 @@
     {
       "lang": "es",
       "name": "Español",
-      "total": 4699,
-      "translated": 4699,
+      "total": 4704,
+      "translated": 4704,
       "missing": 0,
       "overridden": 0,
       "stale": 0,
@@ -72,8 +72,8 @@
     {
       "lang": "pl",
       "name": "Polski",
-      "total": 4699,
-      "translated": 4699,
+      "total": 4704,
+      "translated": 4704,
       "missing": 0,
       "overridden": 0,
       "stale": 0,
@@ -83,8 +83,8 @@
     {
       "lang": "cs",
       "name": "Čeština",
-      "total": 4699,
-      "translated": 4699,
+      "total": 4704,
+      "translated": 4704,
       "missing": 0,
       "overridden": 0,
       "stale": 0,
