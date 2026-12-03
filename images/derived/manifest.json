@@ -57327,6 +57327,48 @@
       }
     ]
   },
+  "images/vinted-11060235368-1.jpg": {
+    "width": 600,
+    "height": 800,
+    "aspect": 0.75,
+    "v": "1f2f48f8",
+    "variants": [
+      {
+        "w": 400,
+        "h": 533,
+        "jpg": "images/derived/vinted-11060235368-1-400.jpg",
+        "webp": "images/derived/vinted-11060235368-1-400.webp"
+      }
+    ]
+  },
+  "images/vinted-11060235368-2.jpg": {
+    "width": 600,
+    "height": 800,
+    "aspect": 0.75,
+    "v": "2412830a",
+    "variants": [
+      {
+        "w": 400,
+        "h": 533,
+        "jpg": "images/derived/vinted-11060235368-2-400.jpg",
+        "webp": "images/derived/vinted-11060235368-2-400.webp"
+      }
+    ]
+  },
+  "images/vinted-11060235368-3.jpg": {
+    "width": 600,
+    "height": 800,
+    "aspect": 0.75,
+    "v": "4a503c2a",
+    "variants": [
+      {
+        "w": 400,
+        "h": 533,
+        "jpg": "images/derived/vinted-11060235368-3-400.jpg",
+        "webp": "images/derived/vinted-11060235368-3-400.webp"
+      }
+    ]
+  },
   "images/vinted-9309067629-1.jpg": {
     "width": 600,
     "height": 800,

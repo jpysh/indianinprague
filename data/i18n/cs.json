@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-02T06:17:38.048Z",
-  "count": 7891,
+  "generated": "2026-12-03T06:18:22.303Z",
+  "count": 7904,
   "entries": {
     "item.9313828257.title": {
       "text": "Háčkované kancelářské šaty",
@@ -33809,10 +33809,6 @@
       "text": "153 recenzí na Vintedu →",
       "src": "a7385d27013f"
     },
-    "text.537b3274202c": {
-      "text": "Plakát formátu A3: Krišna Govinda",
-      "src": "537b3274202c"
-    },
     "text.871a0818f2b4": {
       "text": "1750 kusů na prodej · 182 prodáno",
       "src": "871a0818f2b4"
@@ -33824,14 +33820,6 @@
     "text.9483b490fd2c": {
       "text": "143 lidí si to uložilo na Vinted",
       "src": "9483b490fd2c"
-    },
-    "text.1052f2eb7249": {
-      "text": "Plakát formátu A2: Krišna Govinda se vrací z lesa",
-      "src": "1052f2eb7249"
-    },
-    "text.9c6d4a4d7c3d": {
-      "text": "Plakát formátu A3: Krišna Govinda se vrací z lesa",
-      "src": "9c6d4a4d7c3d"
     },
     "text.3779f998d095": {
       "text": "Fleecové kalhoty Billabong | Teplé zimní kalhoty | Teplé kalhoty na zimní turistiku a volný čas",
@@ -33845,13 +33833,77 @@
       "text": "Láhev a sklenice z čisté mědi | Dárková sada Ájurvéda | Indické léčivé výrobky – láhev a sklenice ze 100 % mědi",
       "src": "888b04226d8d"
     },
+    "text.f55e3f5ece4d": {
+      "text": "Prošívaná polyesterová látka s potisky klasického cestovního karavanu, polních květin a motýlů. Retro styl 70. let. Prostorná a lehká.…",
+      "src": "f55e3f5ece4d"
+    },
+    "item.11060235368.title": {
+      "text": "Vlněná čepice a rukavice | Dárková sada pro ni | Vlněná čepice a rukavice od Beverly Hills Polo Club",
+      "src": "e4b67c47e42e"
+    },
+    "item.11060235368.description": {
+      "text": "Dárková sada rukavic a čepice pro ženy. \nMěkká směsová vlna a sytá vínová barva. \n\nZásilku odesílám ihned. V mém profilu najdete další originální nápady na dárky (novinky), jako například – \nSvetr None West z vlny\nhttps://www.vinted.cz/items/11023971971-warm-wool-sweater-winter-knit-jumper-relaxed-oversize-fit-sweater-woollen-sweater\n\nOriginální retro taška ve stylu karavanu\nhttps://www.vinted.cz/items/11049933285-vintage-camper-van-bag-retro-70s-duffel-bag-boho-hippie-travel-weekender-whimsical-duffel\n\nIndická prošívaná bavlněná taška na podložku na jógu a pilates\nhttps://www.vinted.cz/items/10686079177-cotton-quilted-yoga-mat-bag-gym-bag-indian-handmade-yoga-bag-boho-bag\n\nIndická prošívaná bavlněná taška v etnickém stylu\nhttps://www.vinted.cz/items/10600140497-cotton-quilted-tote-bag-indian-boho-ethnic-bag\n\nA další bytové doplňky, jako jsou keramické nástěnné háčky, najdete na mé stránce 🙏🏽\n\n#vlna #dárkyproni #beverlyhillspoloclub #dárkovákrabička #čepice #klobouk #rukavice #Vánoce #svátky #luxus #premium",
+      "src": "78bf96cfa7eb"
+    },
+    "text.a96d1b17943d": {
+      "text": "502 kusů",
+      "src": "a96d1b17943d"
+    },
+    "text.ca10911dfeba": {
+      "text": "154 recenzí na Vintedu →",
+      "src": "ca10911dfeba"
+    },
+    "text.537b3274202c": {
+      "text": "Plakát formátu A3: Krišna Govinda",
+      "src": "537b3274202c"
+    },
+    "text.2e92df1e7744": {
+      "text": "26 beletristických knih v knihovně.",
+      "src": "2e92df1e7744"
+    },
+    "text.f56681e19289": {
+      "text": "1748 kusů na prodej · 185 prodaných",
+      "src": "f56681e19289"
+    },
+    "text.14fa798b0f0d": {
+      "text": "Nové, s visačkami · Burgundská barva · Jedna velikost",
+      "src": "14fa798b0f0d"
+    },
+    "text.e5d7838740ed": {
+      "text": "144 lidí si to uložilo na Vinted",
+      "src": "e5d7838740ed"
+    },
+    "text.1052f2eb7249": {
+      "text": "Plakát formátu A2: Krišna Govinda se vrací z lesa",
+      "src": "1052f2eb7249"
+    },
+    "text.9c6d4a4d7c3d": {
+      "text": "Plakát formátu A3: Krišna Govinda se vrací z lesa",
+      "src": "9c6d4a4d7c3d"
+    },
+    "text.9228d994b80f": {
+      "text": "Retro taška ve vintage stylu, proutěná taška přes rameno, taška v boho stylu",
+      "src": "9228d994b80f"
+    },
+    "text.cd3c83aa7fd3": {
+      "text": "Marlon James: „Stručná historie sedmi vražd“ – vítěz Man Bookerovy ceny",
+      "src": "cd3c83aa7fd3"
+    },
+    "text.4aa2d878a010": {
+      "text": "Hodnocení 5,0 z 5 na základě 154 recenzí kupujících. Přečtěte si je na Vintedu (otevře se v nové záložce).",
+      "src": "4aa2d878a010"
+    },
+    "text.34620f8a69a2": {
+      "text": "Dárková sada pro ni: vlněná čepice a rukavice | Teplá čepice a rukavice od Beverly Hills Polo Club",
+      "src": "34620f8a69a2"
+    },
     "text.95afd31227cc": {
       "text": "Kršna Govinda, „pastýř“, se vrací z lesa ke svým rodičům, Jasódě a Nandovi Mahárádžovi.",
       "src": "95afd31227cc"
     },
-    "text.f55e3f5ece4d": {
-      "text": "Prošívaná polyesterová látka s potisky klasického cestovního karavanu, polních květin a motýlů. Retro styl 70. let. Prostorná a lehká.…",
-      "src": "f55e3f5ece4d"
+    "text.45a838b1141d": {
+      "text": "Dárková sada rukavic a čepice pro ženy. Měkká směsová vlna a sytá vínová barva. Zásilku odesílám ihned. Další jedinečné dárky najdete v mém profilu…",
+      "src": "45a838b1141d"
     }
   }
 }
