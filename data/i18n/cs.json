@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-03T06:18:22.303Z",
-  "count": 7904,
+  "generated": "2026-12-04T06:18:15.050Z",
+  "count": 7911,
   "entries": {
     "item.9313828257.title": {
       "text": "Háčkované kancelářské šaty",
@@ -33853,10 +33853,6 @@
       "text": "154 recenzí na Vintedu →",
       "src": "ca10911dfeba"
     },
-    "text.537b3274202c": {
-      "text": "Plakát formátu A3: Krišna Govinda",
-      "src": "537b3274202c"
-    },
     "text.2e92df1e7744": {
       "text": "26 beletristických knih v knihovně.",
       "src": "2e92df1e7744"
@@ -33872,14 +33868,6 @@
     "text.e5d7838740ed": {
       "text": "144 lidí si to uložilo na Vinted",
       "src": "e5d7838740ed"
-    },
-    "text.1052f2eb7249": {
-      "text": "Plakát formátu A2: Krišna Govinda se vrací z lesa",
-      "src": "1052f2eb7249"
-    },
-    "text.9c6d4a4d7c3d": {
-      "text": "Plakát formátu A3: Krišna Govinda se vrací z lesa",
-      "src": "9c6d4a4d7c3d"
     },
     "text.9228d994b80f": {
       "text": "Retro taška ve vintage stylu, proutěná taška přes rameno, taška v boho stylu",
@@ -33897,13 +33885,53 @@
       "text": "Dárková sada pro ni: vlněná čepice a rukavice | Teplá čepice a rukavice od Beverly Hills Polo Club",
       "src": "34620f8a69a2"
     },
+    "text.45a838b1141d": {
+      "text": "Dárková sada rukavic a čepice pro ženy. Měkká směsová vlna a sytá vínová barva. Zásilku odesílám ihned. Další jedinečné dárky najdete v mém profilu…",
+      "src": "45a838b1141d"
+    },
+    "item.11073949126.title": {
+      "text": "Prošívaná kabelka přes rameno Beverly Hills Polo Club ve tvaru půlměsíce | Prošívaná kabelka přes rameno",
+      "src": "0351942b4319"
+    },
+    "item.11073949126.description": {
+      "text": "Taška přes rameno ve tvaru půlměsíce. Má elegantní vnitřní prostor s jednou přihrádkou, uzavíratelný horním zipem, doplněný vnitřními kapsami.\nDoplněna zlatými zipy, kovovým logem na přední straně a nastavitelným tkaným popruhem s logem. \nRozměry: 33 cm (š) × 16 cm (v) × 8 cm (h)\nKapsy: 1 hlavní přihrádka, 2 kapsy na zip a 1 plochá vrecková kapsa\nPopruh: nastavitelný až na 130 cm. \n\nZásilky odesílám ihned. Další nápady na dárky (novinky) najdete v mém profilu, nabízím slevy na sady. \n\nDárková sada čepice a rukavic Beverly Hills Polo Club\nhttps://www.vinted.cz/items/11060235368-wool-beanie-and-gloves-gift-for-her-set-woollen-cap-and-gloves-from-beverly-hills-polo-club\n\nUnikátní vintage cestovní taška ve stylu karavanu \nhttps://www.vinted.cz/items/11049933285-vintage-camper-van-bag-retro-70s-duffel-bag-boho-hippie-travel-weekender-whimsical-duffel\n\nDekorativní keramické nástěnné háčky v boho stylu z Indie\nhttps://www.vinted.cz/items/10685433080-ceramic-wall-hooks-indian-artisan-home-decor-boho-home-cottagecore-vintage-antique-wall-decor\n\nIndická prošívaná bavlněná taška na podložku na jógu a pilates \nhttps://www.vinted.cz/items/10686079177-cotton-quilted-yoga-mat-bag-gym-bag-indian-handmade-yoga-bag-boho-bag\n\nIndická etnická prošívaná taška přes rameno\nhttps://www.vinted.cz/items/10600140497-cotton-quilted-tote-bag-indian-boho-ethnic-bag\n\n#BeverlyHillsPoloClub #ProšívanáTaška #TaškaVeTvaruPůlměsíce #TaškaPřesRameno #TaškaPřesTělo #ČernáTaška #TaškaNaKaždýDen #ElegantníStyl #OOTD #MódníDoplňky #MinimalistickýStyl #Vánoce #Dárky",
+      "src": "e1a274314baf"
+    },
+    "text.c635e03f7b25": {
+      "text": "503 kusů",
+      "src": "c635e03f7b25"
+    },
+    "text.f7398b465f78": {
+      "text": "157 recenzí na Vintedu →",
+      "src": "f7398b465f78"
+    },
+    "text.537b3274202c": {
+      "text": "Plakát formátu A3: Krišna Govinda",
+      "src": "537b3274202c"
+    },
+    "text.73341fd3f6d0": {
+      "text": "1749 kusů na prodej · 185 prodaných",
+      "src": "73341fd3f6d0"
+    },
+    "text.1052f2eb7249": {
+      "text": "Plakát formátu A2: Krišna Govinda se vrací z lesa",
+      "src": "1052f2eb7249"
+    },
+    "text.9c6d4a4d7c3d": {
+      "text": "Plakát formátu A3: Krišna Govinda se vrací z lesa",
+      "src": "9c6d4a4d7c3d"
+    },
+    "text.6bb0be40cc86": {
+      "text": "Hodnocení 5,0 z 5 na základě 157 recenzí kupujících. Přečtěte si je na Vintedu (otevře se v nové záložce).",
+      "src": "6bb0be40cc86"
+    },
     "text.95afd31227cc": {
       "text": "Kršna Govinda, „pastýř“, se vrací z lesa ke svým rodičům, Jasódě a Nandovi Mahárádžovi.",
       "src": "95afd31227cc"
     },
-    "text.45a838b1141d": {
-      "text": "Dárková sada rukavic a čepice pro ženy. Měkká směsová vlna a sytá vínová barva. Zásilku odesílám ihned. Další jedinečné dárky najdete v mém profilu…",
-      "src": "45a838b1141d"
+    "text.155202a6326d": {
+      "text": "Taška přes rameno ve tvaru půlměsíce. Má elegantní vnitřní prostor s jednou přihrádkou, uzavíratelný horním zipem, doplněný vnitřními kapsami. Dokončena…",
+      "src": "155202a6326d"
     }
   }
 }

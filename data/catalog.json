@@ -1,17 +1,68 @@
 {
-  "syncedAt": "2026-12-03T06:15:10.123Z",
+  "syncedAt": "2026-12-04T06:15:10.129Z",
   "rate": {
-    "czkPerEur": 24.337,
-    "fetched": "2026-12-03",
+    "czkPerEur": 24.331,
+    "fetched": "2026-12-04",
     "source": "ECB"
   },
-  "count": 191,
+  "count": 192,
   "items": [
+    {
+      "id": "11073949126",
+      "title": "Beverly Hills Polo Club Quilted Crescent Shoulder Bag | Quilted Crossbody Bag",
+      "priceCzk": 599,
+      "priceEur": 25,
+      "brand": "Beverly Hills Polo Club",
+      "size": "",
+      "sizeGroup": "",
+      "condition": {
+        "en": "New with tags",
+        "cs": "New with tags"
+      },
+      "color": {
+        "en": "Black",
+        "cs": "Black"
+      },
+      "category": "Fashion",
+      "vintedCategory": "Women Shoulder bags",
+      "crumbs": [
+        {
+          "id": 1904,
+          "name": "Women"
+        },
+        {
+          "id": 19,
+          "name": "Bags"
+        },
+        {
+          "id": 158,
+          "name": "Shoulder bags"
+        }
+      ],
+      "description": "Crescent-shaped crossbody bag. Has a sleek single-compartment interior secured by a top zip closure, complete with internal pockets. \nFinished with gold-tone zips, a front metal logo emblem, and an adjustable woven logo strap. \nSize: 33 cm (W) × 16 cm (H) × 8 cm (D)\nPockets: 1 main compartment, 2 zippered pockets, and 1 flat slip pocket\nStrap: adjustable up to 130 cm. \n\nI ship immediately. For more gift ideas (new), check my profile, I have bundle discounts. \n\nBeverly Hills Polo Club Beanie Gloves gift set\nhttps://www.vinted.cz/items/11060235368-wool-beanie-and-gloves-gift-for-her-set-woollen-cap-and-gloves-from-beverly-hills-polo-club\n\nUnique vintage camper van duffel \nhttps://www.vinted.cz/items/11049933285-vintage-camper-van-bag-retro-70s-duffel-bag-boho-hippie-travel-weekender-whimsical-duffel\n\nBoho Indian Ceramic Wall Hooks Decor\nhttps://www.vinted.cz/items/10685433080-ceramic-wall-hooks-indian-artisan-home-decor-boho-home-cottagecore-vintage-antique-wall-decor\n\nIndian quilted cotton yoga and Pilates mat bag \nhttps://www.vinted.cz/items/10686079177-cotton-quilted-yoga-mat-bag-gym-bag-indian-handmade-yoga-bag-boho-bag\n\nIndian ethnic quilted tote bag\nhttps://www.vinted.cz/items/10600140497-cotton-quilted-tote-bag-indian-boho-ethnic-bag\n\n#BeverlyHillsPoloClub #QuiltedBag #CrescentBag #ShoulderBag #CrossbodyBag #BlackBag #EverydayBag #ChicStyle #OOTD #FashionAccessories #MinimalistStyle #christmas #gifting",
+      "photo": "images/vinted-11073949126-1.jpg",
+      "photos": [
+        "images/vinted-11073949126-1.jpg",
+        "images/vinted-11073949126-2.jpg",
+        "images/vinted-11073949126-3.jpg"
+      ],
+      "favourites": 13,
+      "reserved": false,
+      "sold": false,
+      "featured": false,
+      "hidden": false,
+      "urls": {
+        "cz": "https://www.vinted.cz/items/11073949126-beverly-hills-polo-club-quilted-crescent-shoulder-bag-quilted-crossbody-bag",
+        "es": "https://www.vinted.es/items/11073949126-beverly-hills-polo-club-quilted-crescent-shoulder-bag-quilted-crossbody-bag",
+        "com": "https://www.vinted.com/items/11073949126-beverly-hills-polo-club-quilted-crescent-shoulder-bag-quilted-crossbody-bag",
+        "uk": "https://www.vinted.co.uk/items/11073949126-beverly-hills-polo-club-quilted-crescent-shoulder-bag-quilted-crossbody-bag"
+      }
+    },
     {
       "id": "11060235368",
       "title": "Wool beanie and gloves | Gift for her set | Woollen cap and gloves from Beverly Hills Polo Club",
-      "priceCzk": 799,
-      "priceEur": 33,
+      "priceCzk": 785,
+      "priceEur": 32,
       "brand": "Beverly Hills Polo Club",
       "size": "Univerzální",
       "sizeGroup": "One size",
@@ -50,7 +101,7 @@
         "images/vinted-11060235368-2.jpg",
         "images/vinted-11060235368-3.jpg"
       ],
-      "favourites": 1,
+      "favourites": 3,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -101,7 +152,7 @@
         "images/vinted-11049933285-2.jpg",
         "images/vinted-11049933285-3.jpg"
       ],
-      "favourites": 24,
+      "favourites": 26,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -427,7 +478,7 @@
         "images/vinted-10944305472-2.jpg",
         "images/vinted-10944305472-3.jpg"
       ],
-      "favourites": 7,
+      "favourites": 8,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -604,7 +655,7 @@
         "images/vinted-10919504483-2.jpg",
         "images/vinted-10919504483-3.jpg"
       ],
-      "favourites": 0,
+      "favourites": 1,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -710,7 +761,7 @@
         "images/vinted-10882972961-2.jpg",
         "images/vinted-10882972961-3.jpg"
       ],
-      "favourites": 17,
+      "favourites": 18,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -765,7 +816,7 @@
         "images/vinted-10877542181-2.jpg",
         "images/vinted-10877542181-3.jpg"
       ],
-      "favourites": 4,
+      "favourites": 5,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -820,7 +871,7 @@
         "images/vinted-10837788244-2.jpg",
         "images/vinted-10837788244-3.jpg"
       ],
-      "favourites": 32,
+      "favourites": 33,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -926,7 +977,7 @@
         "images/vinted-10794296799-2.jpg",
         "images/vinted-10794296799-3.jpg"
       ],
-      "favourites": 37,
+      "favourites": 38,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -981,7 +1032,7 @@
         "images/vinted-10775609402-2.jpg",
         "images/vinted-10775609402-3.jpg"
       ],
-      "favourites": 89,
+      "favourites": 90,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1196,7 +1247,7 @@
         "images/vinted-10686079177-2.jpg",
         "images/vinted-10686079177-3.jpg"
       ],
-      "favourites": 144,
+      "favourites": 143,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1251,7 +1302,7 @@
         "images/vinted-10685433080-2.jpg",
         "images/vinted-10685433080-3.jpg"
       ],
-      "favourites": 44,
+      "favourites": 45,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1416,7 +1467,7 @@
         "images/vinted-10615882258-2.jpg",
         "images/vinted-10615882258-3.jpg"
       ],
-      "favourites": 95,
+      "favourites": 96,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1517,7 +1568,7 @@
         "images/vinted-10600140497-2.jpg",
         "images/vinted-10600140497-3.jpg"
       ],
-      "favourites": 110,
+      "favourites": 111,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1619,7 +1670,7 @@
         "images/vinted-10554333040-2.jpg",
         "images/vinted-10554333040-3.jpg"
       ],
-      "favourites": 64,
+      "favourites": 65,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1674,7 +1725,7 @@
         "images/vinted-10546429650-2.jpg",
         "images/vinted-10546429650-3.jpg"
       ],
-      "favourites": 31,
+      "favourites": 32,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1729,7 +1780,7 @@
         "images/vinted-10514142547-2.jpg",
         "images/vinted-10514142547-3.jpg"
       ],
-      "favourites": 38,
+      "favourites": 39,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1784,7 +1835,7 @@
         "images/vinted-10513562820-2.jpg",
         "images/vinted-10513562820-3.jpg"
       ],
-      "favourites": 53,
+      "favourites": 52,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -2045,7 +2096,7 @@
         "images/vinted-10401947975-2.jpg",
         "images/vinted-10401947975-3.jpg"
       ],
-      "favourites": 9,
+      "favourites": 10,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -2264,7 +2315,7 @@
         "images/vinted-10326324598-2.jpg",
         "images/vinted-10326324598-3.jpg"
       ],
-      "favourites": 19,
+      "favourites": 20,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -3448,7 +3499,7 @@
         "images/vinted-10104577760-2.jpg",
         "images/vinted-10104577760-3.jpg"
       ],
-      "favourites": 4,
+      "favourites": 5,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -4079,7 +4130,7 @@
         "images/vinted-9843116673-2.jpg",
         "images/vinted-9843116673-3.jpg"
       ],
-      "favourites": 2,
+      "favourites": 3,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -4842,7 +4893,7 @@
         "images/vinted-9686505544-2.jpg",
         "images/vinted-9686505544-3.jpg"
       ],
-      "favourites": 40,
+      "favourites": 41,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -5003,7 +5054,7 @@
         "images/vinted-9649545514-2.jpg",
         "images/vinted-9649545514-3.jpg"
       ],
-      "favourites": 8,
+      "favourites": 9,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -6615,7 +6666,7 @@
         "images/vinted-9565320171-2.jpg",
         "images/vinted-9565320171-3.jpg"
       ],
-      "favourites": 18,
+      "favourites": 17,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -10057,7 +10108,7 @@
         "images/vinted-9311631498-2.jpg",
         "images/vinted-9311631498-3.jpg"
       ],
-      "favourites": 17,
+      "favourites": 18,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -10112,7 +10163,7 @@
         "images/vinted-9311521689-2.jpg",
         "images/vinted-9311521689-3.jpg"
       ],
-      "favourites": 25,
+      "favourites": 26,
       "reserved": false,
       "sold": false,
       "featured": false,
