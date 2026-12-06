@@ -10,9 +10,37 @@
     "  since    the date this string first appeared on the site",
     "  changed  the date its English last changed; equals `since` until it is edited"
   ],
-  "generated": "2026-12-05T06:18:24.836Z",
-  "count": 4712,
+  "generated": "2026-12-06T06:20:41.979Z",
+  "count": 4717,
   "entries": {
+    "item.11092360338.title": {
+      "text": "Warm boots by TOMS | Faux fur lined leather boots | Hippie retro boho | luxury bohemian",
+      "src": "e5437b1454c8",
+      "where": "item 11092360338 — title",
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
+    },
+    "item.11092360338.description": {
+      "text": "Slip on moccasin mid calf boots with a woven blanket calf. \nLined with faux fur. \nSuper warm. \nKnit fabric outside with added warmth. \nWoven suede leather tie chord around ankle/calf. \nHardly worn. \nSize EU 36, 22.5 cm. \n\n#suede #warmwinterboots #warmboots #tomsnepal #toms #knit #hippie #retro #vintage #artsy #boho #bohemian #ethnic",
+      "src": "04e0cfaea60c",
+      "where": "item 11092360338 — description",
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
+    },
+    "attr.condition.very-good": {
+      "text": "Very good",
+      "src": "06a2935e6f57",
+      "where": "condition — used across the shop",
+      "since": "",
+      "changed": ""
+    },
+    "attr.color.grey": {
+      "text": "Grey",
+      "src": "d4ac58091b02",
+      "where": "color — used across the shop",
+      "since": "",
+      "changed": ""
+    },
     "item.11081135293.title": {
       "text": "Handcrafted Crochet Holiday Dolls | Handmade in Himalayas | Woollen festival elf and cosy bunny",
       "src": "7e08cba5406d",
@@ -124,13 +152,6 @@
       "where": "item 11012929167 — description",
       "since": "2026-11-30",
       "changed": "2026-11-30"
-    },
-    "attr.condition.very-good": {
-      "text": "Very good",
-      "src": "06a2935e6f57",
-      "where": "condition — used across the shop",
-      "since": "",
-      "changed": ""
     },
     "item.10994372482.title": {
       "text": "Om Artwork | Traditional Folk Art from Himalayas | Framed Om Spiritual Hindu Healing Art",
@@ -306,13 +327,6 @@
       "where": "item 10877542181 — description",
       "since": "2026-11-20",
       "changed": "2026-11-20"
-    },
-    "attr.color.grey": {
-      "text": "Grey",
-      "src": "d4ac58091b02",
-      "where": "color — used across the shop",
-      "since": "",
-      "changed": ""
     },
     "item.10837788244.title": {
       "text": "Quilted Cotton Yoga Mat Bag | Boho Handmade Yoga Carrier with Zipper Pocket and Adjustable Strap",
@@ -831,20 +845,6 @@
       "where": "color — used across the shop",
       "since": "",
       "changed": ""
-    },
-    "item.10270021516.title": {
-      "text": "TOMS Ankle Boots | Nepal Boots Slip-On Aztec | Ethnic boho winter wool boots",
-      "src": "8ccfacd2bbaa",
-      "where": "item 10270021516 — title",
-      "since": "2026-10-07",
-      "changed": "2026-11-22"
-    },
-    "item.10270021516.description": {
-      "text": "Authentic Toms Nepal ankle boots.\nMid calf. \nSize: 36\nVery good condition, worn a few times. Clean, no damage.\nBrown-gray suede leather + canvas and yarn from Nepal (turquoise/ green/brown)\nLined with soft faux fur for warmth and comfort. \nInsole length: 23 cm\nLeather lacing around shaft for both added style and secure fit.",
-      "src": "cd00af397f28",
-      "where": "item 10270021516 — description",
-      "since": "2026-10-07",
-      "changed": "2026-10-07"
     },
     "item.10258466326.title": {
       "text": "Ethnic Shirt with Hindu Sacred Symbols Shirt | Indian Spiritual Kurta | Vintage Clothes Yoga Namaste",
@@ -4927,26 +4927,26 @@
       "since": "",
       "changed": ""
     },
-    "text.f7398b465f78": {
-      "text": "157 reviews on Vinted →",
-      "src": "f7398b465f78",
+    "text.032fbf13740b": {
+      "text": "158 reviews on Vinted →",
+      "src": "032fbf13740b",
       "where": "page text — first seen on index.html",
-      "since": "2026-12-04",
-      "changed": "2026-12-04"
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
     },
-    "text.6bb0be40cc86": {
-      "text": "Rated 5.0 out of 5 from 157 buyer reviews. Read them on Vinted (opens in a new tab).",
-      "src": "6bb0be40cc86",
+    "text.7fad59491b55": {
+      "text": "Rated 5.0 out of 5 from 158 buyer reviews. Read them on Vinted (opens in a new tab).",
+      "src": "7fad59491b55",
       "where": "page text — first seen on index.html",
-      "since": "2026-12-04",
-      "changed": "2026-12-04"
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
     },
-    "text.c635e03f7b25": {
-      "text": "503 pieces",
-      "src": "c635e03f7b25",
+    "text.cf0e2e17e04b": {
+      "text": "504 pieces",
+      "src": "cf0e2e17e04b",
       "where": "page text — first seen on index.html",
-      "since": "2026-12-04",
-      "changed": "2026-12-04"
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
     },
     "text.7f80a29b8b31": {
       "text": "kurtas · sarees · sets",
@@ -5130,12 +5130,12 @@
       "since": "",
       "changed": ""
     },
-    "text.111d27cdfc78": {
-      "text": "1748 pieces for sale · 187 sold",
-      "src": "111d27cdfc78",
+    "text.17f35b8fbc24": {
+      "text": "1748 pieces for sale · 188 sold",
+      "src": "17f35b8fbc24",
       "where": "page text — first seen on index.html",
-      "since": "2026-12-05",
-      "changed": "2026-12-05"
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
     },
     "text.f46ea5ea90b2": {
       "text": "Open the wardrobe →",
@@ -7153,19 +7153,19 @@
       "since": "2026-08-28",
       "changed": "2026-08-28"
     },
-    "text.5c30c16e8fc3": {
-      "text": "Set of two handmade crochet holiday dolls—a brown bunny with cream ears and striped torso on the left, and a festive elf or helper wearing a green…",
-      "src": "5c30c16e8fc3",
+    "text.f8703e1bbcd8": {
+      "text": "Slip on moccasin mid calf boots with a woven blanket calf. Lined with faux fur. Super warm. Knit fabric outside with added warmth. Woven suede…",
+      "src": "f8703e1bbcd8",
       "where": "page text — first seen on wardrobe.html",
-      "since": "2026-12-05",
-      "changed": "2026-12-05"
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
     },
-    "text.84a1642387bf": {
-      "text": "New without tags · Multicolour",
-      "src": "84a1642387bf",
+    "text.320803ef0d88": {
+      "text": "Very good · Grey · 36",
+      "src": "320803ef0d88",
       "where": "page text — first seen on wardrobe.html",
-      "since": "",
-      "changed": ""
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
     },
     "text.c16236ad956c": {
       "text": "Ask about this piece",
@@ -7177,6 +7177,20 @@
     "text.85f061ad9f47": {
       "text": "— opens WhatsApp in a new tab",
       "src": "85f061ad9f47",
+      "where": "page text — first seen on wardrobe.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.5c30c16e8fc3": {
+      "text": "Set of two handmade crochet holiday dolls—a brown bunny with cream ears and striped torso on the left, and a festive elf or helper wearing a green…",
+      "src": "5c30c16e8fc3",
+      "where": "page text — first seen on wardrobe.html",
+      "since": "2026-12-05",
+      "changed": "2026-12-05"
+    },
+    "text.84a1642387bf": {
+      "text": "New without tags · Multicolour",
+      "src": "84a1642387bf",
       "where": "page text — first seen on wardrobe.html",
       "since": "",
       "changed": ""
@@ -7202,12 +7216,12 @@
       "since": "2026-12-03",
       "changed": "2026-12-03"
     },
-    "text.ba843804d558": {
-      "text": "26 people have saved this on Vinted",
-      "src": "ba843804d558",
+    "text.5eec6b71b8e5": {
+      "text": "27 people have saved this on Vinted",
+      "src": "5eec6b71b8e5",
       "where": "page text — first seen on wardrobe.html",
-      "since": "",
-      "changed": ""
+      "since": "2026-12-03",
+      "changed": "2026-12-03"
     },
     "text.f55e3f5ece4d": {
       "text": "Quilted polyester fabric with prints of classic travel camper van, wildflowers and butterflies. Retro 1970s aesthetic. Spacious and lightweight.…",
@@ -7222,13 +7236,6 @@
       "where": "page text — first seen on wardrobe.html",
       "since": "2026-11-21",
       "changed": "2026-11-21"
-    },
-    "text.5eec6b71b8e5": {
-      "text": "27 people have saved this on Vinted",
-      "src": "5eec6b71b8e5",
-      "where": "page text — first seen on wardrobe.html",
-      "since": "2026-12-03",
-      "changed": "2026-12-03"
     },
     "text.b441aa807047": {
       "text": "Hot pink colour and soft warm wool blend fabric sweater. Size label says M but fits L to XL as well thanks to stretchy oversize fit. Armpit to…",
@@ -7461,12 +7468,12 @@
       "since": "2026-11-25",
       "changed": "2026-11-25"
     },
-    "text.ccccc0b9f647": {
-      "text": "8 people have saved this on Vinted",
-      "src": "ccccc0b9f647",
+    "text.4a51407894f6": {
+      "text": "9 people have saved this on Vinted",
+      "src": "4a51407894f6",
       "where": "page text — first seen on wardrobe.html",
-      "since": "",
-      "changed": ""
+      "since": "2026-09-04",
+      "changed": "2026-09-04"
     },
     "text.8ffb4fc2db93": {
       "text": "Flowy, long scarf with handprinted Om 🕉️, spiritual symbols and Om Namah Shivay. Made from super soft fabric, Rayon. Unisex. I have 3 other colours…",
@@ -7692,6 +7699,13 @@
       "since": "2026-11-17",
       "changed": "2026-11-17"
     },
+    "text.4e295b703185": {
+      "text": "18 people have saved this on Vinted",
+      "src": "4e295b703185",
+      "where": "page text — first seen on wardrobe.html",
+      "since": "",
+      "changed": ""
+    },
     "text.26bd4243b5ac": {
       "text": "Boho, maximalist, vintage-inspired ring. Texture meets movement 🪩 Has lovely features of wide textured band with 4 dangling polished ball charms…",
       "src": "26bd4243b5ac",
@@ -7860,12 +7874,12 @@
       "since": "2026-11-14",
       "changed": "2026-11-14"
     },
-    "text.a5f1230c4fc8": {
-      "text": "89 people have saved this on Vinted",
-      "src": "a5f1230c4fc8",
+    "text.9508cc440ce9": {
+      "text": "92 people have saved this on Vinted",
+      "src": "9508cc440ce9",
       "where": "page text — first seen on wardrobe.html",
-      "since": "2026-12-05",
-      "changed": "2026-12-05"
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
     },
     "text.b581911a7388": {
       "text": "Hammered copper bracelet and ring set with magnets. Adjustable bracelet. Unisex design. In ancient ayurveda, copper helps in healing by balancing…",
@@ -7873,20 +7887,6 @@
       "where": "page text — first seen on wardrobe.html",
       "since": "2026-11-13",
       "changed": "2026-11-13"
-    },
-    "text.27448566af05": {
-      "text": "12 people have saved this on Vinted",
-      "src": "27448566af05",
-      "where": "page text — first seen on wardrobe.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.f0c66d57facf": {
-      "text": "Bought in Japan. One of a kind manga interpretation of Franz Kafka, graphic novel in English, paperback, 176 pages. Nine Kafka stories including The…",
-      "src": "f0c66d57facf",
-      "where": "page text — first seen on wardrobe.html",
-      "since": "2026-11-12",
-      "changed": "2026-11-12"
     },
     "text.1f830fdb0960": {
       "text": "reviews on Vinted",
@@ -13397,6 +13397,20 @@
       "since": "2026-08-27",
       "changed": "2026-08-27"
     },
+    "text.27448566af05": {
+      "text": "12 people have saved this on Vinted",
+      "src": "27448566af05",
+      "where": "page text — first seen on wardrobe/2.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.f0c66d57facf": {
+      "text": "Bought in Japan. One of a kind manga interpretation of Franz Kafka, graphic novel in English, paperback, 176 pages. Nine Kafka stories including The…",
+      "src": "f0c66d57facf",
+      "where": "page text — first seen on wardrobe/2.html",
+      "since": "2026-11-12",
+      "changed": "2026-11-12"
+    },
     "text.fea856223973": {
       "text": "10 people have saved this on Vinted",
       "src": "fea856223973",
@@ -13432,12 +13446,12 @@
       "since": "",
       "changed": ""
     },
-    "text.c85b9112719b": {
-      "text": "146 people have saved this on Vinted",
-      "src": "c85b9112719b",
+    "text.4ecbbf983dc4": {
+      "text": "148 people have saved this on Vinted",
+      "src": "4ecbbf983dc4",
       "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-12-05",
-      "changed": "2026-12-05"
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
     },
     "text.495201cc569f": {
       "text": "Quilted yoga mat bag. Unique hand block printed design handmade by skilled artisans in Rajasthan India. Quilted stitching gives it structure,…",
@@ -13488,12 +13502,12 @@
       "since": "2026-09-22",
       "changed": "2026-09-22"
     },
-    "text.e019d9b6b15a": {
-      "text": "97 people have saved this on Vinted",
-      "src": "e019d9b6b15a",
+    "text.57ac7ac37266": {
+      "text": "98 people have saved this on Vinted",
+      "src": "57ac7ac37266",
       "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-10-31",
-      "changed": "2026-10-31"
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
     },
     "text.d05957081f76": {
       "text": "Quilted yoga mat bag hand made by skilled artisans in Rajasthan India. 100% cotton and hand block print. Quilted stitching gives it structure,…",
@@ -13509,12 +13523,12 @@
       "since": "2026-11-01",
       "changed": "2026-11-01"
     },
-    "text.d0040ed4cb13": {
-      "text": "112 people have saved this on Vinted",
-      "src": "d0040ed4cb13",
+    "text.ce049cc90b04": {
+      "text": "110 people have saved this on Vinted",
+      "src": "ce049cc90b04",
       "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-12-05",
-      "changed": "2026-12-05"
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
     },
     "text.0781b414e2e0": {
       "text": "Beautiful hand block printed tote bag, crafted by skilled artisans from Rajasthan India. Each piece is printed by hand, making every tote unique and…",
@@ -13522,13 +13536,6 @@
       "where": "page text — first seen on wardrobe/2.html",
       "since": "2026-10-31",
       "changed": "2026-10-31"
-    },
-    "text.4a51407894f6": {
-      "text": "9 people have saved this on Vinted",
-      "src": "4a51407894f6",
-      "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-09-04",
-      "changed": "2026-09-04"
     },
     "text.a97e18a59fda": {
       "text": "Embossed depiction of Lord Krishna playing the flute alongside Radha, accented with colorful and silver enamel work (meenakari) on their attire and…",
@@ -13670,12 +13677,12 @@
       "since": "2026-10-24",
       "changed": "2026-10-24"
     },
-    "text.c6006eb7156b": {
-      "text": "52 people have saved this on Vinted",
-      "src": "c6006eb7156b",
+    "text.ac0e628ebacf": {
+      "text": "53 people have saved this on Vinted",
+      "src": "ac0e628ebacf",
       "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-12-04",
-      "changed": "2026-12-04"
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
     },
     "text.bbdc5e20ea3d": {
       "text": "Carry yoga essentials in style with this Handmade Quilted Cotton Yoga Mat Bag, beautifully handcrafted by skilled artisans in Jaipur, India. Made…",
@@ -13701,6 +13708,13 @@
     "text.2f1561dfcb63": {
       "text": "Very good · Multicolour",
       "src": "2f1561dfcb63",
+      "where": "page text — first seen on wardrobe/2.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.13412caa3780": {
+      "text": "4 people have saved this on Vinted",
+      "src": "13412caa3780",
       "where": "page text — first seen on wardrobe/2.html",
       "since": "",
       "changed": ""
@@ -13761,6 +13775,13 @@
       "since": "",
       "changed": ""
     },
+    "text.f5c5089f35bc": {
+      "text": "13 people have saved this on Vinted",
+      "src": "f5c5089f35bc",
+      "where": "page text — first seen on wardrobe/2.html",
+      "since": "2026-09-02",
+      "changed": "2026-09-02"
+    },
     "text.e1adde12091c": {
       "text": "I have total 5 colours in different variations of sacred symbols, in case you are interested in different colour and pattern (see last image, dark…",
       "src": "e1adde12091c",
@@ -13775,12 +13796,12 @@
       "since": "2026-10-08",
       "changed": "2026-10-08"
     },
-    "text.d9239828b2de": {
-      "text": "20 people have saved this on Vinted",
-      "src": "d9239828b2de",
+    "text.eeb96019d372": {
+      "text": "22 people have saved this on Vinted",
+      "src": "eeb96019d372",
       "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-09-30",
-      "changed": "2026-09-30"
+      "since": "2026-12-01",
+      "changed": "2026-12-01"
     },
     "text.ca094fcccfa2": {
       "text": "I have 5 different colours (see last image). Price for one. Let me know in message if you prefer any other colour. Made in Varanasi, India.…",
@@ -13795,13 +13816,6 @@
       "where": "page text — first seen on wardrobe/2.html",
       "since": "",
       "changed": ""
-    },
-    "text.2971862d4fbe": {
-      "text": "11 people have saved this on Vinted",
-      "src": "2971862d4fbe",
-      "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-09-05",
-      "changed": "2026-09-05"
     },
     "text.db41adc135cc": {
       "text": "Unique miniature piece that blends the cobra’s power with the calm of a Buddhist master in deep meditation. Full of intricate details such as the…",
@@ -13845,6 +13859,13 @@
       "since": "2026-09-16",
       "changed": "2026-09-16"
     },
+    "text.2971862d4fbe": {
+      "text": "11 people have saved this on Vinted",
+      "src": "2971862d4fbe",
+      "where": "page text — first seen on wardrobe/2.html",
+      "since": "2026-09-05",
+      "changed": "2026-09-05"
+    },
     "text.297f9509ac42": {
       "text": "New without tags · Light blue · L",
       "src": "297f9509ac42",
@@ -13865,27 +13886,6 @@
       "where": "page text — first seen on wardrobe/2.html",
       "since": "2026-10-08",
       "changed": "2026-10-08"
-    },
-    "text.13412caa3780": {
-      "text": "4 people have saved this on Vinted",
-      "src": "13412caa3780",
-      "where": "page text — first seen on wardrobe/2.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.65357a0d4c80": {
-      "text": "Authentic Toms Nepal ankle boots. Mid calf. Size: 36 Very good condition, worn a few times. Clean, no damage. Brown-gray suede leather + canvas and…",
-      "src": "65357a0d4c80",
-      "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-10-07",
-      "changed": "2026-10-07"
-    },
-    "text.45023b4bf515": {
-      "text": "Very good · Multicolour · 36",
-      "src": "45023b4bf515",
-      "where": "page text — first seen on wardrobe/2.html",
-      "since": "2026-10-07",
-      "changed": "2026-10-07"
     },
     "text.a4e855914ca8": {
       "text": "Page 2 of 41",
@@ -19732,6 +19732,13 @@
       "since": "2026-09-13",
       "changed": "2026-09-13"
     },
+    "text.ccccc0b9f647": {
+      "text": "8 people have saved this on Vinted",
+      "src": "ccccc0b9f647",
+      "where": "page text — first seen on wardrobe/3.html",
+      "since": "",
+      "changed": ""
+    },
     "text.8f2704a792cf": {
       "text": "Brighten up your living space with this chic square wall mirror set in a thick natural light-wood frame. Retails new for around €25. Its sleek…",
       "src": "8f2704a792cf",
@@ -24401,13 +24408,6 @@
       "since": "2026-12-05",
       "changed": "2026-12-05"
     },
-    "text.f5c5089f35bc": {
-      "text": "13 people have saved this on Vinted",
-      "src": "f5c5089f35bc",
-      "where": "page text — first seen on wardrobe/37.html",
-      "since": "2026-09-02",
-      "changed": "2026-09-02"
-    },
     "text.155202a6326d": {
       "text": "Crescent-shaped crossbody bag. Has a sleek single-compartment interior secured by a top zip closure, complete with internal pockets. Finished with…",
       "src": "155202a6326d",
@@ -24597,13 +24597,6 @@
       "since": "2026-11-14",
       "changed": "2026-11-14"
     },
-    "text.4e295b703185": {
-      "text": "18 people have saved this on Vinted",
-      "src": "4e295b703185",
-      "where": "page text — first seen on wardrobe/37.html",
-      "since": "",
-      "changed": ""
-    },
     "text.278d4f2fe6c7": {
       "text": "Quilted polyester bag with prints of retro camper van, butterflies, wildflowers. Beautiful whimsical 1970s vintage aesthetic. Large and lightweight.…",
       "src": "278d4f2fe6c7",
@@ -24764,6 +24757,13 @@
       "where": "page text — first seen on wardrobe/37.html",
       "since": "2026-11-01",
       "changed": "2026-11-01"
+    },
+    "text.e019d9b6b15a": {
+      "text": "97 people have saved this on Vinted",
+      "src": "e019d9b6b15a",
+      "where": "page text — first seen on wardrobe/37.html",
+      "since": "2026-10-31",
+      "changed": "2026-10-31"
     },
     "text.4ea3589f1e1f": {
       "text": "Quilted polyester duffel bag with printed camper van and wildflowers. Lightweight and large capacity. Whimsical, 70s aesthetic with hippie camper…",
@@ -25262,6 +25262,27 @@
       "since": "2026-10-07",
       "changed": "2026-10-07"
     },
+    "text.8ccfacd2bbaa": {
+      "text": "TOMS Ankle Boots | Nepal Boots Slip-On Aztec | Ethnic boho winter wool boots",
+      "src": "8ccfacd2bbaa",
+      "where": "page text — first seen on wardrobe/38.html",
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
+    },
+    "text.65357a0d4c80": {
+      "text": "Authentic Toms Nepal ankle boots. Mid calf. Size: 36 Very good condition, worn a few times. Clean, no damage. Brown-gray suede leather + canvas and…",
+      "src": "65357a0d4c80",
+      "where": "page text — first seen on wardrobe/38.html",
+      "since": "2026-10-07",
+      "changed": "2026-10-07"
+    },
+    "text.45023b4bf515": {
+      "text": "Very good · Multicolour · 36",
+      "src": "45023b4bf515",
+      "where": "page text — first seen on wardrobe/38.html",
+      "since": "2026-10-07",
+      "changed": "2026-10-07"
+    },
     "text.37c6b44a6162": {
       "text": "Hippie Blanket | Mandala Picnic Sofa Throw Tapestry | Boho Decor | Yoga Namaste",
       "src": "37c6b44a6162",
@@ -25731,20 +25752,6 @@
       "since": "2026-09-11",
       "changed": "2026-09-11"
     },
-    "text.0f7594f2bb69": {
-      "text": "Silver Mushroom Earrings Fungi Magic Charm | Boho whimsical hippie vintage jewellery",
-      "src": "0f7594f2bb69",
-      "where": "page text — first seen on wardrobe/38.html",
-      "since": "2026-10-16",
-      "changed": "2026-10-16"
-    },
-    "text.cdc4d8ec86dc": {
-      "text": "Mushroom / fungi inspired design earrings. 3 mushroom charms on each earring Secure and easy-to-use hoop latch. Oxidized plated silver over a…",
-      "src": "cdc4d8ec86dc",
-      "where": "page text — first seen on wardrobe/38.html",
-      "since": "2026-09-11",
-      "changed": "2026-09-11"
-    },
     "text.a098ce39fd1c": {
       "text": "Page 38 of 41",
       "src": "a098ce39fd1c",
@@ -25758,6 +25765,20 @@
       "where": "page text — first seen on wardrobe/39.html",
       "since": "2026-10-21",
       "changed": "2026-10-21"
+    },
+    "text.0f7594f2bb69": {
+      "text": "Silver Mushroom Earrings Fungi Magic Charm | Boho whimsical hippie vintage jewellery",
+      "src": "0f7594f2bb69",
+      "where": "page text — first seen on wardrobe/39.html",
+      "since": "2026-10-16",
+      "changed": "2026-10-16"
+    },
+    "text.cdc4d8ec86dc": {
+      "text": "Mushroom / fungi inspired design earrings. 3 mushroom charms on each earring Secure and easy-to-use hoop latch. Oxidized plated silver over a…",
+      "src": "cdc4d8ec86dc",
+      "where": "page text — first seen on wardrobe/39.html",
+      "since": "2026-09-11",
+      "changed": "2026-09-11"
     },
     "text.4f3aac8a259f": {
       "text": "Peruvian Alpaca Llama Keychain Handmade Alpaca Wool | Memorabilia Collectible Vintage Boho",
@@ -25947,6 +25968,13 @@
       "where": "page text — first seen on wardrobe/39.html",
       "since": "2026-10-01",
       "changed": "2026-10-01"
+    },
+    "text.d9239828b2de": {
+      "text": "20 people have saved this on Vinted",
+      "src": "d9239828b2de",
+      "where": "page text — first seen on wardrobe/39.html",
+      "since": "2026-09-30",
+      "changed": "2026-09-30"
     },
     "text.2000e314544b": {
       "text": "Master the ancient art of strategy with this complete magnetic folding Go game set featuring a portable board and full magnetic black and white…",
@@ -26459,20 +26487,6 @@
       "since": "",
       "changed": ""
     },
-    "text.368d035790ef": {
-      "text": "Floral Lotus Print Kaftan Beach Cover-Up – Size L",
-      "src": "368d035790ef",
-      "where": "page text — first seen on wardrobe/39.html",
-      "since": "",
-      "changed": ""
-    },
-    "text.92dc29422911": {
-      "text": "Beautiful lightweight kaftan in a gorgeous lotus floral print. Olive/khaki brown base covered in painterly lotus flowers and leaves — pinks, teal,…",
-      "src": "92dc29422911",
-      "where": "page text — first seen on wardrobe/39.html",
-      "since": "",
-      "changed": ""
-    },
     "text.462d4852e6b7": {
       "text": "Page 39 of 41",
       "src": "462d4852e6b7",
@@ -26781,6 +26795,13 @@
       "since": "2026-09-02",
       "changed": "2026-09-02"
     },
+    "text.c99c07999b7c": {
+      "text": "34 people have saved this on Vinted",
+      "src": "c99c07999b7c",
+      "where": "page text — first seen on wardrobe/4.html",
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
+    },
     "text.aa9b83be445b": {
       "text": "Stand in solidary with this striking Palestine protest sash featuring vibrant flag colors, traditional keffiyeh patterns, and anti-colonial emblem…",
       "src": "aa9b83be445b",
@@ -27019,6 +27040,20 @@
       "since": "2026-11-08",
       "changed": "2026-11-08"
     },
+    "text.368d035790ef": {
+      "text": "Floral Lotus Print Kaftan Beach Cover-Up – Size L",
+      "src": "368d035790ef",
+      "where": "page text — first seen on wardrobe/40.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.92dc29422911": {
+      "text": "Beautiful lightweight kaftan in a gorgeous lotus floral print. Olive/khaki brown base covered in painterly lotus flowers and leaves — pinks, teal,…",
+      "src": "92dc29422911",
+      "where": "page text — first seen on wardrobe/40.html",
+      "since": "",
+      "changed": ""
+    },
     "text.bbf2f9608533": {
       "text": "Indian Cotton Khadi Full Sleeve Summer Shirt | With Tassle",
       "src": "bbf2f9608533",
@@ -27218,6 +27253,13 @@
     "text.7ef28c75a536": {
       "text": "Haruki Murakami Norwegian Wood Multi Million Copy Bestseller",
       "src": "7ef28c75a536",
+      "where": "page text — first seen on wardrobe/40.html",
+      "since": "",
+      "changed": ""
+    },
+    "text.ba843804d558": {
+      "text": "26 people have saved this on Vinted",
+      "src": "ba843804d558",
       "where": "page text — first seen on wardrobe/40.html",
       "since": "",
       "changed": ""
@@ -27740,20 +27782,6 @@
       "since": "",
       "changed": ""
     },
-    "text.580a0cb0d3c4": {
-      "text": "best book on pakistan Daniyal Mueenuddin – Pakistan Short Story Collection, English Paperback",
-      "src": "580a0cb0d3c4",
-      "where": "page text — first seen on wardrobe/40.html",
-      "since": "2026-09-14",
-      "changed": "2026-09-14"
-    },
-    "text.654635e30f99": {
-      "text": "Interlinked short stories set in rural and urban Pakistan, orbiting the household of a wealthy feudal landowner and the servants, relatives, and…",
-      "src": "654635e30f99",
-      "where": "page text — first seen on wardrobe/40.html",
-      "since": "",
-      "changed": ""
-    },
     "text.722ab5f471b4": {
       "text": "Page 40 of 41",
       "src": "722ab5f471b4",
@@ -27767,6 +27795,20 @@
       "where": "page text — first seen on wardrobe/41.html",
       "since": "2026-11-29",
       "changed": "2026-11-29"
+    },
+    "text.580a0cb0d3c4": {
+      "text": "best book on pakistan Daniyal Mueenuddin – Pakistan Short Story Collection, English Paperback",
+      "src": "580a0cb0d3c4",
+      "where": "page text — first seen on wardrobe/41.html",
+      "since": "2026-09-14",
+      "changed": "2026-09-14"
+    },
+    "text.654635e30f99": {
+      "text": "Interlinked short stories set in rural and urban Pakistan, orbiting the household of a wealthy feudal landowner and the servants, relatives, and…",
+      "src": "654635e30f99",
+      "where": "page text — first seen on wardrobe/41.html",
+      "since": "",
+      "changed": ""
     },
     "text.c282d80e1c08": {
       "text": "2022 Pulitzer Prize for Fiction The Netanyahus – Joshua Cohen Winner, 2022 Pulitzer Prize",
@@ -28034,12 +28076,12 @@
       "since": "",
       "changed": ""
     },
-    "text.f28633d62a20": {
-      "text": "61 people have saved this on Vinted",
-      "src": "f28633d62a20",
+    "text.ca8f5b7a2243": {
+      "text": "62 people have saved this on Vinted",
+      "src": "ca8f5b7a2243",
       "where": "page text — first seen on wardrobe/5.html",
-      "since": "2026-12-05",
-      "changed": "2026-12-05"
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
     },
     "text.8bb617b39993": {
       "text": "A quietly devastating novel about a humble couple exiled by their own families for marrying without consent, whose fragile peace is shattered when a…",
@@ -28348,13 +28390,6 @@
       "where": "page text — first seen on wardrobe/5.html",
       "since": "",
       "changed": ""
-    },
-    "text.eeb96019d372": {
-      "text": "22 people have saved this on Vinted",
-      "src": "eeb96019d372",
-      "where": "page text — first seen on wardrobe/5.html",
-      "since": "2026-12-01",
-      "changed": "2026-12-01"
     },
     "text.90f447df7d89": {
       "text": "Gold-toned jewellery set featuring a dramatic layered collar necklace, matching hoop earrings, a structured cuff bracelet, and a statement ring.…",
@@ -28790,12 +28825,12 @@
       "since": "",
       "changed": ""
     },
-    "text.8a584c2acf9b": {
-      "text": "56 people have saved this on Vinted",
-      "src": "8a584c2acf9b",
+    "text.7e64ae5c8184": {
+      "text": "55 people have saved this on Vinted",
+      "src": "7e64ae5c8184",
       "where": "page text — first seen on wardrobe/6.html",
-      "since": "2026-11-21",
-      "changed": "2026-11-21"
+      "since": "2026-12-06",
+      "changed": "2026-12-06"
     },
     "text.a537fdc7deab": {
       "text": "Gorgeous wide-leg palazzo trousers in authentic cotton from Nigeria, in a stunning batik-style print of mandala florals in warm brown, mustard, sage…",
@@ -30701,6 +30736,13 @@
       "since": "",
       "changed": ""
     },
+    "text.b8b5125225fa": {
+      "text": "Toms",
+      "src": "b8b5125225fa",
+      "where": "page text — first seen on wardrobe/fashion.html",
+      "since": "2026-10-07",
+      "changed": "2026-10-07"
+    },
     "text.52b9f565921c": {
       "text": "Beverly Hills Polo Club",
       "src": "52b9f565921c",
@@ -30805,13 +30847,6 @@
       "where": "page text — first seen on wardrobe/fashion.html",
       "since": "2026-10-10",
       "changed": "2026-10-10"
-    },
-    "text.b8b5125225fa": {
-      "text": "Toms",
-      "src": "b8b5125225fa",
-      "where": "page text — first seen on wardrobe/fashion.html",
-      "since": "2026-10-07",
-      "changed": "2026-10-07"
     },
     "text.5c8c6e6dd44d": {
       "text": "Handmade Beauty",

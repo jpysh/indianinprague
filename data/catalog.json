@@ -1,12 +1,67 @@
 {
-  "syncedAt": "2026-12-05T06:15:14.022Z",
+  "syncedAt": "2026-12-06T06:15:15.652Z",
   "rate": {
     "czkPerEur": 24.398,
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-06",
     "source": "ECB"
   },
   "count": 191,
   "items": [
+    {
+      "id": "11092360338",
+      "title": "Warm boots by TOMS | Faux fur lined leather boots | Hippie retro boho | luxury bohemian",
+      "priceCzk": 499,
+      "priceEur": 20,
+      "brand": "Toms",
+      "size": "36",
+      "sizeGroup": "36",
+      "condition": {
+        "en": "Very good",
+        "cs": "Very good"
+      },
+      "color": {
+        "en": "Grey",
+        "cs": "Grey"
+      },
+      "category": "Fashion",
+      "vintedCategory": "Women Mid-calf boots",
+      "crumbs": [
+        {
+          "id": 1904,
+          "name": "Women"
+        },
+        {
+          "id": 16,
+          "name": "Shoes"
+        },
+        {
+          "id": 1049,
+          "name": "Boots"
+        },
+        {
+          "id": 2619,
+          "name": "Mid-calf boots"
+        }
+      ],
+      "description": "Slip on moccasin mid calf boots with a woven blanket calf. \nLined with faux fur. \nSuper warm. \nKnit fabric outside with added warmth. \nWoven suede leather tie chord around ankle/calf. \nHardly worn. \nSize EU 36, 22.5 cm. \n\n#suede #warmwinterboots #warmboots #tomsnepal #toms #knit #hippie #retro #vintage #artsy #boho #bohemian #ethnic",
+      "photo": "images/vinted-11092360338-1.jpg",
+      "photos": [
+        "images/vinted-11092360338-1.jpg",
+        "images/vinted-11092360338-2.jpg",
+        "images/vinted-11092360338-3.jpg"
+      ],
+      "favourites": 1,
+      "reserved": false,
+      "sold": false,
+      "featured": false,
+      "hidden": false,
+      "urls": {
+        "cz": "https://www.vinted.cz/items/11092360338-warm-boots-by-toms-faux-fur-lined-leather-boots-hippie-retro-boho-luxury-bohemian",
+        "es": "https://www.vinted.es/items/11092360338-warm-boots-by-toms-faux-fur-lined-leather-boots-hippie-retro-boho-luxury-bohemian",
+        "com": "https://www.vinted.com/items/11092360338-warm-boots-by-toms-faux-fur-lined-leather-boots-hippie-retro-boho-luxury-bohemian",
+        "uk": "https://www.vinted.co.uk/items/11092360338-warm-boots-by-toms-faux-fur-lined-leather-boots-hippie-retro-boho-luxury-bohemian"
+      }
+    },
     {
       "id": "11081135293",
       "title": "Handcrafted Crochet Holiday Dolls | Handmade in Himalayas | Woollen festival elf and cosy bunny",
@@ -152,7 +207,7 @@
         "images/vinted-11049933285-2.jpg",
         "images/vinted-11049933285-3.jpg"
       ],
-      "favourites": 26,
+      "favourites": 27,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -372,7 +427,7 @@
         "images/vinted-10981455232-2.jpg",
         "images/vinted-10981455232-3.jpg"
       ],
-      "favourites": 26,
+      "favourites": 27,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -478,7 +533,7 @@
         "images/vinted-10944305472-2.jpg",
         "images/vinted-10944305472-3.jpg"
       ],
-      "favourites": 8,
+      "favourites": 9,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -926,7 +981,7 @@
         "images/vinted-10836497802-2.jpg",
         "images/vinted-10836497802-3.jpg"
       ],
-      "favourites": 17,
+      "favourites": 18,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1032,7 +1087,7 @@
         "images/vinted-10775609402-2.jpg",
         "images/vinted-10775609402-3.jpg"
       ],
-      "favourites": 89,
+      "favourites": 92,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1247,7 +1302,7 @@
         "images/vinted-10686079177-2.jpg",
         "images/vinted-10686079177-3.jpg"
       ],
-      "favourites": 146,
+      "favourites": 148,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1467,7 +1522,7 @@
         "images/vinted-10615882258-2.jpg",
         "images/vinted-10615882258-3.jpg"
       ],
-      "favourites": 97,
+      "favourites": 98,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1568,7 +1623,7 @@
         "images/vinted-10600140497-2.jpg",
         "images/vinted-10600140497-3.jpg"
       ],
-      "favourites": 112,
+      "favourites": 110,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1835,7 +1890,7 @@
         "images/vinted-10513562820-2.jpg",
         "images/vinted-10513562820-3.jpg"
       ],
-      "favourites": 52,
+      "favourites": 53,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1941,7 +1996,7 @@
         "images/vinted-10423803022-2.jpg",
         "images/vinted-10423803022-3.jpg"
       ],
-      "favourites": 5,
+      "favourites": 4,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -2264,7 +2319,7 @@
         "images/vinted-10346804767-2.jpg",
         "images/vinted-10346804767-3.jpg"
       ],
-      "favourites": 12,
+      "favourites": 13,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -2315,7 +2370,7 @@
         "images/vinted-10326324598-2.jpg",
         "images/vinted-10326324598-3.jpg"
       ],
-      "favourites": 20,
+      "favourites": 22,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -2366,7 +2421,7 @@
         "images/vinted-10326276947-2.jpg",
         "images/vinted-10326276947-3.jpg"
       ],
-      "favourites": 11,
+      "favourites": 12,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -2659,61 +2714,6 @@
         "es": "https://www.vinted.es/items/10286969414-boho-halter-dress-om-namah-shivaya-print",
         "com": "https://www.vinted.com/items/10286969414-boho-halter-dress-om-namah-shivaya-print",
         "uk": "https://www.vinted.co.uk/items/10286969414-boho-halter-dress-om-namah-shivaya-print"
-      }
-    },
-    {
-      "id": "10270021516",
-      "title": "TOMS Ankle Boots | Nepal Boots Slip-On Aztec | Ethnic boho winter wool boots",
-      "priceCzk": 550,
-      "priceEur": 23,
-      "brand": "Toms",
-      "size": "36",
-      "sizeGroup": "36",
-      "condition": {
-        "en": "Very good",
-        "cs": "Velmi dobrý"
-      },
-      "color": {
-        "en": "Multicolour",
-        "cs": "Smíšená"
-      },
-      "category": "Fashion",
-      "vintedCategory": "Women Mid-calf boots",
-      "crumbs": [
-        {
-          "id": 1904,
-          "name": "Women"
-        },
-        {
-          "id": 16,
-          "name": "Shoes"
-        },
-        {
-          "id": 1049,
-          "name": "Boots"
-        },
-        {
-          "id": 2619,
-          "name": "Mid-calf boots"
-        }
-      ],
-      "description": "Authentic Toms Nepal ankle boots.\nMid calf. \nSize: 36\nVery good condition, worn a few times. Clean, no damage.\nBrown-gray suede leather + canvas and yarn from Nepal (turquoise/ green/brown)\nLined with soft faux fur for warmth and comfort. \nInsole length: 23 cm\nLeather lacing around shaft for both added style and secure fit.",
-      "photo": "images/vinted-10270021516-1.jpg",
-      "photos": [
-        "images/vinted-10270021516-1.jpg",
-        "images/vinted-10270021516-2.jpg",
-        "images/vinted-10270021516-3.jpg"
-      ],
-      "favourites": 4,
-      "reserved": false,
-      "sold": false,
-      "featured": false,
-      "hidden": false,
-      "urls": {
-        "cz": "https://www.vinted.cz/items/10270021516-toms-ankle-boots-nepal-boots-slip-on-aztec-ethnic-boho-winter-wool-boots",
-        "es": "https://www.vinted.es/items/10270021516-toms-ankle-boots-nepal-boots-slip-on-aztec-ethnic-boho-winter-wool-boots",
-        "com": "https://www.vinted.com/items/10270021516-toms-ankle-boots-nepal-boots-slip-on-aztec-ethnic-boho-winter-wool-boots",
-        "uk": "https://www.vinted.co.uk/items/10270021516-toms-ankle-boots-nepal-boots-slip-on-aztec-ethnic-boho-winter-wool-boots"
       }
     },
     {
@@ -3298,7 +3298,7 @@
         "images/vinted-10116640143-2.jpg",
         "images/vinted-10116640143-3.jpg"
       ],
-      "favourites": 3,
+      "favourites": 4,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -4358,8 +4358,8 @@
     {
       "id": "9820113596",
       "title": "Palestine Protest Scarf Keffiyeh Satin Anti Colonial Sovereignty Sash",
-      "priceCzk": 169,
-      "priceEur": 7,
+      "priceCzk": 145,
+      "priceEur": 6,
       "brand": "Palestine",
       "size": "",
       "sizeGroup": "",
@@ -4394,7 +4394,7 @@
         "images/vinted-9820113596-2.jpg",
         "images/vinted-9820113596-3.jpg"
       ],
-      "favourites": 33,
+      "favourites": 34,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -5215,7 +5215,7 @@
         "images/vinted-9603839908-2.jpg",
         "images/vinted-9603839908-3.jpg"
       ],
-      "favourites": 13,
+      "favourites": 12,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -5569,7 +5569,7 @@
         "images/vinted-9602838102-2.jpg",
         "images/vinted-9602838102-3.jpg"
       ],
-      "favourites": 61,
+      "favourites": 62,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -6179,7 +6179,7 @@
         "images/vinted-9581381003-2.jpg",
         "images/vinted-9581381003-3.jpg"
       ],
-      "favourites": 5,
+      "favourites": 6,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -6344,7 +6344,7 @@
         "images/vinted-9578974766-2.jpg",
         "images/vinted-9578974766-3.jpg"
       ],
-      "favourites": 9,
+      "favourites": 10,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -6399,7 +6399,7 @@
         "images/vinted-9578313870-2.jpg",
         "images/vinted-9578313870-3.jpg"
       ],
-      "favourites": 1,
+      "favourites": 0,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -7573,7 +7573,7 @@
         "images/vinted-9476315818-2.jpg",
         "images/vinted-9476315818-3.jpg"
       ],
-      "favourites": 4,
+      "favourites": 5,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -9495,7 +9495,7 @@
         "images/vinted-9316357780-2.jpg",
         "images/vinted-9316357780-3.jpg"
       ],
-      "favourites": 26,
+      "favourites": 27,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -10104,7 +10104,7 @@
         "images/vinted-9311521689-2.jpg",
         "images/vinted-9311521689-3.jpg"
       ],
-      "favourites": 26,
+      "favourites": 25,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -10159,7 +10159,7 @@
         "images/vinted-9311368443-2.jpg",
         "images/vinted-9311368443-3.jpg"
       ],
-      "favourites": 56,
+      "favourites": 55,
       "reserved": false,
       "sold": false,
       "featured": false,
