@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-07T06:18:00.363Z",
-  "count": 7948,
+  "generated": "2026-12-08T06:18:07.801Z",
+  "count": 7952,
   "entries": {
     "attr.color.red": {
       "text": "Rete",
@@ -31960,6 +31960,22 @@
     "text.bd16a2491855": {
       "text": "Versatile giacca bomber reversibile da uomo 2 in 1 di Zara Man: due look completamente diversi in un’unica giacca leggera. Lato in tinta unita verde oliva per…",
       "src": "bd16a2491855"
+    },
+    "text.95d4d6eeae10": {
+      "text": "160 recensioni su Vinted →",
+      "src": "95d4d6eeae10"
+    },
+    "text.0cd008b93d27": {
+      "text": "1750 pezzi in vendita · 189 venduti",
+      "src": "0cd008b93d27"
+    },
+    "text.aa97ee8d1ddf": {
+      "text": "151 persone hanno salvato questo articolo su Vinted",
+      "src": "aa97ee8d1ddf"
+    },
+    "text.cceff609968b": {
+      "text": "Valutato 5,0 su 5 in base a 160 recensioni degli acquirenti. Leggetele su Vinted (si apre in una nuova scheda).",
+      "src": "cceff609968b"
     }
   }
 }

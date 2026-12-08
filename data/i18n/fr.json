@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-07T06:17:58.868Z",
-  "count": 7948,
+  "generated": "2026-12-08T06:18:06.811Z",
+  "count": 7952,
   "entries": {
     "attr.color.red": {
       "text": "Réseau",
@@ -31960,6 +31960,22 @@
     "text.bd16a2491855": {
       "text": "Blouson aviateur réversible 2-en-1 polyvalent pour homme de la marque Zara Man : profitez de deux looks totalement différents avec un seul blouson léger. Côté vert olive uni pour…",
       "src": "bd16a2491855"
+    },
+    "text.95d4d6eeae10": {
+      "text": "160 avis sur Vinted →",
+      "src": "95d4d6eeae10"
+    },
+    "text.0cd008b93d27": {
+      "text": "1 750 pièces à vendre · 189 vendues",
+      "src": "0cd008b93d27"
+    },
+    "text.aa97ee8d1ddf": {
+      "text": "151 personnes ont enregistré cette annonce sur Vinted",
+      "src": "aa97ee8d1ddf"
+    },
+    "text.cceff609968b": {
+      "text": "Note de 5,0 sur 5 d'après 160 avis d'acheteurs. Découvrez-les sur Vinted (s'ouvre dans un nouvel onglet).",
+      "src": "cceff609968b"
     }
   }
 }

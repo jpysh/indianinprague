@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-07T06:18:02.190Z",
-  "count": 7948,
+  "generated": "2026-12-08T06:18:08.642Z",
+  "count": 7952,
   "entries": {
     "attr.color.red": {
       "text": "Sieć",
@@ -31960,6 +31960,22 @@
     "text.bd16a2491855": {
       "text": "Wszechstronna męska kurtka bomberowa typu „2 w 1” marki Zara Man – jedna lekka kurtka, dwa zupełnie różne style. Jedna strona w jednolitym kolorze oliwkowo-zielonym, przeznaczona do…",
       "src": "bd16a2491855"
+    },
+    "text.95d4d6eeae10": {
+      "text": "160 recenzji na stronie Vinted →",
+      "src": "95d4d6eeae10"
+    },
+    "text.0cd008b93d27": {
+      "text": "1750 sztuk na sprzedaż · 189 sprzedanych",
+      "src": "0cd008b93d27"
+    },
+    "text.aa97ee8d1ddf": {
+      "text": "151 osób zapisało tę pozycję w serwisie Vinted",
+      "src": "aa97ee8d1ddf"
+    },
+    "text.cceff609968b": {
+      "text": "Ocena 5,0 na 5 na podstawie 160 opinii kupujących. Zapoznaj się z nimi na stronie Vinted (otwiera się w nowej karcie).",
+      "src": "cceff609968b"
     }
   }
 }

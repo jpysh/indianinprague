@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-07T06:17:59.589Z",
-  "count": 7951,
+  "generated": "2026-12-08T06:18:07.326Z",
+  "count": 7955,
   "entries": {
     "attr.color.red": {
       "text": "Netz",
@@ -31971,6 +31971,22 @@
     "text.bd16a2491855": {
       "text": "Vielseitige 2-in-1-Bomberjacke für Herren von Zara Man – mit Wendefunktion. Mit dieser leichten Jacke erhalten Sie zwei völlig unterschiedliche Looks. Die einfarbige olivgrüne Seite für…",
       "src": "bd16a2491855"
+    },
+    "text.95d4d6eeae10": {
+      "text": "160 Bewertungen auf Vinted →",
+      "src": "95d4d6eeae10"
+    },
+    "text.0cd008b93d27": {
+      "text": "1.750 Artikel zum Verkauf · 189 verkauft",
+      "src": "0cd008b93d27"
+    },
+    "text.aa97ee8d1ddf": {
+      "text": "151 Personen haben diesen Beitrag auf Vinted gespeichert",
+      "src": "aa97ee8d1ddf"
+    },
+    "text.cceff609968b": {
+      "text": "Bewertet mit 5,0 von 5 Punkten basierend auf 160 Kundenbewertungen. Lesen Sie diese auf Vinted (wird in einem neuen Tab geöffnet).",
+      "src": "cceff609968b"
     }
   }
 }
