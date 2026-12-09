@@ -1,20 +1,130 @@
 {
-  "syncedAt": "2026-12-08T06:15:07.381Z",
+  "syncedAt": "2026-12-09T06:15:26.926Z",
   "rate": {
-    "czkPerEur": 24.387,
-    "fetched": "2026-12-08",
+    "czkPerEur": 24.485,
+    "fetched": "2026-12-09",
     "source": "ECB"
   },
   "count": 193,
   "items": [
     {
-      "id": "11106203043",
-      "title": "Traditional Himalayas Woollen Cap for women and men | Handmade Vintage Wool Cap | Ethnic Hertiage",
-      "priceCzk": 290,
-      "priceEur": 12,
-      "brand": "Himalayas",
-      "size": "S",
-      "sizeGroup": "S",
+      "id": "11143919653",
+      "title": "Zara tweed crop blazer | Tweed jacket",
+      "priceCzk": 555,
+      "priceEur": 23,
+      "brand": "Zara",
+      "size": "XL / 42 / 14",
+      "sizeGroup": "XL",
+      "condition": {
+        "en": "Very good",
+        "cs": "Very good"
+      },
+      "color": {
+        "en": "Black",
+        "cs": "Black"
+      },
+      "category": "Fashion",
+      "vintedCategory": "Women Blazers",
+      "crumbs": [
+        {
+          "id": 1904,
+          "name": "Women"
+        },
+        {
+          "id": 4,
+          "name": "Clothing"
+        },
+        {
+          "id": 8,
+          "name": "Suits & blazers"
+        },
+        {
+          "id": 532,
+          "name": "Blazers"
+        }
+      ],
+      "description": "Elegant black and white tweed jacket from Zara. \nDouble-breasted button closure with gold buttons with black centers at the front and on the sleeves. \nFringed edges.\nShoulder pads for a structured silhouette.\nSoft lining inside. \nClassic combination in a chic or casual way, with jeans or a skirt.\nArmpit to armpit 52 x 2 cms\nLength 50 cms\nHardly worn.",
+      "photo": "images/vinted-11143919653-1.jpg",
+      "photos": [
+        "images/vinted-11143919653-1.jpg",
+        "images/vinted-11143919653-2.jpg",
+        "images/vinted-11143919653-3.jpg"
+      ],
+      "favourites": 1,
+      "reserved": false,
+      "sold": false,
+      "featured": false,
+      "hidden": false,
+      "urls": {
+        "cz": "https://www.vinted.cz/items/11143919653-zara-tweed-crop-blazer-tweed-jacket",
+        "es": "https://www.vinted.es/items/11143919653-zara-tweed-crop-blazer-tweed-jacket",
+        "com": "https://www.vinted.com/items/11143919653-zara-tweed-crop-blazer-tweed-jacket",
+        "uk": "https://www.vinted.co.uk/items/11143919653-zara-tweed-crop-blazer-tweed-jacket"
+      }
+    },
+    {
+      "id": "11134229389",
+      "title": "UNIQLO mofusand teddy fleece reversible blanket and shawl | Japanese style teddy blanket for kids",
+      "priceCzk": 599,
+      "priceEur": 24,
+      "brand": "Uniqlo",
+      "size": "",
+      "sizeGroup": "",
+      "condition": {
+        "en": "Very good",
+        "cs": "Very good"
+      },
+      "color": {
+        "en": "Navy",
+        "cs": "Navy"
+      },
+      "category": "Fashion",
+      "vintedCategory": "Kids Blankets & throws",
+      "crumbs": [
+        {
+          "id": 1193,
+          "name": "Kids"
+        },
+        {
+          "id": 3296,
+          "name": "Sleep & bedding"
+        },
+        {
+          "id": 3297,
+          "name": "Bedding, blankets & throws"
+        },
+        {
+          "id": 3298,
+          "name": "Blankets & throws"
+        }
+      ],
+      "description": "UNIQLO fleece blanket and shawl with Japanese Mofusand teddy.\nReversible Blanket in Navy Blue, featuring the Teddy Meow illustration of cats in bear costumes holding red hearts. \nSuper warm with plush fleece lining. \n80 x 130 cms \nReversible construction with a printed fleece exterior and a plush, high-pile fleece lining for warmth.\nVersatile Wear. Equipped with snap buttons along the edge so it can be worn securely as a shawl, poncho, or lap wrap.\n\nI ship immediately. See my profile for more unique items and bundle discounts-\n\nBeverly Hills Polo Club Beanie and Gloves Gift Set\nhttps://www.vinted.cz/items/11060235368-wool-beanie-and-gloves-gift-for-her-set-woollen-cap-and-gloves-from-beverly-hills-polo-club\n\nVintage camper van duffel bag\nhttps://www.vinted.cz/items/11049933285-vintage-camper-van-bag-retro-70s-duffel-bag-boho-hippie-travel-weekender-whimsical-duffel\n\nIndian ethnic quilted yoga mat bag\nhttps://www.vinted.cz/items/10686079177-cotton-quilted-yoga-mat-bag-gym-bag-indian-handmade-yoga-bag-boho-bag\n\nIndian ethnic quilted tote bag\nhttps://www.vinted.cz/items/10600140497-cotton-quilted-tote-bag-indian-boho-ethnic-bag\n\n#uniqlo #blanket #fleece #mofusand",
+      "photo": "images/vinted-11134229389-1.jpg",
+      "photos": [
+        "images/vinted-11134229389-1.jpg",
+        "images/vinted-11134229389-2.jpg",
+        "images/vinted-11134229389-3.jpg"
+      ],
+      "favourites": 0,
+      "reserved": false,
+      "sold": false,
+      "featured": false,
+      "hidden": false,
+      "urls": {
+        "cz": "https://www.vinted.cz/items/11134229389-uniqlo-mofusand-teddy-fleece-reversible-blanket-and-shawl-japanese-style-teddy-blanket-for-kids",
+        "es": "https://www.vinted.es/items/11134229389-uniqlo-mofusand-teddy-fleece-reversible-blanket-and-shawl-japanese-style-teddy-blanket-for-kids",
+        "com": "https://www.vinted.com/items/11134229389-uniqlo-mofusand-teddy-fleece-reversible-blanket-and-shawl-japanese-style-teddy-blanket-for-kids",
+        "uk": "https://www.vinted.co.uk/items/11134229389-uniqlo-mofusand-teddy-fleece-reversible-blanket-and-shawl-japanese-style-teddy-blanket-for-kids"
+      }
+    },
+    {
+      "id": "11133870927",
+      "title": "Boho Hippie Camper Van Quilted-Look Travel Duffle Bag | Whimsical Vintage Bag",
+      "priceCzk": 565,
+      "priceEur": 23,
+      "brand": "Vintage Love",
+      "size": "",
+      "sizeGroup": "",
       "condition": {
         "en": "New without tags",
         "cs": "New without tags"
@@ -24,42 +134,38 @@
         "cs": "Multi"
       },
       "category": "Fashion",
-      "vintedCategory": "Women Headbands",
+      "vintedCategory": "Women Holdalls & duffel bags",
       "crumbs": [
         {
           "id": 1904,
           "name": "Women"
         },
         {
-          "id": 1187,
-          "name": "Accessories"
+          "id": 19,
+          "name": "Bags"
         },
         {
-          "id": 88,
-          "name": "Hats & caps"
-        },
-        {
-          "id": 234,
-          "name": "Headbands"
+          "id": 1849,
+          "name": "Holdalls & duffel bags"
         }
       ],
-      "description": "Handwoven, 100% high quality wool. \nUnisex, for both men and women. \nIncredibly warm. \nAdorned with intricate handcrafted design, symbolizing the Himalayan culture.\nAn iconic symbol of the region’s heritage.\nAdorned with traditional embroidery, the cap is a work of art, showcasing the intricate skills of local artisans.\nReflects the rich cultural heritage of Himalayas passed down through generations, preserving centuries-old craftsmanship and traditions.\n\nDiameter 25 cms\nCircumference 53 cm\n\nFast shipping. I invite you to explore my profile for bundle discounts on authentic items from India - \n\nEthnic ceramic wall hooks - https://www.vinted.cz/items/10685433080-ceramic-wall-hooks-indian-artisan-home-decor-boho-home-cottagecore-vintage-antique-wall-decor\n\nOm 🕉️ stole - https://www.vinted.cz/items/10944305472-om-stole-soft-hindu-spiritual-scarf\n\nCopper bedside jar with tumbler - https://www.vinted.cz/items/10882972961-copper-jar-indian-ayurveda-copper-bottle-with-glass-2-in-1-copper-bottle-and-tumbler\n\nQuilted cotton yoga and pilates mat bag - https://www.vinted.cz/items/10686079177-cotton-quilted-yoga-mat-bag-gym-bag-indian-handmade-yoga-bag-boho-bag\n\n#woolcap #ethnic #woollen #himalayas #unique #premium #authentic #handmade #vintage #heritage",
-      "photo": "images/vinted-11106203043-1.jpg",
+      "description": "Designed to look like a classic VW-style camper van. \nColorful prints of a cozy camper interior, dreamcatchers, florals, and tassels. \nWhimsical, boho, hippie,l and retro 70s aesthetic. \nPolyester fabric with quilted-style stitching. \nLightweight and light. \n20.4 inches length\n9 inches width\n12 inches height \nGreat for outdoors, picnic, road trip, gym or swimming, or baby diaper bag etc. \n\nI ship immediately. I invite you to my profile for more new gift ideas and bundle discounts -\n\nEthnic Himalayas woollen cap- https://www.vinted.cz/items/11106203043-traditional-himalayas-woollen-cap-for-women-and-men-handmade-vintage-wool-cap-ethnic-hertiage \n\nIndian quilted yoga mat bag-\nhttps://www.vinted.cz/items/10686079177-cotton-quilted-yoga-mat-bag-gym-bag-indian-handmade-yoga-bag-boho-bag\n\nBoho ethnic quilted tote bag-\nhttps://www.vinted.cz/items/10600140497-cotton-quilted-tote-bag-indian-boho-ethnic-bag\n\n#boho #hippie #retro #vintage #christmas #holidays #giftforher #giftforhim",
+      "photo": "images/vinted-11133870927-1.jpg",
       "photos": [
-        "images/vinted-11106203043-1.jpg",
-        "images/vinted-11106203043-2.jpg",
-        "images/vinted-11106203043-3.jpg"
+        "images/vinted-11133870927-1.jpg",
+        "images/vinted-11133870927-2.jpg",
+        "images/vinted-11133870927-3.jpg"
       ],
-      "favourites": 30,
+      "favourites": 48,
       "reserved": false,
       "sold": false,
       "featured": false,
       "hidden": false,
       "urls": {
-        "cz": "https://www.vinted.cz/items/11106203043-traditional-himalayas-woollen-cap-for-women-and-men-handmade-vintage-wool-cap-ethnic-hertiage",
-        "es": "https://www.vinted.es/items/11106203043-traditional-himalayas-woollen-cap-for-women-and-men-handmade-vintage-wool-cap-ethnic-hertiage",
-        "com": "https://www.vinted.com/items/11106203043-traditional-himalayas-woollen-cap-for-women-and-men-handmade-vintage-wool-cap-ethnic-hertiage",
-        "uk": "https://www.vinted.co.uk/items/11106203043-traditional-himalayas-woollen-cap-for-women-and-men-handmade-vintage-wool-cap-ethnic-hertiage"
+        "cz": "https://www.vinted.cz/items/11133870927-boho-hippie-camper-van-quilted-look-travel-duffle-bag-whimsical-vintage-bag",
+        "es": "https://www.vinted.es/items/11133870927-boho-hippie-camper-van-quilted-look-travel-duffle-bag-whimsical-vintage-bag",
+        "com": "https://www.vinted.com/items/11133870927-boho-hippie-camper-van-quilted-look-travel-duffle-bag-whimsical-vintage-bag",
+        "uk": "https://www.vinted.co.uk/items/11133870927-boho-hippie-camper-van-quilted-look-travel-duffle-bag-whimsical-vintage-bag"
       }
     },
     {
@@ -105,7 +211,7 @@
         "images/vinted-11105222564-2.jpg",
         "images/vinted-11105222564-3.jpg"
       ],
-      "favourites": 1,
+      "favourites": 3,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -325,7 +431,7 @@
         "images/vinted-11060235368-2.jpg",
         "images/vinted-11060235368-3.jpg"
       ],
-      "favourites": 6,
+      "favourites": 7,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -335,57 +441,6 @@
         "es": "https://www.vinted.es/items/11060235368-wool-beanie-and-gloves-gift-for-her-set-woollen-cap-and-gloves-from-beverly-hills-polo-club",
         "com": "https://www.vinted.com/items/11060235368-wool-beanie-and-gloves-gift-for-her-set-woollen-cap-and-gloves-from-beverly-hills-polo-club",
         "uk": "https://www.vinted.co.uk/items/11060235368-wool-beanie-and-gloves-gift-for-her-set-woollen-cap-and-gloves-from-beverly-hills-polo-club"
-      }
-    },
-    {
-      "id": "11049933285",
-      "title": "Vintage camper van bag | Retro 70s duffel bag | Boho hippie travel weekender | Whimsical duffel",
-      "priceCzk": 565,
-      "priceEur": 23,
-      "brand": "Alternative",
-      "size": "",
-      "sizeGroup": "",
-      "condition": {
-        "en": "New without tags",
-        "cs": "New without tags"
-      },
-      "color": {
-        "en": "Blue",
-        "cs": "Blue"
-      },
-      "category": "Fashion",
-      "vintedCategory": "Women Holdalls & duffel bags",
-      "crumbs": [
-        {
-          "id": 1904,
-          "name": "Women"
-        },
-        {
-          "id": 19,
-          "name": "Bags"
-        },
-        {
-          "id": 1849,
-          "name": "Holdalls & duffel bags"
-        }
-      ],
-      "description": "Quilted polyester fabric with prints of classic travel camper van, wildflowers and butterflies. \nRetro 1970s aesthetic. \nSpacious and lightweight. \nLength 20.4 inches\nWidth 9 inches\nHeight 12 inches \nGreat for road trips, weekend travel, picnics, outdoors, gym or swimming session, baby diaper bag etc. \n\nI ship immediately. Check my profile for more gift ideas (new) -\n\nRetro bag - https://www.vinted.cz/items/10794296799-stay-wild-retro-camper-van-weekender-bag-boho-hippie-travel-duffel-cottagecore-mushroom-sunset\n\nUnique quilted cotton yoga mat from India - https://www.vinted.cz/items/10686079177-cotton-quilted-yoga-mat-bag-gym-bag-indian-handmade-yoga-bag-boho-bag\n\nEthnic floral print cotton quilted tote bag - https://www.vinted.cz/items/10600140497-cotton-quilted-tote-bag-indian-boho-ethnic-bag\n\nCopper bedside jar with tumbler lid - https://www.vinted.cz/items/10882972961-copper-jar-indian-ayurveda-copper-bottle-with-glass-2-in-1-copper-bottle-and-tumbler\n\n#vintage #boho #retro #whimsical #1970s #bohobag #retrobag #campervan #holidays #gifting #christmas",
-      "photo": "images/vinted-11049933285-1.jpg",
-      "photos": [
-        "images/vinted-11049933285-1.jpg",
-        "images/vinted-11049933285-2.jpg",
-        "images/vinted-11049933285-3.jpg"
-      ],
-      "favourites": 29,
-      "reserved": false,
-      "sold": false,
-      "featured": false,
-      "hidden": false,
-      "urls": {
-        "cz": "https://www.vinted.cz/items/11049933285-vintage-camper-van-bag-retro-70s-duffel-bag-boho-hippie-travel-weekender-whimsical-duffel",
-        "es": "https://www.vinted.es/items/11049933285-vintage-camper-van-bag-retro-70s-duffel-bag-boho-hippie-travel-weekender-whimsical-duffel",
-        "com": "https://www.vinted.com/items/11049933285-vintage-camper-van-bag-retro-70s-duffel-bag-boho-hippie-travel-weekender-whimsical-duffel",
-        "uk": "https://www.vinted.co.uk/items/11049933285-vintage-camper-van-bag-retro-70s-duffel-bag-boho-hippie-travel-weekender-whimsical-duffel"
       }
     },
     {
@@ -450,8 +505,8 @@
     {
       "id": "11012929167",
       "title": "Vintage woollen sweater | Rare women athlete’s sweater | Varsity retro y2k knit jumper",
-      "priceCzk": 150,
-      "priceEur": 6,
+      "priceCzk": 119,
+      "priceEur": 5,
       "brand": "Luna",
       "size": "S / 36 / 8",
       "sizeGroup": "S",
@@ -490,7 +545,7 @@
         "images/vinted-11012929167-2.jpg",
         "images/vinted-11012929167-3.jpg"
       ],
-      "favourites": 30,
+      "favourites": 31,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1150,7 +1205,7 @@
         "images/vinted-10836497802-2.jpg",
         "images/vinted-10836497802-3.jpg"
       ],
-      "favourites": 18,
+      "favourites": 19,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1271,7 +1326,7 @@
       "id": "10741164106",
       "title": "Vintage Indian Kashmiri Coat | Winter Coat | Ethnic jacket | Unique Dark Academia Boho Winter Jacket",
       "priceCzk": 2897,
-      "priceEur": 119,
+      "priceEur": 118,
       "brand": "Kashmir",
       "size": "L / 40 / 12",
       "sizeGroup": "L",
@@ -1420,7 +1475,7 @@
         "images/vinted-10686079177-2.jpg",
         "images/vinted-10686079177-3.jpg"
       ],
-      "favourites": 151,
+      "favourites": 153,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1585,7 +1640,7 @@
         "images/vinted-10638267277-2.jpg",
         "images/vinted-10638267277-3.jpg"
       ],
-      "favourites": 13,
+      "favourites": 14,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -1757,7 +1812,7 @@
       "id": "10573779334",
       "title": "Krishna Radha Engraved Portrait | Indian Hindu Religious Temple Painting | Sacred Spiritual",
       "priceCzk": 330,
-      "priceEur": 14,
+      "priceEur": 13,
       "brand": "Indian",
       "size": "",
       "sizeGroup": "",
@@ -1808,7 +1863,7 @@
       "id": "10554333040",
       "title": "Cotton Quilted Tote Bag | Indian Boho Bag",
       "priceCzk": 525,
-      "priceEur": 22,
+      "priceEur": 21,
       "brand": "Jaipur",
       "size": "",
       "sizeGroup": "",
@@ -1911,61 +1966,6 @@
       }
     },
     {
-      "id": "10514142547",
-      "title": "Indian Blue Pottery Ceramic Tile Wall Hanger | Boho Home | Cottagecore Home Decor",
-      "priceCzk": 755,
-      "priceEur": 31,
-      "brand": "Jaipur",
-      "size": "",
-      "sizeGroup": "",
-      "condition": {
-        "en": "New with tags",
-        "cs": "Nový s visačkou"
-      },
-      "color": {
-        "en": "Blue",
-        "cs": "Modrá"
-      },
-      "category": "Home Decor",
-      "vintedCategory": "Home Clothes bags & hangers",
-      "crumbs": [
-        {
-          "id": 1918,
-          "name": "Home"
-        },
-        {
-          "id": 1934,
-          "name": "Home accessories"
-        },
-        {
-          "id": 1939,
-          "name": "Storage & organisation"
-        },
-        {
-          "id": 2012,
-          "name": "Clothes bags & hangers"
-        }
-      ],
-      "description": "Blue Pottery Ceramic Tile Wall Crafted by Skilled Artisans in Jaipur, India. \nFeatures beautifully hand-painted ceramic tiles with a vibrant floral pattern, adding a decorative touch to any wall.\n5 Strong Utility Hooks – Perfect for organizing keys, bags, scarves, masks, towels, caps, and other daily essentials.\nUplifts any space. \nBeautiful country cottage aesthetic. \nDurable Iron & Ceramic Construction.\nEasy Installation & Versatile Use – Simple to mount and suitable for homes, offices, hallways, kitchens, and living rooms.\n\n#india #boho #vintage #homedecor #cottagecore #artisanal #vintage #indianhome #ethnic",
-      "photo": "images/vinted-10514142547-1.jpg",
-      "photos": [
-        "images/vinted-10514142547-1.jpg",
-        "images/vinted-10514142547-2.jpg",
-        "images/vinted-10514142547-3.jpg"
-      ],
-      "favourites": 42,
-      "reserved": false,
-      "sold": false,
-      "featured": false,
-      "hidden": false,
-      "urls": {
-        "cz": "https://www.vinted.cz/items/10514142547-indian-blue-pottery-ceramic-tile-wall-hanger-boho-home-cottagecore-home-decor",
-        "es": "https://www.vinted.es/items/10514142547-indian-blue-pottery-ceramic-tile-wall-hanger-boho-home-cottagecore-home-decor",
-        "com": "https://www.vinted.com/items/10514142547-indian-blue-pottery-ceramic-tile-wall-hanger-boho-home-cottagecore-home-decor",
-        "uk": "https://www.vinted.co.uk/items/10514142547-indian-blue-pottery-ceramic-tile-wall-hanger-boho-home-cottagecore-home-decor"
-      }
-    },
-    {
       "id": "10513562820",
       "title": "Handmade Quilted Cotton Yoga Mat Bag | India Yoga Namaste",
       "priceCzk": 597,
@@ -2008,7 +2008,7 @@
         "images/vinted-10513562820-2.jpg",
         "images/vinted-10513562820-3.jpg"
       ],
-      "favourites": 52,
+      "favourites": 53,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -2024,7 +2024,7 @@
       "id": "10424837655",
       "title": "Handmade African Bag | Nigeria Ankara Style | Boho Ethnic Bag",
       "priceCzk": 525,
-      "priceEur": 22,
+      "priceEur": 21,
       "brand": "Africa",
       "size": "",
       "sizeGroup": "",
@@ -2059,7 +2059,7 @@
         "images/vinted-10424837655-2.jpg",
         "images/vinted-10424837655-3.jpg"
       ],
-      "favourites": 25,
+      "favourites": 26,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -2437,7 +2437,7 @@
         "images/vinted-10346804767-2.jpg",
         "images/vinted-10346804767-3.jpg"
       ],
-      "favourites": 13,
+      "favourites": 14,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -2488,7 +2488,7 @@
         "images/vinted-10326324598-2.jpg",
         "images/vinted-10326324598-3.jpg"
       ],
-      "favourites": 22,
+      "favourites": 23,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -2554,8 +2554,8 @@
     {
       "id": "10315558500",
       "title": "Brass Tibetan Buddha Amulet | Pendant Talisman Charm | India Hindu Spiritual Jewellery",
-      "priceCzk": 350,
-      "priceEur": 14,
+      "priceCzk": 250,
+      "priceEur": 10,
       "brand": "Alternative",
       "size": "",
       "sizeGroup": "",
@@ -2653,7 +2653,7 @@
         "images/vinted-10306451118-2.jpg",
         "images/vinted-10306451118-3.jpg"
       ],
-      "favourites": 10,
+      "favourites": 11,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -2822,7 +2822,7 @@
         "images/vinted-10286969414-2.jpg",
         "images/vinted-10286969414-3.jpg"
       ],
-      "favourites": 1,
+      "favourites": 2,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -2897,7 +2897,7 @@
       "id": "10251315839",
       "title": "Woollen Embroidery Jacket | Premium Indian Boho | Winter Vintage Coat | Suzani / Kashmiri",
       "priceCzk": 1500,
-      "priceEur": 62,
+      "priceEur": 61,
       "brand": "Handmade Beauty",
       "size": "L / 40 / 12",
       "sizeGroup": "L",
@@ -4155,7 +4155,7 @@
       "id": "9843116673",
       "title": "What Would Nietzsche Do? common modern everyday problems | Psychology Philosophy",
       "priceCzk": 110,
-      "priceEur": 5,
+      "priceEur": 4,
       "brand": "",
       "size": "",
       "sizeGroup": "",
@@ -4461,7 +4461,7 @@
         "images/vinted-9820377303-2.jpg",
         "images/vinted-9820377303-3.jpg"
       ],
-      "favourites": 11,
+      "favourites": 10,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -4512,7 +4512,7 @@
         "images/vinted-9820113596-2.jpg",
         "images/vinted-9820113596-3.jpg"
       ],
-      "favourites": 34,
+      "favourites": 35,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -4968,7 +4968,7 @@
       "id": "9675580496",
       "title": "Vintage Bag | Ethiopian Tan Leather | Boho Bag",
       "priceCzk": 599,
-      "priceEur": 25,
+      "priceEur": 24,
       "brand": "ethiopian",
       "size": "",
       "sizeGroup": "",
@@ -5003,7 +5003,7 @@
         "images/vinted-9675580496-2.jpg",
         "images/vinted-9675580496-3.jpg"
       ],
-      "favourites": 15,
+      "favourites": 16,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -5223,7 +5223,7 @@
         "images/vinted-9629132899-2.jpg",
         "images/vinted-9629132899-3.jpg"
       ],
-      "favourites": 2,
+      "favourites": 3,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -6187,7 +6187,7 @@
         "images/vinted-9602413571-2.jpg",
         "images/vinted-9602413571-3.jpg"
       ],
-      "favourites": 17,
+      "favourites": 16,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -6368,7 +6368,7 @@
       "id": "9579803801",
       "title": "Rare Find Victorian Antique Authentic 925 Silver Bangle | Vintage retro royal jewellery",
       "priceCzk": 5000,
-      "priceEur": 205,
+      "priceEur": 204,
       "brand": "Indian",
       "size": "",
       "sizeGroup": "",
@@ -6572,7 +6572,7 @@
         "images/vinted-9575763651-2.jpg",
         "images/vinted-9575763651-3.jpg"
       ],
-      "favourites": 37,
+      "favourites": 38,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -6588,7 +6588,7 @@
       "id": "9565566983",
       "title": "Indian Antique Radha Krishna Brass Statue Hindu Spiritual Religious God Sculpture | Brass 5.5 Inches",
       "priceCzk": 1600,
-      "priceEur": 66,
+      "priceEur": 65,
       "brand": "Indian",
       "size": "",
       "sizeGroup": "",
@@ -6639,7 +6639,7 @@
       "id": "9565484914",
       "title": "God of wealth and prosperity | Indian Hindu Ganesha Idol Religious Spiritual Statue Spiritual",
       "priceCzk": 1500,
-      "priceEur": 62,
+      "priceEur": 61,
       "brand": "Indian",
       "size": "",
       "sizeGroup": "",
@@ -7000,7 +7000,7 @@
       "id": "9561679205",
       "title": "Indian Handwoven Linen Coral Pink Stole/Scarf/Shawl",
       "priceCzk": 500,
-      "priceEur": 21,
+      "priceEur": 20,
       "brand": "Fabindia",
       "size": "",
       "sizeGroup": "",
@@ -7145,7 +7145,7 @@
         "images/vinted-9552844745-2.jpg",
         "images/vinted-9552844745-3.jpg"
       ],
-      "favourites": 29,
+      "favourites": 28,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -7377,7 +7377,7 @@
       "id": "9493474615",
       "title": "Freshwater Pearl Choker Necklace | Vintage Jewellery Retro",
       "priceCzk": 500,
-      "priceEur": 21,
+      "priceEur": 20,
       "brand": "Indian",
       "size": "",
       "sizeGroup": "",
@@ -7416,7 +7416,7 @@
         "images/vinted-9493474615-2.jpg",
         "images/vinted-9493474615-3.jpg"
       ],
-      "favourites": 20,
+      "favourites": 21,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -7978,7 +7978,7 @@
       "id": "9437887059",
       "title": "Indian Vintage Silver Earrings | 92.5% Silver With Stone Work",
       "priceCzk": 1700,
-      "priceEur": 70,
+      "priceEur": 69,
       "brand": "Quirksmith",
       "size": "",
       "sizeGroup": "",
@@ -8117,7 +8117,7 @@
         "images/vinted-9395334867-2.jpg",
         "images/vinted-9395334867-3.jpg"
       ],
-      "favourites": 6,
+      "favourites": 7,
       "reserved": false,
       "sold": false,
       "featured": false,
@@ -9739,7 +9739,7 @@
       "id": "9314010527",
       "title": "African Print Maxi Dress · Blue White Gold · Strapless Shirred · Nigerian Cotton",
       "priceCzk": 720,
-      "priceEur": 30,
+      "priceEur": 29,
       "brand": "House",
       "size": "L / 40 / 12",
       "sizeGroup": "L",
@@ -10128,7 +10128,7 @@
       "id": "9311631498",
       "title": "FabIndia Pink Cotton Maxi Skirt · Block Print · Gold Zari Border · Festive Boho",
       "priceCzk": 500,
-      "priceEur": 21,
+      "priceEur": 20,
       "brand": "Fabindia",
       "size": "M / 38 / 10",
       "sizeGroup": "M",
