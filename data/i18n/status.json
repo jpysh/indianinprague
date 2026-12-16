@@ -1,6 +1,6 @@
 {
   "_comment": "Written by scripts/translate.mjs. Derived — safe to delete, rebuilt each run.",
-  "generated": "2026-12-15T06:17:41.415Z",
+  "generated": "2026-12-16T06:18:04.376Z",
   "sources": 4573,
   "exhausted": true,
   "keys": [
@@ -18,22 +18,22 @@
       "lang": "ru",
       "name": "Русский",
       "total": 4573,
-      "translated": 4573,
-      "missing": 0,
+      "translated": 4571,
+      "missing": 2,
       "overridden": 0,
       "stale": 0,
-      "outstanding": 0,
+      "outstanding": 2,
       "excluded": []
     },
     {
       "lang": "fr",
       "name": "Français",
       "total": 4573,
-      "translated": 4554,
-      "missing": 19,
+      "translated": 4552,
+      "missing": 21,
       "overridden": 0,
       "stale": 0,
-      "outstanding": 19,
+      "outstanding": 21,
       "excluded": []
     },
     {
