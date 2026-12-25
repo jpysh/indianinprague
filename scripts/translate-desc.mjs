@@ -56,6 +56,7 @@ const count = (t, re) => (t.match(re) || []).length;
 const sorted = (t, re) => (t.match(re) || []).sort().join(" ");
 export function validate(en, out, lang) {
   if (typeof out !== "string" || !out.trim()) return "empty";
+  en = clean("", en); // a few sold pieces carry entities in the English itself
   if (out.length < en.length * 0.6 || out.length > en.length * 1.9 + 20) return `length ${out.length} against ${en.length}`;
   if (out.includes("—") && !en.includes("—")) return "em dash";
   if (sorted(en, /\d+/g) !== sorted(out, /\d+/g)) return `numbers: ${sorted(en, /\d+/g)} / ${sorted(out, /\d+/g)}`;
@@ -66,6 +67,7 @@ export function validate(en, out, lang) {
   const cyr = count(out, /\p{Script=Cyrillic}/gu);
   if (lang === "ru") return cyr > count(out, /\p{Script=Latin}/gu) ? "" : "not Russian";
   if (cyr && !/\p{Script=Cyrillic}/u.test(en)) return "Cyrillic in a Latin-script language";
+  if (en.replace(/#\S+/g, "").trim().length < 20) return ""; // hashtags only: nothing to read
   if (out.length < 100) return out === en ? "left in English" : "";
   const words = out.toLowerCase().match(/\p{L}+/gu) || [];
   const hits = (list) => { const set = new Set(list.split(" ")); return words.filter((w) => set.has(w)).length; };
@@ -76,7 +78,7 @@ export function validate(en, out, lang) {
 // translated the slugs inside URLs. Both are undone here, at no quota.
 const ENTITY = { "&#x27;": "'", "&#39;": "'", "&quot;": '"', "&lt;": "<", "&gt;": ">", "&amp;": "&" };
 export function clean(en, out) {
-  const t = out.replace(/&(?:#x27|#39|quot|lt|gt|amp);/g, (m) => (en.includes(m) ? m : ENTITY[m]));
+  const t = out.replace(/&(?:#x27|#39|quot|lt|gt|amp);/g, (m) => ENTITY[m]);
   const urls = en.match(URLS) || [];
   if ((t.match(URLS) || []).length !== urls.length) return t;
   let i = 0;
