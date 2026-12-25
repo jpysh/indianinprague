@@ -3,44 +3,43 @@
     "shelf": "Wellness",
     "subcategory": "Dental hygiene"
   },
+  "1075": {
+    "lead": 2
+  },
+  "1079": {
+    "lead": 2
+  },
+  "1083": {
+    "lead": 2
+  },
+  "1087": {
+    "lead": 2
+  },
+  "1089": {
+    "lead": 3
+  },
+  "1108": {
+    "lead": 3
+  },
+  "1338": {
+    "lead": 2
+  },
   "1357": {
     "shelf": "Fashion",
     "subcategory": "Scarves, chadars and dupattas"
   },
+  "2044": {
+    "lead": 3
+  },
+  "2045": {
+    "lead": 2
+  },
+  "2047": {
+    "lead": 3
+  },
   "2134": {
     "shelf": "Meditation",
     "subcategory": "Malas and clickers"
-  },
-  "2809": {
-    "shelf": "Home Decor",
-    "subcategory": "Table and dining"
-  },
-  "2959": {
-    "shelf": "Jewellery",
-    "subcategory": "Bracelets"
-  },
-  "3414": {
-    "shelf": "Meditation",
-    "subcategory": "Japa bead bags"
-  },
-  "3493": {
-    "shelf": "Jewellery",
-    "subcategory": "Other adornments"
-  },
-  "3494": {
-    "shelf": "Jewellery",
-    "subcategory": "Other adornments"
-  },
-  "3749": {
-    "shelf": "Wellness"
-  },
-  "3791": {
-    "shelf": "Jewellery",
-    "subcategory": "Necklaces"
-  },
-  "3794": {
-    "shelf": "Jewellery",
-    "subcategory": "Necklaces"
   },
   "2342": {
     "lead": 2
@@ -71,5 +70,39 @@
   },
   "2366": {
     "lead": 2
+  },
+  "2809": {
+    "shelf": "Home Decor",
+    "subcategory": "Table and dining"
+  },
+  "2959": {
+    "shelf": "Jewellery",
+    "subcategory": "Bracelets"
+  },
+  "3177": {
+    "lead": 2
+  },
+  "3414": {
+    "shelf": "Meditation",
+    "subcategory": "Japa bead bags"
+  },
+  "3493": {
+    "shelf": "Jewellery",
+    "subcategory": "Other adornments"
+  },
+  "3494": {
+    "shelf": "Jewellery",
+    "subcategory": "Other adornments"
+  },
+  "3749": {
+    "shelf": "Wellness"
+  },
+  "3791": {
+    "shelf": "Jewellery",
+    "subcategory": "Necklaces"
+  },
+  "3794": {
+    "shelf": "Jewellery",
+    "subcategory": "Necklaces"
   }
 }

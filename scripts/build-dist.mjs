@@ -435,6 +435,13 @@ for (const f of ["wardrobe.cards", "wardrobe/books.cards", "wardrobe/meditation.
   if (first.some((m) => !m[1].includes("-tote-"))) throw new Error("the wardrobe does not open with the always-on totes");
 }
 
+// Vinted before Govinda among what can be bought (owner, 25 Dec 2026).
+for (const f of ["wardrobe", "wardrobe/books", "wardrobe/fashion", "wardrobe/home-decor", "wardrobe/jewellery", "wardrobe/meditation"]) {
+  const cards = [...(await readFile(path.join(DIST, `${f}.cards`), "utf8")).matchAll(/<div class="piece[^>]*>/g)].map((m) => m[0]).filter((t) => !/data-avail="(sold|oos|out)/.test(t));
+  const govinda = cards.findIndex((t) => t.includes('data-partner="Govinda"'));
+  if (govinda >= 0 && cards.slice(govinda).some((t) => t.includes('data-partner="Vinted"'))) throw new Error(`${f}: a Govinda piece is listed before a Vinted piece`);
+}
+
 // Homepage search hands off to the wardrobe's ?q= search, in every language (issue: homepage search).
 for (const c of ["", "ru/", "fr/", "de/", "it/", "es/", "pl/", "cs/"]) {
   const home = await readFile(path.join(ROOT, c, "index.html"), "utf8");
