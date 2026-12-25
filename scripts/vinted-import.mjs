@@ -24,8 +24,8 @@ export function unwrap(file) {
   throw new Error("no closet capture in that file");
 }
 
-if (import.meta.main ?? process.argv[1] === import.meta.filename) {
-  const got = unwrap(await readFile(process.argv[2], "utf8"));
+// Merges one answer into .vinted-capture.json; returns the listings whose item page is unread.
+export async function save(got) {
   const all = await read(OUT);
   if (got.items) Object.assign(all, { items: got.items, total: got.total, user: got.user, closetAt: got.at });
   if (got.details) all.details = { ...all.details, ...got.details };
@@ -34,8 +34,13 @@ if (import.meta.main ?? process.argv[1] === import.meta.filename) {
   await rename(OUT + ".part", OUT);
 
   const cache = await read(path.join(ROOT, "data", "enrich-cache.json"));
-  const need = (all.items || []).map((i) => String(i.id)).filter((id) => !cache[id]?.crumbs?.length && !all.details?.[id]);
   console.log(`closet: ${all.items?.length ?? 0} of ${all.total ?? "?"} listings, read ${all.closetAt}`);
+  return (all.items || []).map((i) => String(i.id)).filter((id) => !cache[id]?.crumbs?.length && !all.details?.[id]);
+}
+
+if (import.meta.main ?? process.argv[1] === import.meta.filename) {
+  const got = unwrap(await readFile(process.argv[2], "utf8"));
+  const need = await save(got);
   if (got.sold) console.log(`sold pages: ${Object.keys(got.sold).length}, still online: ${Object.values(got.sold).filter((s) => s.photos).length}${got.error ? `, stopped by: ${got.error}` : ""}`);
   console.log(need.length ? `item pages still to read:\n${JSON.stringify(need)}` : "every listing's item page is read");
 }
