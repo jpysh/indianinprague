@@ -1,9 +1,20 @@
 #!/usr/bin/env node
 // Translate the full product descriptions that the detail sheet shows.
 //
-//   node scripts/translate-desc.mjs            # translate whatever is missing or stale
-//   node scripts/translate-desc.mjs --dry      # report the bill, call nothing
+//   node scripts/translate-desc.mjs            # spend spare DeepL quota on what is missing or stale
+//   node scripts/translate-desc.mjs --dry      # report the gap, call nothing, write nothing
 //   node scripts/translate-desc.mjs --max 200000 --lang de,fr
+//   node scripts/translate-desc.mjs --reserve 100000   # DeepL characters to leave on the keys
+//   node scripts/translate-desc.mjs --export <dir> [--after N]
+//     batch files for Claude: the queue beyond the N characters DeepL can still reach
+//   node scripts/translate-desc.mjs --import <batch.json> <answer.json>
+//     validate Claude's answer {id: text} and store it, all or nothing
+//   node scripts/translate-desc.mjs --check    # offline self-test of the validation
+//
+// Order: always-on pieces, live Vinted, Govinda, sold pieces. DeepL takes the front. Claude
+// (owner decision, 25 Dec 2026) takes only what DeepL will not reach; its entries carry
+// via: "claude-sonnet-5-6" and are kept until the English changes.
+// Czech for Govinda pieces is their own original text, taken from translations.json.
 //
 // Source: wardrobe/desc/<id>.txt, written by build-shop.mjs (run that first).
 // Store:  data/i18n/desc/<lang>.json  {id: {src: hash-of-English, text}}  — committed.
@@ -15,52 +26,161 @@
 // English-less (the sheet keeps the translated short text) until the next run.
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, rmSync } from "node:fs";
 import path from "node:path";
-import { translate } from "./deepl.mjs";
+import assert from "node:assert/strict";
 import { LANGS, CODES, ROOT, hash } from "./i18n.mjs";
 
 const argv = process.argv.slice(2);
 const flag = (n, d = null) => { const i = argv.indexOf(n); return i === -1 ? d : argv[i + 1]; };
 const DRY = argv.includes("--dry");
 const MAX = Number(flag("--max", Infinity));
+const RESERVE = Number(flag("--reserve", 100000));
 const ONLY = flag("--lang") ? flag("--lang").split(",") : CODES;
 const BATCH_TEXTS = 40, BATCH_CHARS = 25000;
+const VIA = "claude-sonnet-5-6";
 
 const SRC = path.join(ROOT, "wardrobe/desc");
 const STORE = path.join(ROOT, "data/i18n/desc");
+const json = (f, d) => (existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : d);
+const KEEP = json(path.join(ROOT, "data/i18n/glossary.json")).keepInline ?? [];
+
+// What a translation by Claude has to keep. "" when it passes. It cannot catch an added
+// claim; the length bound is the only proxy for that.
+const WORDS = {
+  fr: "le la les des et est une pour avec du", de: "der die das und ist ein eine mit für von",
+  it: "il la di e un una per con del che", es: "el la de y un una con para del que",
+  pl: "i w z na do jest się oraz dla od", cs: "a v z na je se s pro ze k",
+};
+const count = (t, re) => (t.match(re) || []).length;
+const sorted = (t, re) => (t.match(re) || []).sort().join(" ");
+export function validate(en, out, lang) {
+  if (typeof out !== "string" || !out.trim()) return "empty";
+  if (out.length < en.length * 0.6 || out.length > en.length * 1.9 + 20) return `length ${out.length} against ${en.length}`;
+  if (out.includes("—") && !en.includes("—")) return "em dash";
+  if (sorted(en, /\d+/g) !== sorted(out, /\d+/g)) return `numbers: ${sorted(en, /\d+/g)} / ${sorted(out, /\d+/g)}`;
+  const url = /(?:https?:\/\/|www\.)[^\s)]*[^\s).,;]/g;
+  if (sorted(en, url) !== sorted(out, url)) return "URLs changed";
+  for (const s of new Set(en.match(/\b(?:XXS|XS|XL|XXL|XXXL|[2-5]XL|S\/M|M\/L|L\/XL)\b/g) || []))
+    if (!out.includes(s)) return `size ${s} lost`;
+  for (const k of KEEP) if (en.includes(k) && !out.includes(k)) return `brand ${k} lost`;
+  const cyr = count(out, /\p{Script=Cyrillic}/gu);
+  if (lang === "ru") return cyr > count(out, /\p{Script=Latin}/gu) ? "" : "not Russian";
+  if (cyr && !/\p{Script=Cyrillic}/u.test(en)) return "Cyrillic in a Latin-script language";
+  if (out.length < 100) return out === en ? "left in English" : "";
+  const words = out.toLowerCase().match(/\p{L}+/gu) || [];
+  const hits = (list) => { const set = new Set(list.split(" ")); return words.filter((w) => set.has(w)).length; };
+  return hits(WORDS[lang]) > hits("the and with of is this from your are it") ? "" : `does not read as ${lang}`;
+}
+
+if (argv.includes("--check")) {
+  const en = "Cotton kurta from Guldaar Bazaar, size XL, 110 cm long, soft and light. Wash at 30 degrees. It is comfortable and easy to wear every day.";
+  const de = "Baumwoll-Kurta von Guldaar Bazaar, Größe XL, 110 cm lang, weich und leicht. Bei 30 Grad waschen. Sie ist bequem und im Alltag gut zu tragen.";
+  assert.equal(validate(en, de, "de"), "");
+  for (const bad of ["", en, de.replace("110", "100"), de.replace("XL", "L"), de.replace("Guldaar Bazaar", "Basar"), de + " —", de + " https://x.de"])
+    assert.ok(validate(en, bad, "de"), "accepted: " + bad);
+  assert.ok(validate(en, de, "ru"));
+  console.log("ok");
+  process.exit(0);
+}
+
 mkdirSync(STORE, { recursive: true });
-
-const english = new Map(readdirSync(SRC).filter((f) => f.endsWith(".txt"))
+const english = new Map(readdirSync(SRC).filter((f) => f.endsWith(".txt")).sort()
   .map((f) => [f.slice(0, -4), readFileSync(path.join(SRC, f), "utf8")]));
+const stores = new Map(CODES.map((l) => [l, json(path.join(STORE, l + ".json"), {})]));
+const current = (lang, id) => stores.get(lang)[id]?.src === hash(english.get(id));
+const put = (lang, id, text, via) => { stores.get(lang)[id] = { src: hash(english.get(id)), text, ...(via && { via }) }; };
 
-let spent = 0, stopped = false;
-for (const lang of ONLY) {
-  const file = path.join(STORE, lang + ".json");
-  const have = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : {};
-  for (const id of Object.keys(have)) if (!english.has(id)) delete have[id];
-  const todo = [...english].filter(([id, t]) => have[id]?.src !== hash(t));
-  const chars = todo.reduce((n, [, t]) => n + t.length, 0);
-  console.log(`${lang}: ${todo.length} to translate, ${chars} chars`);
-  if (!DRY) {
-    for (let i = 0; i < todo.length && !stopped;) {
-      const batch = []; let n = 0;
-      while (i < todo.length && batch.length < BATCH_TEXTS && n + todo[i][1].length <= BATCH_CHARS) { n += todo[i][1].length; batch.push(todo[i++]); }
-      if (!batch.length) { i++; continue; }
-      if (spent + n > MAX) { stopped = true; break; }
-      try {
-        const out = await translate(batch.map(([, t]) => t), { to: LANGS[lang].deepl });
-        batch.forEach(([id, t], k) => { have[id] = { src: hash(t), text: out[k] }; });
-        spent += n;
-      } catch (e) { console.warn(`  ${lang}: ${e.message} — stopping, rest next run`); stopped = true; }
-    }
-    writeFileSync(file, JSON.stringify(have) + "\n");
-  }
-  // Publish what the store holds, current entries only.
-  if (!DRY) {
+// Store first, then the files shop.js fetches: current entries only. Entries for ids not in
+// today's build stay in the store, so a piece that returns is not paid for twice.
+function save() {
+  if (DRY) return;
+  for (const [lang, have] of stores) {
+    writeFileSync(path.join(STORE, lang + ".json"), JSON.stringify(have) + "\n");
     const dir = path.join(SRC, lang);
     rmSync(dir, { recursive: true, force: true });
     mkdirSync(dir, { recursive: true });
-    for (const [id, t] of english) if (have[id]?.src === hash(t)) writeFileSync(path.join(dir, id + ".txt"), have[id].text);
+    for (const id of english.keys()) if (current(lang, id)) writeFileSync(path.join(dir, id + ".txt"), have[id].text);
   }
-  if (stopped) break;
 }
+
+if (argv.includes("--import")) {
+  const i = argv.indexOf("--import");
+  const batch = json(argv[i + 1]), answer = json(argv[i + 2]);
+  assert.ok(batch && answer && CODES.includes(batch.lang), "usage: --import <batch.json> <answer.json>");
+  const bad = [];
+  for (const [id, en] of Object.entries(batch.items)) {
+    const why = english.get(id) !== en ? "English changed since the export" : validate(en, answer[id], batch.lang);
+    if (why) bad.push(`${id}: ${why}`);
+  }
+  for (const id of Object.keys(answer)) if (!(id in batch.items)) bad.push(`${id}: not in the batch`);
+  if (bad.length) { console.error(`${batch.lang}: rejected, nothing written\n  ${bad.join("\n  ")}`); process.exit(1); }
+  for (const id of Object.keys(batch.items)) put(batch.lang, id, answer[id].trim(), VIA);
+  save();
+  console.log(`${batch.lang}: ${Object.keys(batch.items).length} stored`);
+  process.exit(0);
+}
+
+// Govinda is a Czech shop: its Czech is the original whose translation is our English.
+// translations.json maps original -> English, so an exact match is proof it is the same text.
+const tidy = (s) => s.replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+const originals = new Map(Object.entries(json(path.join(ROOT, "vendors/govinda/data/translations.json"), {}))
+  .filter(([cs]) => /[ěřůĚŘŮ]/.test(cs)).map(([cs, en]) => [tidy(en), tidy(cs)]));
+for (const [id, en] of english)
+  if (id.startsWith("govinda-") && !current("cs", id) && originals.has(tidy(en))) put("cs", id, originals.get(tidy(en)), "govinda-original");
+
+const items = new Map(json(path.join(ROOT, "data/catalog.json")).items.map((x) => [String(x.id), x]));
+const rank = (id) => id.startsWith("govinda-") ? 2 : !/^\d+$/.test(id) ? 0 : items.has(id) && !items.get(id).sold ? 1 : 3;
+const queue = ONLY.flatMap((lang) => [...english.keys()].filter((id) => !current(lang, id)).map((id) => ({ lang, id, rank: rank(id), n: english.get(id).length })))
+  .sort((a, b) => a.rank - b.rank || ONLY.indexOf(a.lang) - ONLY.indexOf(b.lang));
+for (const lang of ONLY) {
+  const t = queue.filter((q) => q.lang === lang);
+  console.log(`${lang}: ${t.length} to translate, ${t.reduce((n, q) => n + q.n, 0)} chars`);
+}
+
+// How much the keys can still give without touching the reserve. Unknown reads as nothing.
+async function spare() {
+  try {
+    const { keyUsage } = await import("./deepl.mjs");
+    return Math.max(0, (await keyUsage()).reduce((n, k) => n + (k.ok ? k.left : 0), 0) - RESERVE);
+  } catch (e) { console.warn(`  DeepL unavailable: ${e.message}`); return 0; }
+}
+
+if (argv.includes("--export")) {
+  // Beyond what DeepL reaches now plus one more month of quota.
+  let reach = Number(flag("--after", NaN));
+  if (Number.isNaN(reach)) reach = (await spare()) + 500000 - RESERVE;
+  const out = flag("--export");
+  mkdirSync(out, { recursive: true });
+  let seen = 0;
+  const tail = queue.filter((q) => (seen += q.n) > reach);
+  let files = 0;
+  for (const lang of ONLY) {
+    const t = tail.filter((q) => q.lang === lang);
+    for (let i = 0; i < t.length;) {
+      const part = {}; let n = 0;
+      while (i < t.length && (!n || n + t[i].n <= 12000)) { n += t[i].n; part[t[i].id] = english.get(t[i++].id); }
+      writeFileSync(path.join(out, `${lang}-${String(++files).padStart(3, "0")}.json`), JSON.stringify({ lang, items: part }, null, 1));
+    }
+  }
+  console.log(`${tail.length} texts, ${tail.reduce((n, q) => n + q.n, 0)} chars for Claude in ${files} batches (DeepL reach ${reach})`);
+  save();
+  process.exit(0);
+}
+
+let spent = 0;
+if (!DRY && queue.length) {
+  const budget = Math.min(MAX, await spare());
+  const { translate } = budget ? await import("./deepl.mjs") : {};
+  for (let i = 0; i < queue.length;) {
+    const { lang } = queue[i];
+    const batch = []; let n = 0;
+    while (i < queue.length && queue[i].lang === lang && batch.length < BATCH_TEXTS && n + queue[i].n <= BATCH_CHARS && spent + n + queue[i].n <= budget) { n += queue[i].n; batch.push(queue[i++].id); }
+    if (!batch.length) break;
+    try {
+      const out = await translate(batch.map((id) => english.get(id)), { to: LANGS[lang].deepl });
+      batch.forEach((id, k) => put(lang, id, out[k]));
+      spent += n;
+    } catch (e) { console.warn(`  ${lang}: ${e.message} — stopping, rest next run`); break; }
+  }
+}
+save();
 console.log(DRY ? "dry run, nothing called" : `${spent} chars sent`);
