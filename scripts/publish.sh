@@ -330,7 +330,10 @@ step "13/14 commit what is about to be published"
 #   git add -n -- '*.html'                      # exit 0
 #   git add -n -- '*.html' ':!inventory.html'   # exit 1
 # .gitignore is the guard now; a second one that changes the exit code is a liability.
-PUBLISHED=( '*.html' '*.txt' sitemap.xml assets images edge data content )
+# vendors/govinda/data joined on 25 Dec 2026: the weekly Govinda sync writes it and the shelf
+# pages are built from it, but it was never committed, so Cloudflare rebuilt every page from
+# last autumn's stock and the 'build' check on GitHub failed after every publish.
+PUBLISHED=( '*.html' '*.txt' sitemap.xml assets images edge data content vendors/govinda/data )
 
 # `git add` first, and not only because of modified files: build-images writes NEW
 # derivatives every time a listing gains a photo, and build-shop can write a page that did
