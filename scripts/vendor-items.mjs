@@ -9,7 +9,7 @@ import path from "node:path";
 const CSV = "vendors/govinda/data/listings.csv";
 // Govinda's export carries HTML entities (&quot;, &#039;) that the page escaping then showed
 // as text: "Telle Qu&#039;Elle Est" on a live card until 30 Oct 2026 (issue 89).
-const unentity = (s) => (s || "").replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&amp;/g, "&");
+export const unentity = (s) => (s || "").replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&amp;/g, "&");
 const OVERRIDES = "vendors/govinda/data/overrides.json";
 
 // Enough CSV for a file this pipeline writes itself: quoted fields with embedded commas
