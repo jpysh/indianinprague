@@ -88,6 +88,12 @@ export function clean(en, out) {
 const govinda = (id) => id.startsWith("govinda-");
 const claudeRefusal = (id) => (govinda(id) ? "Govinda is never translated by Claude" : "");
 
+// Owner, 25 Dec 2026: Claude translates nothing until the owner asks for it in so many words.
+if ((argv.includes("--export") || argv.includes("--import")) && !argv.includes("--owner-asked")) {
+  console.error("Claude translation is switched off (owner, 25 Dec 2026). Missing texts wait for DeepL.");
+  process.exit(1);
+}
+
 if (argv.includes("--check")) {
   assert.ok(claudeRefusal("govinda-1"));
   assert.equal(claudeRefusal("10001568911"), "");
