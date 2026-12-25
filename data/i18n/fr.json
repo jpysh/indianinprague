@@ -78,8 +78,9 @@
       "src": "4ec51082ce79"
     },
     "attr.condition.very-good": {
-      "text": "Très bien",
-      "src": "06a2935e6f57"
+      "text": "Très bon état",
+      "src": "06a2935e6f57",
+      "via": "vinted"
     },
     "attr.color.turquoise": {
       "text": "Turquoise",
@@ -106,8 +107,9 @@
       "src": "3f4d0f75317f"
     },
     "attr.condition.new-without-tags": {
-      "text": "Neuf, sans étiquettes",
-      "src": "b240e472e77d"
+      "text": "Neuf sans étiquette",
+      "src": "b240e472e77d",
+      "via": "vinted"
     },
     "item.9313828257.title": {
       "text": "Robe de bureau au crochet",
