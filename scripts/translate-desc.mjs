@@ -11,9 +11,10 @@
 //     validate Claude's answer {id: text} and store it, all or nothing
 //   node scripts/translate-desc.mjs --check    # offline self-test of the validation
 //
-// Order: always-on pieces, live Vinted, Govinda, sold pieces. DeepL takes the front. Claude
+// Order: always-on pieces, live Vinted, sold Vinted, Govinda. DeepL takes the front. Claude
 // (owner decision, 25 Dec 2026) takes only what DeepL will not reach; its entries carry
 // via: "claude-sonnet-5-6" and are kept until the English changes.
+// Claude never translates Govinda (owner, 25 Dec 2026): DeepL or their Czech original, else English.
 // Czech for Govinda pieces is their own original text, taken from translations.json.
 //
 // Source: wardrobe/desc/<id>.txt, written by build-shop.mjs (run that first).
@@ -81,7 +82,12 @@ export function clean(en, out) {
   let i = 0;
   return t.replace(URLS, () => urls[i++]);
 }
+const govinda = (id) => id.startsWith("govinda-");
+const claudeRefusal = (id) => (govinda(id) ? "Govinda is never translated by Claude" : "");
+
 if (argv.includes("--check")) {
+  assert.ok(claudeRefusal("govinda-1"));
+  assert.equal(claudeRefusal("10001568911"), "");
   const en = "Cotton kurta from Guldaar Bazaar, size XL, 110 cm long, soft and light. Wash at 30 degrees. It is comfortable and easy to wear every day.";
   const de = "Baumwoll-Kurta von Guldaar Bazaar, Größe XL, 110 cm lang, weich und leicht. Bei 30 Grad waschen. Sie ist bequem und im Alltag gut zu tragen.";
   assert.equal(validate(en, de, "de"), "");
@@ -99,6 +105,8 @@ const english = new Map(readdirSync(SRC).filter((f) => f.endsWith(".txt")).sort(
 const stores = new Map(CODES.map((l) => [l, json(path.join(STORE, l + ".json"), {})]));
 const current = (lang, id) => stores.get(lang)[id]?.src === hash(english.get(id));
 const put = (lang, id, text, via) => { stores.get(lang)[id] = { src: hash(english.get(id)), text: clean(english.get(id), text), ...(via && { via }) }; };
+for (const [lang, have] of stores)
+  for (const [id, e] of Object.entries(have)) if (e.via === VIA && govinda(id)) delete have[id];
 for (const [lang, have] of stores)
   for (const [id, e] of Object.entries(have)) if (!e.via && english.has(id) && current(lang, id)) e.text = clean(english.get(id), e.text);
 
@@ -123,7 +131,7 @@ if (argv.includes("--import")) {
   assert.ok(batch && answer && CODES.includes(batch.lang), "usage: --import <batch.json> <answer.json>");
   const bad = [];
   for (const [id, en] of Object.entries(batch.items)) {
-    const why = english.get(id) !== en ? "English changed since the export" : validate(en, answer[id], batch.lang);
+    const why = claudeRefusal(id) || (english.get(id) !== en ? "English changed since the export" : validate(en, answer[id], batch.lang));
     if (why) bad.push(`${id}: ${why}`);
   }
   for (const id of Object.keys(answer)) if (!(id in batch.items)) bad.push(`${id}: not in the batch`);
@@ -143,7 +151,7 @@ for (const [id, en] of english)
   if (id.startsWith("govinda-") && !current("cs", id) && originals.has(tidy(en))) put("cs", id, originals.get(tidy(en)), "govinda-original");
 
 const items = new Map(json(path.join(ROOT, "data/catalog.json")).items.map((x) => [String(x.id), x]));
-const rank = (id) => id.startsWith("govinda-") ? 2 : !/^\d+$/.test(id) ? 0 : items.has(id) && !items.get(id).sold ? 1 : 3;
+const rank = (id) => govinda(id) ? 3 : !/^\d+$/.test(id) ? 0 : items.has(id) && !items.get(id).sold ? 1 : 2;
 const queue = ONLY.flatMap((lang) => [...english.keys()].filter((id) => !current(lang, id)).map((id) => ({ lang, id, rank: rank(id), n: english.get(id).length })))
   .sort((a, b) => a.rank - b.rank || ONLY.indexOf(a.lang) - ONLY.indexOf(b.lang));
 for (const lang of ONLY) {
@@ -166,7 +174,7 @@ if (argv.includes("--export")) {
   const out = flag("--export");
   mkdirSync(out, { recursive: true });
   let seen = 0;
-  const tail = queue.filter((q) => (seen += q.n) > reach);
+  const tail = queue.filter((q) => (seen += q.n) > reach && !claudeRefusal(q.id));
   let files = 0;
   for (const lang of ONLY) {
     const t = tail.filter((q) => q.lang === lang);
