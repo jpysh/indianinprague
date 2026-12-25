@@ -43,6 +43,7 @@ const STORE = path.join(ROOT, "data/i18n/desc");
 const json = (f, d) => (existsSync(f) ? JSON.parse(readFileSync(f, "utf8")) : d);
 const KEEP = json(path.join(ROOT, "data/i18n/glossary.json")).keepInline ?? [];
 
+const URLS = /(?:https?:\/\/|www\.)[^\s)]*[^\s).,;]/g;
 // What a translation by Claude has to keep. "" when it passes. It cannot catch an added
 // claim; the length bound is the only proxy for that.
 const WORDS = {
@@ -57,8 +58,7 @@ export function validate(en, out, lang) {
   if (out.length < en.length * 0.6 || out.length > en.length * 1.9 + 20) return `length ${out.length} against ${en.length}`;
   if (out.includes("—") && !en.includes("—")) return "em dash";
   if (sorted(en, /\d+/g) !== sorted(out, /\d+/g)) return `numbers: ${sorted(en, /\d+/g)} / ${sorted(out, /\d+/g)}`;
-  const url = /(?:https?:\/\/|www\.)[^\s)]*[^\s).,;]/g;
-  if (sorted(en, url) !== sorted(out, url)) return "URLs changed";
+  if (sorted(en, URLS) !== sorted(out, URLS)) return "URLs changed";
   for (const s of new Set(en.match(/\b(?:XXS|XS|XL|XXL|XXXL|[2-5]XL|S\/M|M\/L|L\/XL)\b/g) || []))
     if (!out.includes(s)) return `size ${s} lost`;
   for (const k of KEEP) if (en.includes(k) && !out.includes(k)) return `brand ${k} lost`;
@@ -71,6 +71,16 @@ export function validate(en, out, lang) {
   return hits(WORDS[lang]) > hits("the and with of is this from your are it") ? "" : `does not read as ${lang}`;
 }
 
+// DeepL, sent a batch as HTML, can return entities (the sheet shows them as typed) and has
+// translated the slugs inside URLs. Both are undone here, at no quota.
+const ENTITY = { "&#x27;": "'", "&#39;": "'", "&quot;": '"', "&lt;": "<", "&gt;": ">", "&amp;": "&" };
+export function clean(en, out) {
+  const t = out.replace(/&(?:#x27|#39|quot|lt|gt|amp);/g, (m) => (en.includes(m) ? m : ENTITY[m]));
+  const urls = en.match(URLS) || [];
+  if ((t.match(URLS) || []).length !== urls.length) return t;
+  let i = 0;
+  return t.replace(URLS, () => urls[i++]);
+}
 if (argv.includes("--check")) {
   const en = "Cotton kurta from Guldaar Bazaar, size XL, 110 cm long, soft and light. Wash at 30 degrees. It is comfortable and easy to wear every day.";
   const de = "Baumwoll-Kurta von Guldaar Bazaar, Größe XL, 110 cm lang, weich und leicht. Bei 30 Grad waschen. Sie ist bequem und im Alltag gut zu tragen.";
@@ -78,6 +88,7 @@ if (argv.includes("--check")) {
   for (const bad of ["", en, de.replace("110", "100"), de.replace("XL", "L"), de.replace("Guldaar Bazaar", "Basar"), de + " —", de + " https://x.de"])
     assert.ok(validate(en, bad, "de"), "accepted: " + bad);
   assert.ok(validate(en, de, "ru"));
+  assert.equal(clean("It's here: https://a.cz/items/1-shirt", "l&#x27;ici https://a.cz/articoli/1-camicia"), "l'ici https://a.cz/items/1-shirt");
   console.log("ok");
   process.exit(0);
 }
@@ -87,13 +98,17 @@ const english = new Map(readdirSync(SRC).filter((f) => f.endsWith(".txt")).sort(
   .map((f) => [f.slice(0, -4), readFileSync(path.join(SRC, f), "utf8")]));
 const stores = new Map(CODES.map((l) => [l, json(path.join(STORE, l + ".json"), {})]));
 const current = (lang, id) => stores.get(lang)[id]?.src === hash(english.get(id));
-const put = (lang, id, text, via) => { stores.get(lang)[id] = { src: hash(english.get(id)), text, ...(via && { via }) }; };
+const put = (lang, id, text, via) => { stores.get(lang)[id] = { src: hash(english.get(id)), text: clean(english.get(id), text), ...(via && { via }) }; };
+for (const [lang, have] of stores)
+  for (const [id, e] of Object.entries(have)) if (!e.via && english.has(id) && current(lang, id)) e.text = clean(english.get(id), e.text);
 
 // Store first, then the files shop.js fetches: current entries only. Entries for ids not in
 // today's build stay in the store, so a piece that returns is not paid for twice.
-function save() {
+// Only the languages named, so two imports for different languages cannot overwrite each other.
+function save(langs = CODES) {
   if (DRY) return;
-  for (const [lang, have] of stores) {
+  for (const lang of langs) {
+    const have = stores.get(lang);
     writeFileSync(path.join(STORE, lang + ".json"), JSON.stringify(have) + "\n");
     const dir = path.join(SRC, lang);
     rmSync(dir, { recursive: true, force: true });
@@ -114,7 +129,7 @@ if (argv.includes("--import")) {
   for (const id of Object.keys(answer)) if (!(id in batch.items)) bad.push(`${id}: not in the batch`);
   if (bad.length) { console.error(`${batch.lang}: rejected, nothing written\n  ${bad.join("\n  ")}`); process.exit(1); }
   for (const id of Object.keys(batch.items)) put(batch.lang, id, answer[id].trim(), VIA);
-  save();
+  save([batch.lang]);
   console.log(`${batch.lang}: ${Object.keys(batch.items).length} stored`);
   process.exit(0);
 }

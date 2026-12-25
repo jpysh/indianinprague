@@ -263,6 +263,9 @@ node scripts/build-diaries.mjs
 # English in them — visible on the dashboard, invisible to a visitor beyond the language.
 step "6/14 translate what is new"
 node scripts/translate.mjs
+# Full product descriptions, with what DeepL quota is spare above a reserve. A shortfall or an
+# unreachable DeepL exits 0, like the step above; what is missing is picked up by a later run.
+node scripts/translate-desc.mjs
 
 step "7/14 build local inventory view"
 node scripts/build-inventory.mjs
