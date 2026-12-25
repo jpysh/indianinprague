@@ -427,6 +427,7 @@ for (const f of ["wardrobe.cards", "wardrobe/books.cards", "wardrobe/meditation.
   const cards = await readFile(path.join(DIST, "wardrobe.cards"), "utf8");
   const missing = items.filter((i) => !shelf.includes(`-${i.id}"`)).map((i) => i.id);
   if (missing.length) throw new Error("always-on totes missing from /wardrobe/tote-bags: " + missing.join(", "));
+  if (/data-avail="sold"/.test(shelf)) throw new Error("a sold piece is on /wardrobe/tote-bags; that shelf shows only what can be ordered");
   const twice = [...replaces].filter((id) => cards.includes(`-${id}"`));
   if (twice.length) throw new Error("Vinted listings shown beside their always-on tote: " + twice.join(", "));
   const first = [...cards.matchAll(/<div class="piece[^>]*? id="([^"]+)"/g)].slice(0, items.filter((i) => i.inStock).length);

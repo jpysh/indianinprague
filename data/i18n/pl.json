@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T19:57:04.044Z",
-  "count": 8221,
+  "generated": "2026-12-25T20:08:10.938Z",
+  "count": 8224,
   "entries": {
     "attr.color.red": {
       "text": "Sieć",
@@ -33052,6 +33052,18 @@
     "text.f31db82de199": {
       "text": "505 sztuk",
       "src": "f31db82de199"
+    },
+    "text.a971c6ed77fa": {
+      "text": "200 osób dodało tę pozycję do ulubionych na platformie Vinted",
+      "src": "a971c6ed77fa"
+    },
+    "text.a38a40621eec": {
+      "text": "Wykonane techniką druku blokowego i pikowane ręcznie w Radżastanie w Indiach.",
+      "src": "a38a40621eec"
+    },
+    "text.b23ada570fb6": {
+      "text": "Duże bawełniane torby, zdobione techniką druku blokowego i pikowane ręcznie w Radżastanie w Indiach. Zamówienia prosimy składać przez WhatsApp: realizuję wysyłki na terenie całej Europy i podaję koszt przesyłki przed dokonaniem płatności.",
+      "src": "b23ada570fb6"
     }
   }
 }
