@@ -6,20 +6,12 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T20:08:10.938Z",
+  "generated": "2026-12-25T20:38:15.858Z",
   "count": 8224,
   "entries": {
-    "attr.color.red": {
-      "text": "Sieć",
-      "src": "ba19e9c3d5f4"
-    },
     "attr.color.blue": {
       "text": "Niebieski",
       "src": "ec7d56a01607"
-    },
-    "attr.color.navy": {
-      "text": "Marynarka wojenna",
-      "src": "fb2fc1b3b8cc"
     },
     "attr.color.gold": {
       "text": "Złoto",
@@ -33064,6 +33056,14 @@
     "text.b23ada570fb6": {
       "text": "Duże bawełniane torby, zdobione techniką druku blokowego i pikowane ręcznie w Radżastanie w Indiach. Zamówienia prosimy składać przez WhatsApp: realizuję wysyłki na terenie całej Europy i podaję koszt przesyłki przed dokonaniem płatności.",
       "src": "b23ada570fb6"
+    },
+    "attr.color.red": {
+      "text": "Czerwony",
+      "src": "ba19e9c3d5f4"
+    },
+    "attr.color.navy": {
+      "text": "Granatowy",
+      "src": "fb2fc1b3b8cc"
     }
   }
 }

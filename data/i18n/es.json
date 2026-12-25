@@ -6,20 +6,12 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T20:08:10.442Z",
+  "generated": "2026-12-25T20:38:15.771Z",
   "count": 8224,
   "entries": {
-    "attr.color.red": {
-      "text": "Red",
-      "src": "ba19e9c3d5f4"
-    },
     "attr.color.blue": {
       "text": "Azul",
       "src": "ec7d56a01607"
-    },
-    "attr.color.navy": {
-      "text": "Marina",
-      "src": "fb2fc1b3b8cc"
     },
     "attr.color.gold": {
       "text": "Oro",
@@ -33064,6 +33056,14 @@
     "text.b23ada570fb6": {
       "text": "Bolsas de algodón de gran tamaño, estampadas con bloques y acolchadas a mano en Rajastán (India). Realice su pedido por WhatsApp: realizo envíos a toda Europa y le confirmo los gastos de envío antes de que efectúe el pago.",
       "src": "b23ada570fb6"
+    },
+    "attr.color.red": {
+      "text": "Rojo",
+      "src": "ba19e9c3d5f4"
+    },
+    "attr.color.navy": {
+      "text": "Azul marino",
+      "src": "fb2fc1b3b8cc"
     }
   }
 }

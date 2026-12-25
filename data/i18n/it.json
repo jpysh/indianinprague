@@ -6,20 +6,12 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T20:08:09.985Z",
+  "generated": "2026-12-25T20:38:15.681Z",
   "count": 8224,
   "entries": {
-    "attr.color.red": {
-      "text": "Rete",
-      "src": "ba19e9c3d5f4"
-    },
     "attr.color.blue": {
       "text": "Blu",
       "src": "ec7d56a01607"
-    },
-    "attr.color.navy": {
-      "text": "Marina",
-      "src": "fb2fc1b3b8cc"
     },
     "attr.color.gold": {
       "text": "Oro",
@@ -33064,6 +33056,14 @@
     "text.b23ada570fb6": {
       "text": "Borse capienti in cotone, stampate a blocchi e trapuntate a mano nel Rajasthan, in India. Ordini su WhatsApp: effettuo spedizioni in tutta Europa e confermo le spese di spedizione prima del pagamento.",
       "src": "b23ada570fb6"
+    },
+    "attr.color.red": {
+      "text": "Rosso",
+      "src": "ba19e9c3d5f4"
+    },
+    "attr.color.navy": {
+      "text": "Blu navy",
+      "src": "fb2fc1b3b8cc"
     }
   }
 }

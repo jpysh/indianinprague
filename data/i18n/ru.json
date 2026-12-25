@@ -6,20 +6,12 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T20:08:08.526Z",
+  "generated": "2026-12-25T20:38:15.414Z",
   "count": 8422,
   "entries": {
-    "attr.color.red": {
-      "text": "Сеть",
-      "src": "ba19e9c3d5f4"
-    },
     "attr.color.blue": {
       "text": "Синий",
       "src": "ec7d56a01607"
-    },
-    "attr.color.navy": {
-      "text": "ВМС",
-      "src": "fb2fc1b3b8cc"
     },
     "attr.color.gold": {
       "text": "Золото",
@@ -2528,10 +2520,6 @@
     "text.072c8acb33e7": {
       "text": "Очень хорошо · Синий",
       "src": "072c8acb33e7"
-    },
-    "text.405cb8c0f926": {
-      "text": "Очень хорошо · Военно-морской флот",
-      "src": "405cb8c0f926"
     },
     "text.32fa047e5118": {
       "text": "Очень хорошо · Золото",
@@ -33856,6 +33844,18 @@
     "text.b23ada570fb6": {
       "text": "Большие хлопковые сумки, расписанные методом блочной печати и стеганые вручную в Раджастане, Индия. Заказывайте в WhatsApp: я осуществляю доставку по всей Европе и уточняю стоимость доставки до того, как вы произведёте оплату.",
       "src": "b23ada570fb6"
+    },
+    "attr.color.red": {
+      "text": "Красный",
+      "src": "ba19e9c3d5f4"
+    },
+    "attr.color.navy": {
+      "text": "Темно-синий",
+      "src": "fb2fc1b3b8cc"
+    },
+    "text.405cb8c0f926": {
+      "text": "Очень хорошо · Темно-синий",
+      "src": "405cb8c0f926"
     }
   }
 }
