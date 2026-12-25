@@ -66,7 +66,7 @@ const CATEGORIES = [
     noun: "quilted tote bags",
     title: "Quilted Cotton Tote Bags, Handmade in India",
     h1: ["", "Quilted tote bags"],
-    lead: "Large cotton totes, block printed and quilted by hand in Rajasthan. Order on WhatsApp: I ship across Europe and confirm the postage before you pay.",
+    lead: "Large cotton totes, block printed and quilted by hand in Rajasthan, India. Order on WhatsApp: I ship across Europe and confirm the postage before you pay.",
     expo: ["TOTE BAGS", "most loved", "handmade · quilted cotton"],
   },
   {
@@ -1111,16 +1111,37 @@ async function main() {
     ...sold.sort(byNewest),
   ];
 
+  // The chosen faces, keyed by product-tree path — "Fashion", "Fashion/Women's clothing",
+  // and so on. Absent file, absent key and a pick that no longer resolves all degrade to the
+  // same thing: the tile falls back to the newest piece, as it always did.
+  const featured = existsSync(path.join(ROOT, "data/featured.json"))
+    ? JSON.parse(await readFile(path.join(ROOT, "data/featured.json"), "utf8"))
+    : {};
+
+  // What a shelf holds. Two owner rules (25 Dec 2026): the tote shelf is what can be ordered,
+  // so sold totes stay in /wardrobe?avail=sold only; and Fashion leads with clothes, bags last
+  // within each availability tier.
+  const isBag = (i) => /\b(hand)?bags?\b|clutch|wristlet|pouch/i.test(`${i.vintedCategory || ""} ${i.title}`);
+  const tier = (i) => (i.sold ? 2 : canBuy(i) ? 0 : 1);
+  const onShelf = (c) => {
+    const items = live.filter((i) => (c.names || [c.name]).includes(i.category));
+    if (c.name === "Tote Bags") return items.filter((i) => !i.sold);
+    if (c.name === "Fashion") return items.sort((a, b) => tier(a) - tier(b) || isBag(a) - isBag(b));
+    return items;
+  };
+
   const counts = { __all: live.length, __sold: sold.length };
   // Same list-of-names rule as the shelf itself: counting on cat.name alone would have the
   // strip say "Meditation 11" over a page of 461.
   for (const c of CATEGORIES)
-    counts[c.name] = live.filter((i) => (c.names || [c.name]).includes(i.category)).length;
+    counts[c.name] = onShelf(c).length;
   // One photo per shelf for the category tiles (direction C "Stall", DESIGN.md §7.8): the
   // newest available piece with a derived image, smallest variant.
   counts.__thumbs = {};
   for (const c of CATEGORIES) {
-    const hit = live.find((i) => (c.names || [c.name]).includes(i.category) && manifest[i.photo]);
+    const pick = featured[label(c.name)]?.itemId;
+    const shelf = onShelf(c).filter((i) => manifest[i.photo]);
+    const hit = (c.name === "Fashion" && shelf.find((i) => String(i.id) === pick && canBuy(i))) || shelf[0];
     if (hit) { const e = manifest[hit.photo]; counts.__thumbs[c.name] = `/${e.variants[0].jpg || e.variants[0].webp}${e.v ? `?v=${e.v}` : ""}`; }
   }
 
@@ -1145,7 +1166,7 @@ async function main() {
 
   // Whole generated pages, one per non-empty category, plus the everything page.
   for (const cat of CATEGORIES) {
-    const items = live.filter((i) => (cat.names || [cat.name]).includes(i.category));
+    const items = onShelf(cat);
     if (!items.length) {
       // A category can empty out — the last "More" item gets a taxonomy rule, the last of
       // something sells, everything on it gets refiled. Leaving the pages behind would
@@ -1456,13 +1477,6 @@ async function main() {
 
   indexHtml = replaceRegion(indexHtml, "SHOP:TRUST", trust, "index.html");
 
-  // The chosen faces, keyed by product-tree path — "Fashion", "Fashion/Women's clothing",
-  // and so on. Absent file, absent key and a pick that no longer resolves all degrade to the
-  // same thing: the tile falls back to the newest piece, as it always did.
-  const featured = existsSync(path.join(ROOT, "data/featured.json"))
-    ? JSON.parse(await readFile(path.join(ROOT, "data/featured.json"), "utf8"))
-    : {};
-
   // Homepage: SHELVES, not six individual pieces.
   //
   // The front page used to show six garments picked by recency. That made sense when the
@@ -1487,7 +1501,7 @@ async function main() {
       // supplier has run out of still counts as "available" (it is not sold), the newest
       // piece on a shelf could otherwise be one nobody can order today.
       const newest = available
-        .filter((i) => names.includes(i.category) && canBuy(i))
+        .filter((i) => names.includes(i.category) && canBuy(i) && !(c.name === "Fashion" && isBag(i)))
         .sort(byNewest)[0];
 
       // A CHOSEN FACE BEATS THE NEWEST ONE (27 Aug 2026).
@@ -1548,7 +1562,7 @@ async function main() {
   <div class="hero-text">
     <p class="eyebrow">Most loved</p>
     <h1>Quilted tote bags</h1>
-    <p class="sub">Block printed and quilted by hand in Rajasthan.</p>
+    <p class="sub">Block printed and quilted by hand in Rajasthan, India.</p>
     <a class="btn saf" href="/wardrobe/tote-bags">See all ${totes.length} bags →</a>
     <form class="hero-search" action="/wardrobe" method="get" role="search">
       <label class="vh" for="hero-q">Search the wardrobe</label>

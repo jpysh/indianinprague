@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T19:57:03.848Z",
-  "count": 8221,
+  "generated": "2026-12-25T20:08:10.442Z",
+  "count": 8224,
   "entries": {
     "attr.color.red": {
       "text": "Red",
@@ -33052,6 +33052,18 @@
     "text.f31db82de199": {
       "text": "505 piezas",
       "src": "f31db82de199"
+    },
+    "text.a971c6ed77fa": {
+      "text": "200 personas han guardado esto en Vinted",
+      "src": "a971c6ed77fa"
+    },
+    "text.a38a40621eec": {
+      "text": "Estampado con bloques y acolchado a mano en Rajastán, India.",
+      "src": "a38a40621eec"
+    },
+    "text.b23ada570fb6": {
+      "text": "Bolsas de algodón de gran tamaño, estampadas con bloques y acolchadas a mano en Rajastán (India). Realice su pedido por WhatsApp: realizo envíos a toda Europa y le confirmo los gastos de envío antes de que efectúe el pago.",
+      "src": "b23ada570fb6"
     }
   }
 }
