@@ -266,6 +266,9 @@ node scripts/build-diaries.mjs
 # English in them — visible on the dashboard, invisible to a visitor beyond the language.
 step "6/14 translate what is new"
 node scripts/translate.mjs
+# Full product descriptions, with what DeepL quota is spare above a reserve. It exits 0 on a
+# shortfall by itself; anything else wrong here must not stop the publish either.
+node scripts/translate-desc.mjs || echo "warning: description translation failed; publishing without it" >&2
 
 step "7/14 build local inventory view"
 node scripts/build-inventory.mjs
