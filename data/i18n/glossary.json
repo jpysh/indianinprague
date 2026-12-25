@@ -141,7 +141,9 @@
       "Ask about a founding merchant place": "Demander une place de marchand fondateur",
       "Watch a piece travel": "Suivez le parcours d'une pièce",
       "See trade terms": "Voir les conditions commerciales",
-      "Tote Bags": "Sacs fourre-tout"
+      "Tote Bags": "Sacs fourre-tout",
+      "Red": "Rouge",
+      "Navy": "Bleu marine"
     },
     "DE": {
       "Minimum opening order": "Mindestwert der Erstbestellung",
@@ -151,14 +153,18 @@
       "Ask about a founding merchant place": "Nach einem Platz als Gründungshändler fragen",
       "Watch a piece travel": "Verfolgen Sie den Weg eines Schmuckstücks",
       "See trade terms": "Handelskonditionen ansehen",
-      "Tote Bags": "Tragetaschen"
+      "Tote Bags": "Tragetaschen",
+      "Red": "Rot",
+      "Navy": "Marineblau"
     },
     "ES": {
       "From the second order": "A partir del segundo pedido",
       "Ask about a founding merchant place": "Pregunte por una plaza de comerciante fundador",
       "Watch a piece travel": "Siga el recorrido de una pieza",
       "See trade terms": "Consultar las condiciones comerciales",
-      "Tote Bags": "Bolsas de tela"
+      "Tote Bags": "Bolsas de tela",
+      "Red": "Rojo",
+      "Navy": "Azul marino"
     },
     "PL": {
       "From the second order": "Od drugiego zamówienia",
@@ -166,14 +172,18 @@
       "Watch a piece travel": "Zobacz, jak wyrób podróżuje do Europy",
       "Ask for a sample pack": "Zamów pakiet próbek",
       "See trade terms": "Zobacz warunki handlowe",
-      "Tote Bags": "Torby na ramię"
+      "Tote Bags": "Torby na ramię",
+      "Red": "Czerwony",
+      "Navy": "Granatowy"
     },
     "CS": {
       "From the second order": "Od druhé objednávky",
       "Ask about a founding merchant place": "Zeptejte se na místo zakládajícího obchodníka",
       "Watch a piece travel": "Sledujte cestu jednoho kusu",
       "See trade terms": "Zobrazit obchodní podmínky",
-      "Tote Bags": "Tašky"
+      "Tote Bags": "Tašky",
+      "Red": "Červená",
+      "Navy": "Námořnická modrá"
     },
     "RU": {
       "From the second order": "Со второго заказа",
@@ -181,7 +191,10 @@
       "Watch a piece travel": "Проследите путь изделия",
       "See trade terms": "Посмотреть коммерческие условия",
       "Ask for a sample pack": "Запросить пробный набор",
-      "Tote Bags": "Сумки-тоут"
+      "Tote Bags": "Сумки-тоут",
+      "Red": "Красный",
+      "Navy": "Темно-синий",
+      "Very good · Navy": "Очень хорошо · Темно-синий"
     },
     "IT": {
       "From the second order": "Dal secondo ordine",
@@ -189,7 +202,9 @@
       "Watch a piece travel": "Osservi il percorso di un pezzo",
       "See trade terms": "Consultare le condizioni commerciali",
       "Ask for a sample pack": "Richieda un pacchetto di campioni",
-      "Tote Bags": "Borse tote"
+      "Tote Bags": "Borse tote",
+      "Red": "Rosso",
+      "Navy": "Blu navy"
     }
   }
 }
