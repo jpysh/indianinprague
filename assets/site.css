@@ -462,7 +462,9 @@ a.wa:hover{color:#3BE87C}
  * outside the <details> rather than inside it also means the desktop rule is a plain
  * display:flex — no fighting the UA's closed-details hiding, which is not reliably
  * overridable across engines. */
-@media (max-width:640px){
+/* Up to 1099px, not 640: with six links the row no longer fits a tablet in any language
+   (25 Dec 2026). */
+@media (max-width:1099px){
   .menu{flex:0 0 auto;order:-1}
   .menu>summary{
     list-style:none;cursor:pointer;
@@ -569,22 +571,30 @@ a.wa:hover{color:#3BE87C}
 
 @media (min-width:641px){
   :root{--gutter:30px}
-  .menu{display:none}
   .bar{min-height:64px;gap:24px}
   .brand{font-size:1.0625rem;letter-spacing:.04em}
-  nav.main{
-    /* 15px, up from 13px (25 Aug 2026). There is no padding left to reclaim here — the desktop
-       links already sit at min-height:0 — so the size has to come from the type itself, and the
-       64px bar has the room. Stopped short of 16px: that is within a hair of the 17px wordmark
-       and the two start competing for the same rank. */
-    gap:24px;font-size:.9375rem;letter-spacing:.04em;overflow-x:visible;
-  }
-  nav.main a{min-height:0}
   .bar-ico{padding-left:18px}
   /* The WhatsApp glyph ships at 18px in the markup, which is right on a 52px phone bar and
      under-reads beside a 15px label on a 64px one. Sized in CSS rather than in the SVG
      attributes so it stays 18px on a phone and no generated page has to be touched. */
   a.ico svg{width:22px;height:22px}
+}
+
+@media (min-width:1100px){
+  .menu{display:none}
+  nav.main{
+    /* 15px, up from 13px (25 Aug 2026). There is no padding left to reclaim here — the desktop
+       links already sit at min-height:0 — so the size has to come from the type itself, and the
+       64px bar has the room. Stopped short of 16px: that is within a hair of the 17px wordmark
+       and the two start competing for the same rank. */
+    gap:clamp(12px,calc(14px + (100vw - 1280px)*.06),24px);font-size:.9375rem;letter-spacing:.04em;overflow-x:visible;
+  }
+  nav.main a{min-height:0}
+}
+@media (min-width:641px) and (max-width:1099px){.brand{margin-right:auto}}
+/* Trade pages step out of a tight bar first; the footer carries them at every width. */
+@media (min-width:1100px) and (max-width:1279px){
+  nav.main a[href*="/partner/"]{display:none}
 }
 
 /* ---------- image frames ---------- */

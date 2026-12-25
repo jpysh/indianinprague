@@ -65,6 +65,7 @@
 .tile-all .tbody{padding:18px 14px;gap:6px;justify-content:center}
 .tile-all h3{font-size:var(--fs-m);color:var(--magenta)}
 .tile-all .more{
+  overflow-wrap:anywhere;hyphens:auto;
   margin-top:8px;font-size:var(--fs-2xs);letter-spacing:.06em;text-transform:uppercase;color:var(--saffron);
 }
 
@@ -79,136 +80,33 @@
 
 /* ---------- hero ---------- */
 
-.hero{position:relative;border-bottom:1px solid rgba(var(--shade),.22);overflow:hidden}
-
-.hero-bg{
-  position:absolute;inset:0;z-index:0;
-  background:
-    radial-gradient(60% 80% at 12% 20%, rgba(155,59,119,.20), transparent 55%),
-    radial-gradient(55% 70% at 88% 15%, rgba(232,169,60,.28), transparent 50%),
-    radial-gradient(70% 90% at 75% 95%, rgba(200,67,46,.20), transparent 55%),
-    radial-gradient(50% 60% at 40% 70%, rgba(126,138,40,.16), transparent 55%),
-    var(--void);
-}
-.hero-bg::after{
-  content:"";position:absolute;inset:0;opacity:.10;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='hg'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.6' numOctaves='3'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23hg)'/%3E%3C/svg%3E");
-}
-
-/* padding-block, not the shorthand — see the note on .sec-inner in site.css.
-   `padding:52px 0 48px` cancelled .wrap`s inline gutter and put the hero hard against
-   both screen edges. */
-.hero-inner{position:relative;z-index:2;padding-block:52px 48px}
-/* Bone on chilli, not void-on-paprika. Dark text on paprika measured 2.29:1 — and
-   paprika has so little headroom that only near-black clears AA on it (4.44:1 at
-   #14110E), which reads as a printing error against this warm palette. Flipping to light
-   text on the deeper chilli red gives 4.73:1 while keeping the chip unmistakably red. */
-.hero .label{font-size:var(--fs-2xs);letter-spacing:.12em;text-transform:uppercase;color:var(--bone);background:var(--chilli);display:inline-block;padding:6px 12px;margin-bottom:22px;font-weight:500}
-
-/* ---------- the greeting reel ----------
- *
- * Replaced the static "Czech-In" chip on 24 Aug 2026. The site is published in eight
- * languages and nothing above the fold said so; the language pill in the header is a
- * control, not an announcement, and a visitor who cannot read English does not go looking
- * in a header for a way out. A greeting cycling through the eight is the announcement.
- *
- * CSS ONLY, and not merely out of taste: style-src is 'self', so the per-word delays this
- * needs cannot be inline style attributes. One keyframe track on one element avoids the
- * whole question.
- *
- * The reel is a column of words translated upward one line at a time. The first word is
- * REPEATED at the end so the last step slides into an identical frame and the loop closes
- * without a visible rewind.
- *
- * The box never changes size — a chip that resized on each word would shove the H1 below it
- * on every rotation, eight times a cycle, which is a layout shift a visitor feels even when
- * they cannot say what moved. min-width is set from the longest greeting (the Russian) and
- * the words are LEFT-aligned inside it: the chip sits above a left-aligned headline and
- * lede, so centring would make the text's left edge wander against a strong margin line
- * while the box itself stayed still.
- *
- * Centred for an afternoon on 25 Aug 2026 and reverted the same day, on looking at it: the
- * wandering left edge is the more visible of the two faults, because the H1 immediately
- * below gives the eye a hard vertical to measure every greeting against.
- */
-.hero .label.welcome{
-  /* One line tall, and the height is fixed here rather than inherited so the reel's step
-     distance and the chip's height are the same number in both places. */
-  /* 1.3333em, which is the 16px this was until 25 Aug 2026 at the chip's 12px — the same
-     number, expressed so it follows the type instead of asserting a pixel height over it.
-     A hard 16px is only correct while the line is exactly 12px tall in the loaded face: let
-     the text render larger for any reason — OS text scaling, or the fallback face during the
-     webfont race — and the step distance and the line height stop agreeing, so the words
-     drift out of the one-line window mid-cycle. In em they cannot disagree. */
-  --wh:1.3333em;
-  padding-top:6px;padding-bottom:6px;
-  /* Measured, not guessed: the longest greeting is the Russian at 139px, and box-sizing is
-     border-box, so 139 + 24px of padding = 163px. 14em is 168px at this 12px font — five
-     pixels of slack for the fallback face if the webfont has not landed yet, and no more.
-     The earlier 15.5em was 23px wider than any word in the reel. */
-  min-width:14em;
-  text-align:left;
-}
-/* The clipping window, and it is a SEPARATE element from the chip on purpose: overflow
-   clips to the PADDING box, so hiding the overflow on the padded chip itself left the 6px
-   of padding above and below showing a slice of the previous and next word — three
-   greetings on screen at once. The window is exactly one line tall and carries no padding,
-   so there is nowhere for a neighbour to show through. */
-.hero .label.welcome .reel{
-  display:block;height:var(--wh);overflow:hidden;
-}
-.hero .label.welcome .track{
-  display:block;
-  /* Not steps(): that would snap from word to word. Each word holds for 1.76s and then
-     slides over 0.44s, which is the 80/20 that reads as a reel rather than a flicker. */
-  animation:greet 17.6s cubic-bezier(.65,0,.35,1) infinite;
-}
-.hero .label.welcome .track b{
-  display:block;height:var(--wh);line-height:var(--wh);font-weight:500;white-space:nowrap;
-}
-
-/* Eight words, 2.2s each. Slower than ~3s and most visitors never see a second language;
-   faster than ~2s and it reads as a flicker rather than a greeting. */
-@keyframes greet{
-  0%,10%     {transform:translateY(0)}
-  12.5%,22.5%{transform:translateY(calc(var(--wh) * -1))}
-  25%,35%    {transform:translateY(calc(var(--wh) * -2))}
-  37.5%,47.5%{transform:translateY(calc(var(--wh) * -3))}
-  50%,60%    {transform:translateY(calc(var(--wh) * -4))}
-  62.5%,72.5%{transform:translateY(calc(var(--wh) * -5))}
-  75%,85%    {transform:translateY(calc(var(--wh) * -6))}
-  87.5%,97.5%{transform:translateY(calc(var(--wh) * -7))}
-  100%       {transform:translateY(calc(var(--wh) * -8))}
-}
-
-/* Motion is decoration here: the greeting is not information a visitor loses by seeing only
-   one of them, and the accessible name is a single static "Welcome" either way. */
-@media (prefers-reduced-motion:reduce){
-  .hero .label.welcome .track{animation:none}
-}
-/* line-height must stay above 1 here: the b is a highlight block whose background box is
-   taller than the em, so at 1.0 the second line's block bit into the first one's. This
-   face's background box measures 1.30em, so anything under that overlaps no matter the
-      clamp size; 1.4 leaves a clean sliver of daylight from 34px up to 86px. */
-.hero h1{font-weight:300;font-size:clamp(2.125rem,1rem + 5.6vw,5.375rem);line-height:1.4;letter-spacing:-.02em;max-width:16ch;color:#F2EFE6}
-.hero h1 b{font-weight:600;color:var(--on-fill);background:var(--fill);padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-/* Shares the heading column with the H1 above it, same reasoning as .page-head in site.css:
-   the two used to be 826px and 490px, which is a ragged edge rather than a step. */
-.hero .sub{margin-top:22px;color:var(--bone-dim);font-size:var(--fs-l);max-width:var(--head-col)}
-.hero-cta{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
-/* Homepage search hands off to the wardrobe's own search (?q=), so it is a plain form and
-   works with no JavaScript. 16px text stops iPhone Safari zooming in on focus. */
-.hero-search{margin-top:28px;display:flex;gap:8px;max-width:var(--head-col)}
-.hero-search input{flex:1;min-width:0;min-height:44px;padding:10px 14px;font:inherit;font-size:16px;color:var(--bone);background:transparent;border:1px solid var(--bone);border-radius:0}
+/* One hero: the always-on totes. A mosaic of every print, each photo linking to its bag, and a
+   solid text panel beside it (below it on a phone). Text never sits on a photo (DESIGN.md §6). */
+.hero{background:var(--void-2);border-bottom:1px solid rgba(var(--shade),.2)}
+.hero-pics{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.hero-pics a{position:relative;aspect-ratio:1/1}
+.hero-pics a:nth-child(n+7){display:none}
+.hero-pics img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 75%}
+.hero-pics a:focus-visible{outline:3px solid var(--saffron);outline-offset:-3px;z-index:1}
+.hero-text{padding:20px var(--gutter) 24px}
+.hero .eyebrow{color:var(--magenta)}
+.hero h1{font-weight:600;font-size:clamp(2.125rem,1.2rem + 3.6vw,4.25rem);line-height:1.08;letter-spacing:-.02em;margin:8px 0 12px;overflow-wrap:break-word;hyphens:auto}
+.hero .sub{font-size:var(--fs-l)}
+.hero-text>.btn{margin-top:20px}
+/* Hands off to the wardrobe's own search (?q=), so it is a plain form and works with no
+   JavaScript. 16px text stops iPhone Safari zooming in on focus. */
+.hero-search{margin-top:24px;display:flex;gap:8px;max-width:30rem}
+.hero-search input{flex:1;min-width:0;min-height:44px;padding:10px 14px;font:inherit;font-size:16px;color:var(--bone);background:var(--void);border:1px solid var(--bone);border-radius:0}
 .hero-search input::placeholder{color:var(--bone-dim);opacity:1}
-.hero-search + .hero-cta{margin-top:16px}
+.hero-search .btn{background:transparent;color:var(--bone)}
+.hero-search .btn:hover{background:var(--bone);color:var(--void)}
 
-/* The decorative "PRAHA / IND MMXXVI" corner stamp was removed 17 Aug 2026 — it named the
-   city and the year, both of which the page says in words that do something. */
-
-@media (min-width:641px){
-  .hero-inner{padding-block:96px 84px}
-  .hero .label{margin-bottom:26px}
-  .hero .sub{margin-top:26px}
-  .hero-cta{margin-top:34px}
+@media (min-width:801px){
+  .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(620px,calc(100svh - 150px))}
+  .hero-text{order:-1;align-self:center;padding:32px 40px 32px max(var(--gutter),calc((100vw - var(--wrap,1280px))/2 + var(--gutter)))}
+  /* Eleven prints in a 4 x 3 mosaic: the most loved one takes two rows. */
+  .hero-pics{grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,minmax(0,1fr))}
+  .hero-pics a{aspect-ratio:auto;min-height:150px}
+  .hero-pics a:nth-child(n+7){display:block}
+  .hero-pics a:first-child{grid-row:span 2}
 }
