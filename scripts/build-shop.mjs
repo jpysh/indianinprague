@@ -1081,8 +1081,8 @@ async function main() {
   // from now on "newest" is a fact about when a thing appeared here rather than a guess from
   // its id.
   //
-  // Within one day the stamps tie, and then it falls back to the old ordering: Vinted before
-  // Govinda, each newest-first by its own id. The tie matters most on the first run, when
+  // The two catalogues are no longer mixed by date: Vinted leads every shelf. Within one day
+  // the stamps tie, and then each is newest-first by its own id. The tie matters most on the first run, when
   // everything already in the catalogue is stamped at once; it stops mattering as real dates
   // accumulate.
   // The same-day tiebreak, in three steps rather than one number. The single `key` this
@@ -1093,8 +1093,8 @@ async function main() {
   const isVendor = (i) => (i.vendor ? 1 : 0);
   const num = (i) => Number(String(i.id).replace(/\D/g, ""));
   const byNewest = (a, b) =>
-    (firstSeen[b.id] || "").localeCompare(firstSeen[a.id] || "") ||   // real clock first
-    isVendor(a) - isVendor(b) ||                                      // Vinted before Govinda
+    isVendor(a) - isVendor(b) ||                                      // Vinted before Govinda, always (owner, 25 Dec 2026)
+    (firstSeen[b.id] || "").localeCompare(firstSeen[a.id] || "") ||   // then the real clock
     num(b) - num(a) ||                                                // each newest by its own id
     String(b.id).localeCompare(String(a.id), "en", { numeric: true }); // stable, and descending
   // Three tiers, not two. Out-of-stock vendor stock used to sort in among the buyable
@@ -1120,15 +1120,18 @@ async function main() {
 
   // What a shelf holds. Two owner rules (25 Dec 2026): the tote shelf is what can be ordered,
   // so sold totes stay in /wardrobe?avail=sold only; and Fashion leads with clothes, bags last
-  // within each availability tier.
+  // within Vinted's pieces and within Govinda's.
   const isBag = (i) => /\b(hand)?bags?\b|clutch|wristlet|pouch/i.test(`${i.vintedCategory || ""} ${i.title}`);
   const tier = (i) => (i.sold ? 2 : canBuy(i) ? 0 : 1);
   const onShelf = (c) => {
     const items = live.filter((i) => (c.names || [c.name]).includes(i.category));
     if (c.name === "Tote Bags") return items.filter((i) => !i.sold);
-    if (c.name === "Fashion") return items.sort((a, b) => tier(a) - tier(b) || isBag(a) - isBag(b));
+    if (c.name === "Fashion") return items.sort((a, b) => tier(a) - tier(b) || isVendor(a) - isVendor(b) || isBag(a) - isBag(b));
     return items;
   };
+
+  // The category's chosen photo is fixed: it stays when the piece sells (owner, 25 Dec 2026).
+  const chosenFace = (c) => live.find((i) => String(i.id) === featured[label(c.name)]?.itemId);
 
   const counts = { __all: live.length, __sold: sold.length };
   // Same list-of-names rule as the shelf itself: counting on cat.name alone would have the
@@ -1136,12 +1139,12 @@ async function main() {
   for (const c of CATEGORIES)
     counts[c.name] = onShelf(c).length;
   // One photo per shelf for the category tiles (direction C "Stall", DESIGN.md §7.8): the
-  // newest available piece with a derived image, smallest variant.
+  // chosen face, else the newest piece with a derived image; smallest variant.
   counts.__thumbs = {};
   for (const c of CATEGORIES) {
-    const pick = featured[label(c.name)]?.itemId;
     const shelf = onShelf(c).filter((i) => manifest[i.photo]);
-    const hit = (c.name === "Fashion" && shelf.find((i) => String(i.id) === pick && canBuy(i))) || shelf[0];
+    const face = chosenFace(c);
+    const hit = (manifest[face?.photo] && face) || shelf[0];
     if (hit) { const e = manifest[hit.photo]; counts.__thumbs[c.name] = `/${e.variants[0].jpg || e.variants[0].webp}${e.v ? `?v=${e.v}` : ""}`; }
   }
 
@@ -1485,8 +1488,8 @@ async function main() {
   // what is here, and the odds that any one of them is the thing they want are poor.
   //
   // A shelf with a count answers the question the homepage is actually asked ("what do you
-  // have?") and lets someone pick a lane before they browse. The photo on each tile is the
-  // newest piece on that shelf, so the front page still turns over as the closet does.
+  // have?") and lets someone pick a lane before they browse. The photo on each tile is
+  // chosen by hand in data/featured.json and does not change by itself (owner, 25 Dec 2026).
   // Others is left off the front page (15 Sep 2026): "odds and ends" is not a lane anyone
   // picks, and those pieces are uncategorised only for want of a sorting rule. The shelf
   // itself stays live and linked from the wardrobe nav.
@@ -1513,17 +1516,14 @@ async function main() {
       //
       // It resolves back to the ITEM, not straight to the file path, because picture() needs
       // the whole record — the derived widths, the dimensions that stop the grid reflowing,
-      // the alt text. A pick naming an item that has since sold falls through to `newest`,
-      // which is exactly the old behaviour and is why nothing here can end up with no photo.
+      // the alt text. A pick no longer in either catalogue falls through to `newest`,
+      // which is why nothing here can end up with no photo.
       // Keyed by the shelf's LABEL, not its internal name. The Meditation shelf is called
       // "Spirituality" in this file (see its CATEGORIES entry — the data still says
       // Spirituality and renaming it would break the sync) and "Meditation" everywhere a
       // person looks, which is what tree.mjs and the dashboard use. Keying on c.name here
       // silently missed that one shelf and only that one.
-      const pick = featured[label(c.name)];
-      const chosen = pick?.itemId
-        ? available.find((i) => String(i.id) === pick.itemId && canBuy(i))
-        : null;
+      const chosen = chosenFace(c);
       const face = chosen || (newest?.alwaysOn ? totes.find(canBuy) : newest);
       const n = counts[c.name];
       return (

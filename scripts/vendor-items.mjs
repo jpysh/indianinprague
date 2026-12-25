@@ -66,7 +66,10 @@ export function vendorItems(root) {
   // picture exists. It was never meant to cull anything already published.
   const hasLeadImage = (r) => {
     const sku = r[col.sku];
-    const first = r[col.images].split(" | ").filter(Boolean).length > 0;
+    // Their shop answers "no photo" with a stock "No image available" picture, named
+    // cs-default-…: not a photograph (3 books carried it until 25 Dec 2026).
+    const lead = r[col.images].split(" | ").filter(Boolean)[0];
+    const first = lead && !/\/img\/p\/[a-z]{2}-default-/.test(lead);
     return first && (
       existsSync(path.join(root, "vendors/govinda/images", `govinda-${sku}-1.jpg`)) ||
       existsSync(path.join(root, "images/derived", `govinda-${sku}-1-400.webp`))
