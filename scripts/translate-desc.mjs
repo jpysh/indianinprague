@@ -64,10 +64,11 @@ export function validate(en, out, lang) {
   for (const s of new Set(en.match(/\b(?:XXS|XS|XL|XXL|XXXL|[2-5]XL|S\/M|M\/L|L\/XL)\b/g) || []))
     if (!out.includes(s)) return `size ${s} lost`;
   for (const k of KEEP) if (en.includes(k) && !out.includes(k)) return `brand ${k} lost`;
-  const cyr = count(out, /\p{Script=Cyrillic}/gu);
-  if (lang === "ru") return cyr > count(out, /\p{Script=Latin}/gu) ? "" : "not Russian";
-  if (cyr && !/\p{Script=Cyrillic}/u.test(en)) return "Cyrillic in a Latin-script language";
   if (en.replace(/#\S+/g, "").trim().length < 20) return ""; // hashtags only: nothing to read
+  const cyr = count(out, /\p{Script=Cyrillic}/gu);
+  // Links and hashtags stay Latin whatever the language, so they are not counted.
+  if (lang === "ru") return cyr > count(out.replace(URLS, "").replace(/#\S+/g, ""), /\p{Script=Latin}/gu) ? "" : "not Russian";
+  if (cyr && !/\p{Script=Cyrillic}/u.test(en)) return "Cyrillic in a Latin-script language";
   if (out.length < 100) return out === en ? "left in English" : "";
   const words = out.toLowerCase().match(/\p{L}+/gu) || [];
   const hits = (list) => { const set = new Set(list.split(" ")); return words.filter((w) => set.has(w)).length; };
