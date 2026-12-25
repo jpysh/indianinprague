@@ -26,6 +26,7 @@
 // via sync-vinted.mjs, which is real Czech written by Vinted, not by a translator.
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import path from "node:path";
+import { unentity } from "./vendor-items.mjs";
 import { translate, glossaryHit, KEEP_INLINE, keyUsage } from "./deepl.mjs";
 import { LANGS, CODES, ROOT, DIR, hash, loadSources, saveSources, loadMachine, saveMachine, source, coverage } from "./i18n.mjs";
 import { strings } from "./extract.mjs";
@@ -125,7 +126,7 @@ function govindaCzech(sources) {
   const pairs = JSON.parse(readFileSync(file, "utf8"));
   const byEnglish = new Map();
   for (const [cs, en] of Object.entries(pairs)) {
-    if (typeof en === "string" && en.trim() && !byEnglish.has(en)) byEnglish.set(en, cs);
+    if (typeof en === "string" && en.trim() && !byEnglish.has(en)) byEnglish.set(en, unentity(cs));
   }
   const out = {};
   for (const [key, src] of Object.entries(sources)) {
@@ -227,7 +228,8 @@ async function fill(lang, sources, budget) {
   //                 because the whole-string check could not see inside the sentence.
   let corrected = 0;
   for (const [key, src] of Object.entries(sources)) {
-    if (!machine[key]) continue;
+    // Original Czech (`via`) is never dropped: it was put back and re-bought from DeepL every run.
+    if (!machine[key] || machine[key].via) continue;
     const hit = glossaryHit(src.text, LANGS[lang].deepl);
     const wrongWhole = hit !== undefined && machine[key].text !== hit;
     const wrongEmbedded = hit === undefined && KEEP_INLINE.some(
