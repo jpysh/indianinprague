@@ -34,6 +34,7 @@ import { readdir, rm, mkdir, cp, stat, readFile, writeFile } from "node:fs/promi
 import { existsSync } from "node:fs";
 import path from "node:path";
 import { CODES } from "./i18n.mjs";
+import { alwaysOn } from "./always-on.mjs";
 
 const run = promisify(execFile);
 
@@ -416,6 +417,20 @@ if (noCs.length) throw new Error("search-terms.json: add svatba / oslava to:\n  
 for (const f of ["wardrobe.cards", "wardrobe/books.cards", "wardrobe/meditation.cards"]) {
   if (/&amp;(quot|#0?39|amp);/.test(await readFile(path.join(ROOT, f), "utf8")))
     throw new Error(`${f}: double-escaped HTML entity in a card; decode it where the data is read`);
+}
+
+// The always-on totes: each print is on its shelf and pinned first in the wardrobe, and no Vinted
+// listing of the same print is left beside it.
+{
+  const { items, replaces } = alwaysOn(ROOT);
+  const shelf = pageText.get("wardrobe/tote-bags.html") || "";
+  const cards = await readFile(path.join(DIST, "wardrobe.cards"), "utf8");
+  const missing = items.filter((i) => !shelf.includes(`-${i.id}"`)).map((i) => i.id);
+  if (missing.length) throw new Error("always-on totes missing from /wardrobe/tote-bags: " + missing.join(", "));
+  const twice = [...replaces].filter((id) => cards.includes(`-${id}"`));
+  if (twice.length) throw new Error("Vinted listings shown beside their always-on tote: " + twice.join(", "));
+  const first = [...cards.matchAll(/<div class="piece[^>]*? id="([^"]+)"/g)].slice(0, items.filter((i) => i.inStock).length);
+  if (first.some((m) => !m[1].includes("-tote-"))) throw new Error("the wardrobe does not open with the always-on totes");
 }
 
 // Homepage search hands off to the wardrobe's ?q= search, in every language (issue: homepage search).

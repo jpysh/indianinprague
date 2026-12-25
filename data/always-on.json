@@ -1,0 +1,192 @@
+{
+  "_comment": [
+    "Bags that are always for sale here, whatever Vinted says (owner, 25 Dec 2026). Hand-maintained.",
+    "Read by scripts/always-on.mjs. `vinted` lists every Vinted listing of the same print: those",
+    "cards are hidden, live or sold, and their favourites add up on the bag. When a print is listed",
+    "on Vinted again, add the new id, or it shows twice. A print that runs out: \"inStock\": false."
+  ],
+  "priceEur": 24,
+  "description": "Large quilted cotton tote, 46 × 46 cm, with 70 cm handles, a full-length zip, an inside pocket and a cotton lining. Block printed and sewn by hand in Rajasthan, India. New.",
+  "bags": [
+    {
+      "slug": "pink-bengal-tiger",
+      "name": "Pink Bengal Tiger",
+      "color": "Pink",
+      "line": "Golden Bengal tigers on hot pink, with a striped edge.",
+      "vinted": [
+        "11163353941",
+        "11196009255"
+      ],
+      "photos": [
+        "images/vinted-11163353941-1.jpg",
+        "images/vinted-11163353941-2.jpg",
+        "images/vinted-11163353941-3.jpg",
+        "images/vinted-11196009255-1.jpg",
+        "images/vinted-11196009255-3.jpg"
+      ]
+    },
+    {
+      "slug": "crimson-dahlia",
+      "name": "Crimson Dahlia",
+      "color": "Red",
+      "line": "White dahlias and winding stems on deep red.",
+      "vinted": [
+        "11163279662",
+        "11284480271"
+      ],
+      "photos": [
+        "images/vinted-11163279662-1.jpg",
+        "images/vinted-11163279662-2.jpg",
+        "images/vinted-11163279662-3.jpg",
+        "images/vinted-11284480271-3.jpg",
+        "images/vinted-11284480271-8.jpg",
+        "images/vinted-11284480271-10.jpg"
+      ]
+    },
+    {
+      "slug": "teal-dahlia",
+      "name": "Teal Dahlia",
+      "color": "Turquoise",
+      "line": "White dahlias and trailing leaves on deep teal.",
+      "vinted": [
+        "11163798558",
+        "10521893948"
+      ],
+      "photos": [
+        "images/vinted-11163798558-1.jpg",
+        "images/vinted-11163798558-2.jpg",
+        "images/vinted-11163798558-3.jpg"
+      ]
+    },
+    {
+      "slug": "olive-dahlia",
+      "name": "Olive Dahlia",
+      "color": "Green",
+      "line": "White dahlias and trailing leaves on olive green.",
+      "vinted": [
+        "11163515032"
+      ],
+      "photos": [
+        "images/vinted-11163515032-1.jpg",
+        "images/vinted-11163515032-3.jpg",
+        "images/vinted-11163515032-2.jpg"
+      ]
+    },
+    {
+      "slug": "indian-jungle",
+      "name": "Indian Jungle",
+      "color": "Grey",
+      "line": "Zebras, tropical birds, spotted big cats and palm trees on soft grey.",
+      "vinted": [
+        "11163637458",
+        "11194543002"
+      ],
+      "photos": [
+        "images/vinted-11163637458-1.jpg",
+        "images/vinted-11163637458-2.jpg",
+        "images/vinted-11163637458-3.jpg",
+        "images/vinted-11194543002-1.jpg"
+      ]
+    },
+    {
+      "slug": "grey-botanical",
+      "name": "Grey Botanical",
+      "color": "Grey",
+      "line": "Large white flowers and leaves on slate grey.",
+      "vinted": [
+        "11163851538",
+        "11179564381"
+      ],
+      "photos": [
+        "images/vinted-11163851538-1.jpg",
+        "images/vinted-11163851538-2.jpg",
+        "images/vinted-11163851538-3.jpg",
+        "images/vinted-11179564381-1.jpg",
+        "images/vinted-11179564381-3.jpg"
+      ]
+    },
+    {
+      "slug": "poppy-and-stripes",
+      "name": "Poppy & Stripes",
+      "color": "Mustard",
+      "line": "Red poppies over mustard and white stripes.",
+      "vinted": [
+        "11163700758"
+      ],
+      "photos": [
+        "images/vinted-11163700758-1.jpg",
+        "images/vinted-11163700758-2.jpg",
+        "images/vinted-11163700758-3.jpg"
+      ]
+    },
+    {
+      "slug": "sunshine-botanical",
+      "name": "Sunshine Botanical",
+      "color": "Yellow",
+      "line": "White flowers and leaves on sunshine yellow.",
+      "vinted": [
+        "11173154494",
+        "11163745441",
+        "11308246026"
+      ],
+      "photos": [
+        "images/vinted-11173154494-1.jpg",
+        "images/vinted-11173154494-3.jpg",
+        "images/vinted-11163745441-3.jpg",
+        "images/vinted-11163745441-1.jpg",
+        "images/vinted-11163745441-2.jpg"
+      ]
+    },
+    {
+      "slug": "mughal-garden",
+      "name": "Mughal Garden",
+      "color": "White",
+      "line": "Teal flowers and leaves on white, after traditional Mughal garden patterns.",
+      "vinted": [
+        "11177708732",
+        "11163565957"
+      ],
+      "photos": [
+        "images/vinted-11177708732-1.jpg",
+        "images/vinted-11163565957-2.jpg",
+        "images/vinted-11163565957-3.jpg",
+        "images/vinted-11177708732-2.jpg",
+        "images/vinted-11163565957-1.jpg"
+      ]
+    },
+    {
+      "slug": "turquoise-rose",
+      "name": "Turquoise Rose",
+      "color": "Blue",
+      "line": "Pink and olive floral medallions on turquoise blue.",
+      "vinted": [
+        "11163462360",
+        "11185275158"
+      ],
+      "photos": [
+        "images/vinted-11163462360-1.jpg",
+        "images/vinted-11163462360-2.jpg",
+        "images/vinted-11163462360-3.jpg",
+        "images/vinted-11185275158-1.jpg",
+        "images/vinted-11185275158-2.jpg"
+      ]
+    },
+    {
+      "slug": "olive-rose",
+      "name": "Olive Rose",
+      "color": "Green",
+      "line": "Pink floral medallions on olive green.",
+      "vinted": [
+        "11163403228",
+        "11179656983"
+      ],
+      "photos": [
+        "images/vinted-11163403228-1.jpg",
+        "images/vinted-11163403228-2.jpg",
+        "images/vinted-11163403228-3.jpg",
+        "images/vinted-11179656983-1.jpg",
+        "images/vinted-11179656983-3.jpg"
+      ]
+    }
+  ]
+}
