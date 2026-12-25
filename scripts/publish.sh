@@ -180,12 +180,15 @@ if [ -z "$LOCAL" ]; then
 fi
 
 step "1/14 sync from Vinted"
+# Reads the closet without Claude. It never fails the run: when Vinted refuses, the sync below
+# keeps the last good closet, and the weekly Claude task reads it in a browser tab instead.
+node scripts/vinted-fetch.mjs
 node scripts/sync-vinted.mjs
 # The sync keeps the last good closet when it has no fresh one, and the site still publishes.
 # That must not go unnoticed for long, so say it once the closet is more than 3 days old.
 CLOSET_DAYS=$(node -p 'Math.floor((Date.now() - Date.parse(require("./data/catalog.json").syncedAt)) / 864e5)')
 if [ -z "$LOCAL" ] && [ "$CLOSET_DAYS" -ge 3 ]; then
-  alert "Vinted pieces on the site are $CLOSET_DAYS days old: the closet could not be read (holiday mode, a robot check, or the daily Claude task not running). The rest of the site still updates." || true
+  alert "Vinted pieces on the site are $CLOSET_DAYS days old: the closet could not be read (holiday mode, or Vinted refusing the daily script). The rest of the site still updates." || true
 fi
 
 # GOVINDA, ONCE A WEEK (25 Aug 2026).
