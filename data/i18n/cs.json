@@ -6,7 +6,7 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T20:08:11.478Z",
+  "generated": "2026-12-25T20:29:51.574Z",
   "count": 8223,
   "entries": {
     "item.9313828257.title": {
@@ -35154,13 +35154,21 @@
       "text": "505 kusů",
       "src": "f31db82de199"
     },
-    "text.537b3274202c": {
-      "text": "Plakát formátu A3: Krišna Govinda",
-      "src": "537b3274202c"
-    },
     "text.a971c6ed77fa": {
       "text": "200 lidí si to uložilo na Vinted",
       "src": "a971c6ed77fa"
+    },
+    "text.a38a40621eec": {
+      "text": "Ručně potištěno blokovou technikou a prošíváno v indickém Rádžasthánu.",
+      "src": "a38a40621eec"
+    },
+    "text.b23ada570fb6": {
+      "text": "Velké bavlněné tašky, potištěné blokovou technikou a ručně prošívané v indickém Rádžasthánu. Objednávejte přes WhatsApp: Zasílám po celé Evropě a před provedením platby vám potvrdím výši poštovného.",
+      "src": "b23ada570fb6"
+    },
+    "text.537b3274202c": {
+      "text": "Plakát formátu A3: Krišna Govinda",
+      "src": "537b3274202c"
     },
     "text.1052f2eb7249": {
       "text": "Plakát formátu A2: Krišna Govinda se vrací z lesa",
@@ -35170,17 +35178,9 @@
       "text": "Plakát formátu A3: Krišna Govinda se vrací z lesa",
       "src": "9c6d4a4d7c3d"
     },
-    "text.a38a40621eec": {
-      "text": "Ručně potištěno blokovou technikou a prošíváno v indickém Rádžasthánu.",
-      "src": "a38a40621eec"
-    },
     "text.95afd31227cc": {
       "text": "Kršna Govinda, „pastýř“, se vrací z lesa ke svým rodičům, Jasódě a Nandovi Mahárádžovi.",
       "src": "95afd31227cc"
-    },
-    "text.b23ada570fb6": {
-      "text": "Velké bavlněné tašky, potištěné blokovou technikou a ručně prošívané v indickém Rádžasthánu. Objednávejte přes WhatsApp: Zasílám po celé Evropě a před provedením platby vám potvrdím výši poštovného.",
-      "src": "b23ada570fb6"
     }
   }
 }

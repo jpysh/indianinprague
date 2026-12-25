@@ -1,16 +1,16 @@
 {
   "_comment": "Written by scripts/translate.mjs. Derived — safe to delete, rebuilt each run.",
-  "generated": "2026-12-25T20:08:11.612Z",
+  "generated": "2026-12-25T20:29:51.695Z",
   "sources": 4756,
   "exhausted": false,
   "keys": [
     {
       "n": 1,
       "ok": true,
-      "used": 384493,
+      "used": 400371,
       "limit": 500000,
-      "left": 115507,
-      "pct": 0.768986
+      "left": 99629,
+      "pct": 0.800742
     }
   ],
   "languages": [
