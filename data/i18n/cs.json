@@ -6,7 +6,7 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T19:42:07.788Z",
+  "generated": "2026-12-25T19:57:00.201Z",
   "count": 8179,
   "entries": {
     "item.9313828257.title": {
@@ -34874,10 +34874,6 @@
       "text": "196 recenzí na Vintedu →",
       "src": "49cd9953e170"
     },
-    "text.537b3274202c": {
-      "text": "Plakát formátu A3: Krišna Govinda",
-      "src": "537b3274202c"
-    },
     "text.c668ad70422d": {
       "text": "1726 kusů na prodej · 244 prodáno",
       "src": "c668ad70422d"
@@ -34893,14 +34889,6 @@
     "text.2557a89197b7": {
       "text": "Bavlněná prošívaná taška | Indická taška ve stylu boho",
       "src": "2557a89197b7"
-    },
-    "text.1052f2eb7249": {
-      "text": "Plakát formátu A2: Krišna Govinda se vrací z lesa",
-      "src": "1052f2eb7249"
-    },
-    "text.9c6d4a4d7c3d": {
-      "text": "Plakát formátu A3: Krišna Govinda se vrací z lesa",
-      "src": "9c6d4a4d7c3d"
     },
     "text.0e81ed1fc594": {
       "text": "Šála Om Yoga | Indický hinduistický náboženský šátek pro meditaci Šivy",
@@ -34978,10 +34966,6 @@
       "text": "Velká ručně šitá prošívaná bavlněná taška | Indická prošívaná taška přes rameno ve stylu boho se zipem | Dárek pro ni",
       "src": "dec5f776bf8e"
     },
-    "text.95afd31227cc": {
-      "text": "Kršna Govinda, „pastýř“, se vrací z lesa ke svým rodičům, Jasódě a Nandovi Mahárádžovi.",
-      "src": "95afd31227cc"
-    },
     "text.27a8f5c786cf": {
       "text": "Velká prošívaná bavlněná taška – růžový bengálský tygr | Ručně vyrobená indická taška v etnickém boho stylu | Dárek pro ni",
       "src": "27a8f5c786cf"
@@ -35005,6 +34989,22 @@
     "text.708bb139bd35": {
       "text": "Jedinečný historický kousek. Tradiční kašmírská kabelka z papírové hmoty s květinovými vzory, elegantním zlatým řetízkem a sponovým zapínáním. Ručně vyrobená z papírové hmoty…",
       "src": "708bb139bd35"
+    },
+    "text.537b3274202c": {
+      "text": "Plakát formátu A3: Krišna Govinda",
+      "src": "537b3274202c"
+    },
+    "text.1052f2eb7249": {
+      "text": "Plakát formátu A2: Krišna Govinda se vrací z lesa",
+      "src": "1052f2eb7249"
+    },
+    "text.9c6d4a4d7c3d": {
+      "text": "Plakát formátu A3: Krišna Govinda se vrací z lesa",
+      "src": "9c6d4a4d7c3d"
+    },
+    "text.95afd31227cc": {
+      "text": "Kršna Govinda, „pastýř“, se vrací z lesa ke svým rodičům, Jasódě a Nandovi Mahárádžovi.",
+      "src": "95afd31227cc"
     }
   }
 }
