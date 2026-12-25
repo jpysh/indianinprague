@@ -205,5 +205,5 @@ if (!DRY && queue.length) {
     } catch (e) { console.warn(`  ${lang}: ${e.message} — stopping, rest next run`); break; }
   }
 }
-save();
+save(ONLY);
 console.log(DRY ? "dry run, nothing called" : `${spent} chars sent`);

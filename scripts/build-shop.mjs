@@ -307,7 +307,7 @@ function extraShots(item, manifest) {
 const fullDescs = new Map();
 
 function blurb(item) {
-  const d = (item.description || "").replace(/\s+/g, " ").trim();
+  const d = (item.description || "").replace(/&#x27;|&#39;/g, "'").replace(/\s+/g, " ").trim();
   if (!d) return "";
   // The card keeps the 150-character cut: it is what the page translations hold. The
   // sheet loads the whole text separately (fullDescs above).
