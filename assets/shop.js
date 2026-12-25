@@ -22,7 +22,6 @@
   // Root-absolute: shelf pages live at /wardrobe/<shelf>, so a relative path would
   // resolve to /wardrobe/images/derived/.
   var IMG = "/images/derived/";
-  var SIZES = "(min-width:801px) 400px, (min-width:521px) 50vw, calc(100vw - 40px)";
   var PAGE = 48; // cards revealed per step once a filter has pulled in the whole shelf
   // The sticky site header is 52px; leave a little air so the toolbar does not land flush
   // underneath it when the jump control scrolls back to it.
@@ -49,8 +48,8 @@
 
   /* ----------------------------------------------------------------- carousel ---- */
 
-  // Photos 2 and 3 arrive as a compact attribute rather than markup —
-  // "vinted-123-2:400|800,vinted-123-3:400|800" — and become real <picture> elements the
+  // The photos after the first arrive as a compact attribute rather than markup —
+  // "vinted-123-2:800x1422:token,vinted-123-3:800x1067:token" — and become real images the
   // first time someone interacts with the card. Shipping them as markup would have added
   // ~300 <picture> blocks to shop.html for images most visitors never look at; building
   // them on interaction means the bytes are only spent when there is intent.
@@ -65,23 +64,14 @@
     spec.split(",").forEach(function (entry) {
       var bits = entry.split(":");
       var base = bits[0];
-      var widths = bits[1].split("|");
       // Third field is the content token, appended as ?v= exactly as the server-rendered
       // <picture> does. Derived images are cached for a year as immutable, so a picture
       // that changes without changing filename would otherwise stay stale for every
       // returning visitor. Older markup has no third field; the URL is then unversioned,
       // which is what it was before.
       var q = bits[2] ? "?v=" + bits[2] : "";
-      var srcset = function (ext) {
-        return widths.map(function (w) { return IMG + base + "-" + w + "." + ext + q + " " + w + "w"; }).join(", ");
-      };
       var shot = document.createElement("div");
       shot.className = "shot";
-      var pic = document.createElement("picture");
-      var src = document.createElement("source");
-      src.type = "image/webp";
-      src.srcset = srcset("webp");
-      src.sizes = SIZES;
       var img = document.createElement("img");
       img.className = "ph";
       img.loading = "lazy";
@@ -90,12 +80,11 @@
       // already the link's accessible name. Repeating the title three times would make a
       // screen reader read the whole grid three times over.
       img.alt = "";
-      img.src = IMG + base + "-" + widths[0] + ".jpg" + q;
-      img.srcset = srcset("jpg");
-      img.sizes = SIZES;
-      pic.appendChild(src);
-      pic.appendChild(img);
-      shot.appendChild(pic);
+      // "800x1422"; a page cached before 25 Dec 2026 still says "400|800".
+      var dim = bits[1].split("|").pop().split("x");
+      if (dim[1]) { img.width = dim[0]; img.height = dim[1]; }
+      img.src = IMG + base + "-" + dim[0] + ".webp" + q;
+      shot.appendChild(img);
       track.appendChild(shot);
     });
 
@@ -347,10 +336,15 @@
 
   // The biggest file in the picture's srcset (webp), loaded to learn its real size.
   function zoomItem(shot) {
-    var srcset = (shot.querySelector("source") || shot.querySelector("img")).getAttribute("srcset") || "";
+    // An extra photo is one file of known size, so a gallery of 17 opens without loading all 17.
+    var only = shot.querySelector("img");
+    if (!only.srcset && only.getAttribute("height")) {
+      return Promise.resolve({ src: only.src, w: +only.getAttribute("width"), h: +only.getAttribute("height") });
+    }
+    var srcset = (shot.querySelector("source") || only).getAttribute("srcset") || "";
     var best = srcset.split(",").map(function (c) { c = c.trim().split(/\s+/); return { u: c[0], w: parseInt(c[1], 10) || 0 }; })
       .sort(function (a, b) { return b.w - a.w; })[0];
-    var src = best ? best.u : shot.querySelector("img").currentSrc;
+    var src = best && best.u ? best.u : only.src;
     return new Promise(function (done) {
       var im = new Image();
       im.onload = function () { done({ src: src, w: im.naturalWidth, h: im.naturalHeight }); };

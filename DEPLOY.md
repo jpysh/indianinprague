@@ -240,7 +240,6 @@ Useful variants:
 
 ```bash
 ./scripts/publish.sh --local    # rebuild and inspect locally, no deploy, no IndexNow
-./scripts/publish.sh --full     # re-fetch every item's description (after a taxonomy change)
 ```
 
 **What is generated and must not be hand-edited:** `shop.html`, `home-decor.html`,
@@ -400,12 +399,15 @@ Because sold items lose their category too, theirs is set by hand in `overrides.
 
 ### Photographs
 
-Three per listing (`PHOTOS_PER_ITEM` in `sync-vinted.mjs`), which the card shows in a
-swipeable carousel. Only the first ships as markup — the other two are described by a
-compact `data-shots` attribute and built by `shop.js` the first time someone touches or
-hovers the card, which keeps `shop.html` at 72 KB gzipped instead of megabytes.
+Every photo of every listing, sold pieces included, in Vinted's order (25 Dec 2026; it was
+three). Only the first ships as markup. The rest are described by a compact `data-shots`
+attribute and built by `shop.js` when the detail sheet opens.
 
-Product photos derive to **400 and 800 only**, at a lower quality than the editorial
+A free Cloudflare deploy holds 20,000 files, so a photo after the first ships as **one** 800 px
+WebP instead of four files. That applies to Govinda too. If the limit comes close again, trim
+Govinda before Vinted (owner, 25 Dec 2026).
+
+First photos derive to **400 and 800 only**, at a lower quality than the editorial
 images. That is not a rounding-down: the grid cell is 400 CSS pixels, and while the wider
 variants existed a DPR-3 phone computed 335 × 3 and downloaded a **437 KB** image to fill a
 thumbnail. See the comments in `build-images.mjs`, including the two things tried that did
@@ -433,26 +435,19 @@ Excel and Numbers read the Czech diacritics correctly.
 
 ### How the sync works, and what breaks it
 
-Two Vinted endpoints, because neither is sufficient alone:
+Since 18 Dec 2026 Vinted answers our scripts with a robot check, so the closet is read in
+Claude's Browser pane by a daily Claude task (skill `vinted-closet`):
 
-| | endpoint | gives |
-|---|---|---|
-| cheap, every run | `/api/v2/wardrobe/<user>/items` | title, price, size, brand, condition, photos, favourites |
-| expensive, once per item | `/items/<id>-<slug>` (HTML) → JSON-LD | description, category, colour |
+1. `scripts/vinted-capture.js` runs in the tab and reads the closet, plus the item page of each
+   new listing (description, category, colour, condition; cached in `data/enrich-cache.json`).
+2. `scripts/vinted-import.mjs` saves the result as `.vinted-capture.json`.
+3. `scripts/publish.sh` runs `sync-vinted.mjs`, which applies it and downloads the photos.
 
-A cold run over 150 items takes ~5 minutes; a run that finds nothing new makes two
-requests and finishes in seconds, because descriptions are cached in
-`data/enrich-cache.json` and checkpointed every 20 items. That checkpoint exists because
-the first run of this script died on a Cloudflare `524` two-thirds of the way through and
-lost everything it had fetched.
+The sync **refuses** a closet that is missing, older than 20 hours, partial, empty, or less than
+half of the last one. It then keeps the last good catalogue and the rest of the site still
+publishes. Holiday mode looks like an empty closet; on 15 Dec 2026 that marked 183 pieces sold.
+Once the closet is 3 days old, the publish comments on the owner issue.
 
-Things that will break it, and the symptom:
-
-- **`no access_token_web in homepage response`** — Vinted changed its session flow. The API
-  is 401 without the anonymous bearer the homepage sets as a cookie; there is no login
-  here and no credential in this repo.
-- **Repeated 429/403** — rate limited. The script already waits 1.5s between item pages and
-  backs off three times; if it persists, wait a few hours rather than lowering `DELAY_MS`.
 - **`data/taxonomy.json is missing`** — it is not optional; the sync refuses to guess.
 
 Note the site never calls Vinted at request time. Visitors read a JSON snapshot that is

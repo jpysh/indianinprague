@@ -87,3 +87,12 @@ dashboard.html
 scripts/dashboard-server.mjs
 scripts/indianinprague-dashboard
 scripts/com.jains.indianinprague-dashboard.plist
+
+# The last closet read in the browser (scripts/vinted-import.mjs). Machine-local, like .sync-stamp.
+/.vinted-capture.json*
+
+# Vinted originals past the third photo: about 0.5 MB each, and only the Mac needs them. The
+# derivative that ships is committed, and build-images.mjs keeps its manifest entry.
+/images/vinted-*-[4-9].jpg
+/images/vinted-*-[1-9][0-9].jpg
+/.publish.lock
