@@ -29,6 +29,7 @@
 
 import { readFile, writeFile, rm, mkdir, readdir } from "node:fs/promises";
 import { vendorItems } from "./vendor-items.mjs";
+import { alwaysOn, onToteShelf } from "./always-on.mjs";
 import { productNode, itemSlug } from "./product-node.mjs";
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
@@ -57,6 +58,17 @@ function searchText(item) {
 
 // Order is display order: the nav, and the sequence of sections on shop.html.
 const CATEGORIES = [
+  {
+    // The always-on totes (data/always-on.json), first everywhere: the shop leads with them
+    // (owner, 25 Dec 2026).
+    name: "Tote Bags", slug: "tote-bags", page: "wardrobe/tote-bags.html",
+    sub: "quilted cotton · handmade",
+    noun: "quilted tote bags",
+    title: "Quilted Cotton Tote Bags, Handmade in India",
+    h1: ["", "Quilted tote bags"],
+    lead: "Large cotton totes, block printed and quilted by hand in Rajasthan, India. Order on WhatsApp: I ship across Europe and confirm the postage before you pay.",
+    expo: ["TOTE BAGS", "most loved", "handmade · quilted cotton"],
+  },
   {
     name: "Fashion", slug: "fashion", page: "wardrobe/fashion.html", managed: true,
     // The shelf in the words a buyer would type. Used by the subcategory title template,
@@ -356,6 +368,9 @@ function askUrl(item) {
   return wa(`Hi! I'd like to ask about "${item.title}"${price} — ${item.urls[STOREFRONT]}`);
 }
 
+// Hearts a tote needs before it shows them.
+const LOVED_MIN = 50;
+
 // The data-* attributes are what assets/shop.js filters on. They are on the card rather
 // than in a JS blob so that filtering needs no parallel copy of the catalog, and so the
 // page is still correct and complete with JavaScript switched off.
@@ -376,7 +391,8 @@ function card(item, manifest, eager, showCat) {
   // The favourite count is the strongest social proof on the page — these are real people
   // saving the piece on Vinted — so it sits ON the photograph rather than in the small print
   // under it. Still suppressed below 3: "♥ 1" argues against the item.
-  const favBadge = item.favourites >= 3
+  // A low count undersells a bag that sits under "Most loved", so the totes need 50.
+  const favBadge = item.favourites >= (item.alwaysOn ? LOVED_MIN : 3)
     ? `<span class="fav-badge" title="${item.favourites} people have saved this on Vinted">` +
       `<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" focusable="false" fill="currentColor">` +
       `<path d="M12 21s-8-4.9-8-10.4A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 3.6C20 16.1 12 21 12 21Z"/></svg>` +
@@ -414,7 +430,9 @@ function card(item, manifest, eager, showCat) {
   // card is before reading a word, and setting the word "Vinted" in our type would throw that
   // away. No pill behind it: the mark sits on the photograph, with a shadow doing the work a
   // background would have done (see .vinted-flag in shop.css).
-  const vendorBadge = item.vendor
+  const vendorBadge = item.alwaysOn
+    ? ""
+    : item.vendor
     ? `<span class="cap flag vendor-flag">${esc(item.vendor)}</span>`
     : item.urls?.[STOREFRONT]
       ? `<span class="cap flag vinted-flag" aria-label="Listed on Vinted">` +
@@ -439,7 +457,7 @@ function card(item, manifest, eager, showCat) {
     blurb(item) +
     `</div>` +
     `<div class="meta"><span class="nm">${esc(item.title)}</span>${price}</div>` +
-    `<div class="tags">${esc(item.vendor ? "" : tags) || (sold ? "No longer available" : "")}</div>`;
+    `<div class="tags">${esc(item.vendor && !item.alwaysOn ? "" : tags) || (sold ? "No longer available" : "")}</div>`;
 
   // Every card is a <div>, never an <a>. It carries TWO destinations now — the Vinted
   // listing and a WhatsApp message about this specific piece — and an anchor cannot legally
@@ -648,7 +666,7 @@ function toolbar(items) {
   //
   // Ordered Vinted then Govinda, not alphabetically: Vinted is the older half of the shop and
   // the one a returning buyer knows.
-  const partners = ["Vinted", "Govinda"].filter((pn) =>
+  const partners = ["Guldaar", "Vinted", "Govinda"].filter((pn) =>
     items.some((i) => (i.vendor ? i.vendor : "Vinted") === pn));
 
   // UNLIKE EVERY OTHER SELECT HERE, this one is rendered even when it has a single value.
@@ -940,7 +958,7 @@ ${jsonLd(cat, items)}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-${markNav(ch.header, "wardrobe")}
+${markNav(ch.header, cat.slug === "tote-bags" ? "wardrobe/tote-bags" : "wardrobe")}
 
 <main id="main">
 <div class="page-head"><div class="wrap">
@@ -996,7 +1014,11 @@ async function main() {
   const archive = existsSync(path.join(ROOT, "data/archive.json"))
     ? JSON.parse(await readFile(path.join(ROOT, "data/archive.json"), "utf8")).items
     : [];
-  const sold = archive.filter((i) => !i.hidden);
+  // The always-on bags replace every Vinted listing of the same prints, sold or live.
+  const { items: totes, replaces } = alwaysOn(ROOT);
+  const shown = (i) => !i.hidden && !replaces.has(String(i.id));
+  const shelved = (i) => (onToteShelf(i) ? { ...i, category: "Tote Bags" } : i);
+  const sold = archive.filter(shown).map(shelved);
 
   // Vendor stock joins the closet here and nowhere earlier: data/catalog.json stays purely
   // Vinted, so sync-vinted.mjs can keep rewriting it wholesale without touching any of this.
@@ -1010,7 +1032,7 @@ async function main() {
     ...i,
     subcategory: i.subcategory || (i.crumbs?.length ? i.crumbs[i.crumbs.length - 1].name : ""),
   });
-  const available = [...catalog.items.filter((i) => !i.hidden).map(withSub), ...vendor];
+  const available = [...totes, ...catalog.items.filter(shown).map(withSub).map(shelved), ...vendor];
 
   // The shared clock. One line per item: id -> the date this build first saw it.
   //
@@ -1082,21 +1104,44 @@ async function main() {
   // them. In stock, then out of stock, then sold; newest first within each.
   const canBuy = (i) => !(i.vendor && i.inStock === false);
   const live = [
-    ...available.filter(canBuy).sort(byNewest),
+    // Pinned first on every shelf that holds them, most loved first.
+    ...totes.filter(canBuy),
+    ...available.filter((i) => canBuy(i) && !i.alwaysOn).sort(byNewest),
     ...available.filter((i) => !canBuy(i)).sort(byNewest),
     ...sold.sort(byNewest),
   ];
+
+  // The chosen faces, keyed by product-tree path — "Fashion", "Fashion/Women's clothing",
+  // and so on. Absent file, absent key and a pick that no longer resolves all degrade to the
+  // same thing: the tile falls back to the newest piece, as it always did.
+  const featured = existsSync(path.join(ROOT, "data/featured.json"))
+    ? JSON.parse(await readFile(path.join(ROOT, "data/featured.json"), "utf8"))
+    : {};
+
+  // What a shelf holds. Two owner rules (25 Dec 2026): the tote shelf is what can be ordered,
+  // so sold totes stay in /wardrobe?avail=sold only; and Fashion leads with clothes, bags last
+  // within each availability tier.
+  const isBag = (i) => /\b(hand)?bags?\b|clutch|wristlet|pouch/i.test(`${i.vintedCategory || ""} ${i.title}`);
+  const tier = (i) => (i.sold ? 2 : canBuy(i) ? 0 : 1);
+  const onShelf = (c) => {
+    const items = live.filter((i) => (c.names || [c.name]).includes(i.category));
+    if (c.name === "Tote Bags") return items.filter((i) => !i.sold);
+    if (c.name === "Fashion") return items.sort((a, b) => tier(a) - tier(b) || isBag(a) - isBag(b));
+    return items;
+  };
 
   const counts = { __all: live.length, __sold: sold.length };
   // Same list-of-names rule as the shelf itself: counting on cat.name alone would have the
   // strip say "Meditation 11" over a page of 461.
   for (const c of CATEGORIES)
-    counts[c.name] = live.filter((i) => (c.names || [c.name]).includes(i.category)).length;
+    counts[c.name] = onShelf(c).length;
   // One photo per shelf for the category tiles (direction C "Stall", DESIGN.md §7.8): the
   // newest available piece with a derived image, smallest variant.
   counts.__thumbs = {};
   for (const c of CATEGORIES) {
-    const hit = live.find((i) => (c.names || [c.name]).includes(i.category) && manifest[i.photo]);
+    const pick = featured[label(c.name)]?.itemId;
+    const shelf = onShelf(c).filter((i) => manifest[i.photo]);
+    const hit = (c.name === "Fashion" && shelf.find((i) => String(i.id) === pick && canBuy(i))) || shelf[0];
     if (hit) { const e = manifest[hit.photo]; counts.__thumbs[c.name] = `/${e.variants[0].jpg || e.variants[0].webp}${e.v ? `?v=${e.v}` : ""}`; }
   }
 
@@ -1121,7 +1166,7 @@ async function main() {
 
   // Whole generated pages, one per non-empty category, plus the everything page.
   for (const cat of CATEGORIES) {
-    const items = live.filter((i) => (cat.names || [cat.name]).includes(i.category));
+    const items = onShelf(cat);
     if (!items.length) {
       // A category can empty out — the last "More" item gets a taxonomy rule, the last of
       // something sells, everything on it gets refiled. Leaving the pages behind would
@@ -1432,13 +1477,6 @@ async function main() {
 
   indexHtml = replaceRegion(indexHtml, "SHOP:TRUST", trust, "index.html");
 
-  // The chosen faces, keyed by product-tree path — "Fashion", "Fashion/Women's clothing",
-  // and so on. Absent file, absent key and a pick that no longer resolves all degrade to the
-  // same thing: the tile falls back to the newest piece, as it always did.
-  const featured = existsSync(path.join(ROOT, "data/featured.json"))
-    ? JSON.parse(await readFile(path.join(ROOT, "data/featured.json"), "utf8"))
-    : {};
-
   // Homepage: SHELVES, not six individual pieces.
   //
   // The front page used to show six garments picked by recency. That made sense when the
@@ -1463,7 +1501,7 @@ async function main() {
       // supplier has run out of still counts as "available" (it is not sold), the newest
       // piece on a shelf could otherwise be one nobody can order today.
       const newest = available
-        .filter((i) => names.includes(i.category) && canBuy(i))
+        .filter((i) => names.includes(i.category) && canBuy(i) && !(c.name === "Fashion" && isBag(i)))
         .sort(byNewest)[0];
 
       // A CHOSEN FACE BEATS THE NEWEST ONE (27 Aug 2026).
@@ -1486,7 +1524,7 @@ async function main() {
       const chosen = pick?.itemId
         ? available.find((i) => String(i.id) === pick.itemId && canBuy(i))
         : null;
-      const face = chosen || newest;
+      const face = chosen || (newest?.alwaysOn ? totes.find(canBuy) : newest);
       const n = counts[c.name];
       return (
         `<a class="tile" href="${url(c.page)}">` +
@@ -1506,6 +1544,33 @@ async function main() {
     `<div class="tbody"><h3>Everything</h3>` +
     `<span class="tcz">${available.length} pieces for sale${sold.length ? ` · ${sold.length} sold` : ""}</span>` +
     `<span class="more">Open the wardrobe →</span></div></a>`;
+
+  // The homepage hero is the totes: every print, each photo linking to its own card. Phones
+  // show the first six.
+  const pics = totes.map((t, i) => {
+    const e = manifest[t.photo];
+    const q = e.v ? `?v=${e.v}` : "";
+    const srcset = e.variants.map((v) => `/${v.webp}${q} ${v.w}w`).join(", ");
+    return `<a href="/wardrobe/tote-bags#${itemSlug(t)}"><img src="/${e.variants[0].webp}${q}" srcset="${srcset}"` +
+      ` sizes="(min-width:801px) 15vw, 34vw" alt="${esc(t.title)}" width="${e.variants[0].w}" height="${e.variants[0].h}"` +
+      ` ${i ? "" : 'fetchpriority="high" '}decoding="async"></a>`;
+  }).join("\n    ");
+  indexHtml = replaceRegion(indexHtml, "SHOP:TOTES", `<div class="hero">
+  <div class="hero-pics">
+    ${pics}
+  </div>
+  <div class="hero-text">
+    <p class="eyebrow">Most loved</p>
+    <h1>Quilted tote bags</h1>
+    <p class="sub">Block printed and quilted by hand in Rajasthan, India.</p>
+    <a class="btn saf" href="/wardrobe/tote-bags">See all ${totes.length} bags →</a>
+    <form class="hero-search" action="/wardrobe" method="get" role="search">
+      <label class="vh" for="hero-q">Search the wardrobe</label>
+      <input type="search" id="hero-q" name="q" placeholder="Incense, japa beads, soap…" autocomplete="off" enterkeyhint="search">
+      <button class="btn" type="submit">Search</button>
+    </form>
+  </div>
+</div>`, "index.html");
 
   await writeFile(indexPath, replaceRegion(
     indexHtml, "SHOP:GRID", `<div class="tiles">\n    ${tiles}\n    ${allTile}\n  </div>`, "index.html"));

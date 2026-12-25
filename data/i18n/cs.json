@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T19:42:07.788Z",
-  "count": 8179,
+  "generated": "2026-12-25T20:08:11.478Z",
+  "count": 8223,
   "entries": {
     "item.9313828257.title": {
       "text": "Háčkované kancelářské šaty",
@@ -34874,10 +34874,6 @@
       "text": "196 recenzí na Vintedu →",
       "src": "49cd9953e170"
     },
-    "text.537b3274202c": {
-      "text": "Plakát formátu A3: Krišna Govinda",
-      "src": "537b3274202c"
-    },
     "text.c668ad70422d": {
       "text": "1726 kusů na prodej · 244 prodáno",
       "src": "c668ad70422d"
@@ -34893,14 +34889,6 @@
     "text.2557a89197b7": {
       "text": "Bavlněná prošívaná taška | Indická taška ve stylu boho",
       "src": "2557a89197b7"
-    },
-    "text.1052f2eb7249": {
-      "text": "Plakát formátu A2: Krišna Govinda se vrací z lesa",
-      "src": "1052f2eb7249"
-    },
-    "text.9c6d4a4d7c3d": {
-      "text": "Plakát formátu A3: Krišna Govinda se vrací z lesa",
-      "src": "9c6d4a4d7c3d"
     },
     "text.0e81ed1fc594": {
       "text": "Šála Om Yoga | Indický hinduistický náboženský šátek pro meditaci Šivy",
@@ -34978,10 +34966,6 @@
       "text": "Velká ručně šitá prošívaná bavlněná taška | Indická prošívaná taška přes rameno ve stylu boho se zipem | Dárek pro ni",
       "src": "dec5f776bf8e"
     },
-    "text.95afd31227cc": {
-      "text": "Kršna Govinda, „pastýř“, se vrací z lesa ke svým rodičům, Jasódě a Nandovi Mahárádžovi.",
-      "src": "95afd31227cc"
-    },
     "text.27a8f5c786cf": {
       "text": "Velká prošívaná bavlněná taška – růžový bengálský tygr | Ručně vyrobená indická taška v etnickém boho stylu | Dárek pro ni",
       "src": "27a8f5c786cf"
@@ -35005,6 +34989,198 @@
     "text.708bb139bd35": {
       "text": "Jedinečný historický kousek. Tradiční kašmírská kabelka z papírové hmoty s květinovými vzory, elegantním zlatým řetízkem a sponovým zapínáním. Ručně vyrobená z papírové hmoty…",
       "src": "708bb139bd35"
+    },
+    "text.cf3f2777b630": {
+      "text": "Guldaar",
+      "src": "cf3f2777b630"
+    },
+    "text.28e5c6b61d18": {
+      "text": "Prošívané",
+      "src": "28e5c6b61d18"
+    },
+    "text.56e7294a6600": {
+      "text": "11 kusů",
+      "src": "56e7294a6600"
+    },
+    "text.04cc22629b9a": {
+      "text": "tašky typu tote",
+      "src": "04cc22629b9a"
+    },
+    "text.c27675b1128c": {
+      "text": "512 kusů",
+      "src": "c27675b1128c"
+    },
+    "text.3c29c7f2a632": {
+      "text": "nejoblíbenější",
+      "src": "3c29c7f2a632"
+    },
+    "text.9c71f7719e3a": {
+      "text": "Prošívané tašky",
+      "src": "9c71f7719e3a"
+    },
+    "text.954570ab5d21": {
+      "text": "Zobrazit všech 11 tisků →",
+      "src": "954570ab5d21"
+    },
+    "text.35607b3d065f": {
+      "text": "prošívaná bavlna · ručně vyrobené",
+      "src": "35607b3d065f"
+    },
+    "text.ec5eb779e980": {
+      "text": "1735 kusů na prodej · 225 prodáno",
+      "src": "ec5eb779e980"
+    },
+    "text.639ba5f186ed": {
+      "text": "Prošívaná bavlněná taška Olive Rose",
+      "src": "639ba5f186ed"
+    },
+    "text.40e840852402": {
+      "text": "Prošívaná bavlněná taška Teal Dahlia",
+      "src": "40e840852402"
+    },
+    "text.207def62080c": {
+      "text": "199 lidí si to uložilo na Vinted",
+      "src": "207def62080c"
+    },
+    "text.7380084bd053": {
+      "text": "Prošívaná bavlněná taška Olive Dahlia",
+      "src": "7380084bd053"
+    },
+    "text.ea8fecf72169": {
+      "text": "Prošívaná bavlněná taška s motivem indické džungle",
+      "src": "ea8fecf72169"
+    },
+    "text.9f93f0e67687": {
+      "text": "Prošívaná bavlněná taška Mughal Garden",
+      "src": "9f93f0e67687"
+    },
+    "text.7c6db10f3a26": {
+      "text": "Prošívaná bavlněná taška Crimson Dahlia",
+      "src": "7c6db10f3a26"
+    },
+    "text.9eeac8b5fa14": {
+      "text": "Šedá bavlněná taška s botanickým vzorem a prošíváním",
+      "src": "9eeac8b5fa14"
+    },
+    "text.5a1bb8eb9619": {
+      "text": "Tyrkysová růžová prošívaná bavlněná taška",
+      "src": "5a1bb8eb9619"
+    },
+    "text.3a68c08475bd": {
+      "text": "Růžová bavlněná prošívaná taška s motivem bengálského tygra",
+      "src": "3a68c08475bd"
+    },
+    "text.718654e88c0f": {
+      "text": "Bavlněná prošívaná taška Sunshine Botanical",
+      "src": "718654e88c0f"
+    },
+    "text.30ffe8f2d0a8": {
+      "text": "Bavlněná taška s prošívaným vzorem „Poppy &amp; Stripes“",
+      "src": "30ffe8f2d0a8"
+    },
+    "text.d8b566e76249": {
+      "text": "Prošívané bavlněné tašky, ručně vyrobené v Indii",
+      "src": "d8b566e76249"
+    },
+    "text.24e299721a69": {
+      "text": "Vytisknuto blokovou technikou a ručně prošíváno v Rádžasthánu.",
+      "src": "24e299721a69"
+    },
+    "text.e60cbce10ca7": {
+      "text": "Moderní jihoasijské oděvy, šperky, předměty pro meditaci a bytové doplňky.",
+      "src": "e60cbce10ca7"
+    },
+    "text.6a6c230f0d07": {
+      "text": "Zlatí bengálští tygři na zářivě růžovém pozadí s pruhovaným okrajem. Velká prošívaná bavlněná taška, 46 × 46 cm, s uchy o délce 70 cm, zipem po celé délce, vnitřním…",
+      "src": "6a6c230f0d07"
+    },
+    "text.71e13517662e": {
+      "text": "Červené máky na hořčičném a bílém pruhovaném pozadí. Velká prošívaná bavlněná taška, 46 × 46 cm, s uchy o délce 70 cm, zipem po celé délce, vnitřní kapsou a…",
+      "src": "71e13517662e"
+    },
+    "text.ec64f49a3219": {
+      "text": "Bílé jiřiny a vinoucí se stonky na tmavě červeném pozadí. Velká bavlněná taška s prošívaným vzorem, 46 × 46 cm, s uchy o délce 70 cm, zipem po celé délce, vnitřní kapsou a…",
+      "src": "ec64f49a3219"
+    },
+    "text.aa9a0c2b4772": {
+      "text": "Bílé květy a listy na slunečně žlutém pozadí. Velká bavlněná taška s prošívaným vzorem, 46 × 46 cm, s uchy o délce 70 cm, zipem po celé délce, vnitřní kapsou a…",
+      "src": "aa9a0c2b4772"
+    },
+    "text.7d7c9c40fe4a": {
+      "text": "Velké bílé květy a listy na břidlicově šedém pozadí. Velká bavlněná taška s prošívaným vzorem, 46 × 46 cm, s uchy o délce 70 cm, zipem po celé délce, vnitřní kapsou a…",
+      "src": "7d7c9c40fe4a"
+    },
+    "text.9899fafec3a2": {
+      "text": "Růžové a olivově zelené květinové medailony na tyrkysově modrém pozadí. Velká prošívaná bavlněná taška, 46 × 46 cm, s uchy o délce 70 cm, zipem po celé délce, vnitřní kapsou…",
+      "src": "9899fafec3a2"
+    },
+    "text.344a2ad48dcf": {
+      "text": "Růžové květinové medailony na olivově zeleném pozadí. Velká prošívaná bavlněná taška, 46 × 46 cm, s uchy o délce 70 cm, zipem po celé délce, vnitřní kapsou a bavlněným…",
+      "src": "344a2ad48dcf"
+    },
+    "text.9c3a1128b77d": {
+      "text": "Velké bavlněné tašky, potištěné blokovou technikou a ručně prošívané v Rádžasthánu. Objednávejte přes WhatsApp: Zasílám po celé Evropě a před platbou vám potvrdím výši poštovného.",
+      "src": "9c3a1128b77d"
+    },
+    "text.38cf8f63d75b": {
+      "text": "Zebry, tropické ptáky, skvrnité velké kočky a palmy na jemně šedém pozadí. Velká prošívaná bavlněná taška, 46 × 46 cm, s uchy o délce 70 cm, zip po celé délce,…",
+      "src": "38cf8f63d75b"
+    },
+    "text.61647fcc2920": {
+      "text": "Bílé jiřiny a převislé listy na tmavě modrozeleném pozadí. Velká prošívaná bavlněná taška, 46 × 46 cm, s uchy o délce 70 cm, zipem po celé délce, vnitřní kapsou a…",
+      "src": "61647fcc2920"
+    },
+    "text.9a6dee7e871b": {
+      "text": "Modrozelené květy a listy na bílém pozadí, podle tradičních vzorů z mughálských zahrad. Velká prošívaná bavlněná taška, 46 × 46 cm, s uchy o délce 70 cm, po celé délce…",
+      "src": "9a6dee7e871b"
+    },
+    "text.872c06ce8d64": {
+      "text": "Bílé jiřiny a převislé listy na olivově zeleném pozadí. Velká prošívaná bavlněná taška, 46 × 46 cm, s uchy o délce 70 cm, zipem po celé délce, vnitřní kapsou a…",
+      "src": "872c06ce8d64"
+    },
+    "text.7f065d574bd9": {
+      "text": "Tašky",
+      "src": "7f065d574bd9"
+    },
+    "text.c89b6378d562": {
+      "text": "Zobrazit všech 11 tašek →",
+      "src": "c89b6378d562"
+    },
+    "text.3e4d91e0b331": {
+      "text": "18 kusů",
+      "src": "3e4d91e0b331"
+    },
+    "text.f31db82de199": {
+      "text": "505 kusů",
+      "src": "f31db82de199"
+    },
+    "text.537b3274202c": {
+      "text": "Plakát formátu A3: Krišna Govinda",
+      "src": "537b3274202c"
+    },
+    "text.a971c6ed77fa": {
+      "text": "200 lidí si to uložilo na Vinted",
+      "src": "a971c6ed77fa"
+    },
+    "text.1052f2eb7249": {
+      "text": "Plakát formátu A2: Krišna Govinda se vrací z lesa",
+      "src": "1052f2eb7249"
+    },
+    "text.9c6d4a4d7c3d": {
+      "text": "Plakát formátu A3: Krišna Govinda se vrací z lesa",
+      "src": "9c6d4a4d7c3d"
+    },
+    "text.a38a40621eec": {
+      "text": "Ručně potištěno blokovou technikou a prošíváno v indickém Rádžasthánu.",
+      "src": "a38a40621eec"
+    },
+    "text.95afd31227cc": {
+      "text": "Kršna Govinda, „pastýř“, se vrací z lesa ke svým rodičům, Jasódě a Nandovi Mahárádžovi.",
+      "src": "95afd31227cc"
+    },
+    "text.b23ada570fb6": {
+      "text": "Velké bavlněné tašky, potištěné blokovou technikou a ručně prošívané v indickém Rádžasthánu. Objednávejte přes WhatsApp: Zasílám po celé Evropě a před provedením platby vám potvrdím výši poštovného.",
+      "src": "b23ada570fb6"
     }
   }
 }

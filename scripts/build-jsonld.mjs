@@ -11,6 +11,7 @@
 // drops it from the structured data too.
 
 import { readFile, writeFile } from "node:fs/promises";
+import { alwaysOn, onToteShelf } from "./always-on.mjs";
 import { productNode } from "./product-node.mjs";
 import path from "node:path";
 
@@ -156,7 +157,7 @@ async function products() {
     console.warn("  data/anchors.json missing — run build-shop.mjs first; products have no url");
   }
   return catalog.items
-    .filter((i) => i.category === "Fashion" && !i.hidden)
+    .filter((i) => i.category === "Fashion" && !i.hidden && !onToteShelf(i) && !alwaysOn(ROOT).replaces.has(String(i.id)))
     // One shared builder with build-shop.mjs, see scripts/product-node.mjs. This used to be
     // a second, divergent copy: koruna instead of euro, and no sold handling at all, so a
     // garment that had already sold went on advertising itself here as InStock.
