@@ -256,7 +256,8 @@ function picture(item, manifest, eager) {
   // returning visitor until the cache expires — which is what happened when the Govinda
   // book covers were composited in place. The token makes a changed picture a changed URL.
   const q = entry.v ? `?v=${entry.v}` : "";
-  const jpgs = entry.variants.map((v) => `/${v.jpg}${q} ${v.w}w`).join(", ");
+  // A photo that build-images.mjs keeps as an extra has no JPEG; as a cover it falls back to WebP.
+  const jpgs = entry.variants.map((v) => `/${v.jpg || v.webp}${q} ${v.w}w`).join(", ");
   const webps = entry.variants.map((v) => `/${v.webp}${q} ${v.w}w`).join(", ");
   // src is the SMALLEST variant, not the largest. srcset decides what a modern browser
   // actually fetches, so src is only the fallback — and pointing it at the 800 meant any
@@ -266,14 +267,14 @@ function picture(item, manifest, eager) {
   const load = eager ? 'fetchpriority="high"' : 'loading="lazy"';
   return (
     `<picture><source type="image/webp" srcset="${webps}" sizes="${IMG_SIZES}">` +
-    `<img class="ph" src="/${fallback.jpg}${q}" srcset="${jpgs}" sizes="${IMG_SIZES}" ` +
+    `<img class="ph" src="/${fallback.jpg || fallback.webp}${q}" srcset="${jpgs}" sizes="${IMG_SIZES}" ` +
     `width="${fallback.w}" height="${fallback.h}" alt="${alt}" ${load} decoding="async"></picture>`
   );
 }
 
 // The photos AFTER the first, encoded compactly for shop.js to build on demand:
 //
-//   vinted-9644821969-2:400|800,vinted-9644821969-3:400|800
+//   vinted-9644821969-2:800x1422:ab12cd34,vinted-9644821969-3:800x1067:ef56ab78
 //
 // Only the first photo ships as real <picture> markup. Emitting all seven would have put
 // roughly 1,000 <picture> blocks into shop.html and taken it past 2 MB — for images most
@@ -285,10 +286,11 @@ function extraShots(item, manifest) {
     .map((p) => {
       const entry = manifest[p];
       if (!entry) return null;
-      const base = entry.variants[0].jpg.replace(/-\d+\.jpg$/, "");
-      // base:widths:token — shop.js appends the token as ?v= for the same cache reason the
+      const big = entry.variants.at(-1);
+      const base = big.webp.replace(/-\d+\.webp$/, "");
+      // base:WxH:token — shop.js appends the token as ?v= for the same cache reason the
       // <picture> markup does.
-      return `${base.replace("images/derived/", "")}:${entry.variants.map((v) => v.w).join("|")}` +
+      return `${base.replace("images/derived/", "")}:${big.w}x${big.h}` +
         (entry.v ? `:${entry.v}` : "");
     })
     .filter(Boolean)
@@ -381,7 +383,7 @@ function card(item, manifest, eager, showCat) {
       `<span aria-hidden="true">${item.favourites}</span><span class="vh">${item.favourites} people have saved this on Vinted</span></span>`
     : "";
 
-  const shots = sold ? "" : extraShots(item, manifest);
+  const shots = extraShots(item, manifest);
   const data =
     ` data-cat="${esc(item.category)}" data-size="${esc(item.sizeGroup || "")}"` +
     ` data-color="${esc(item.color?.en || "")}" data-brand="${esc(item.brand || "")}"` +
@@ -1095,7 +1097,7 @@ async function main() {
   counts.__thumbs = {};
   for (const c of CATEGORIES) {
     const hit = live.find((i) => (c.names || [c.name]).includes(i.category) && manifest[i.photo]);
-    if (hit) { const e = manifest[hit.photo]; counts.__thumbs[c.name] = `/${e.variants[0].jpg}${e.v ? `?v=${e.v}` : ""}`; }
+    if (hit) { const e = manifest[hit.photo]; counts.__thumbs[c.name] = `/${e.variants[0].jpg || e.variants[0].webp}${e.v ? `?v=${e.v}` : ""}`; }
   }
 
   const indexPath = path.join(ROOT, "index.html");

@@ -6,7 +6,6 @@
 # on Vinted and running this — there is no second place to type anything.
 #
 #   ./scripts/publish.sh              # normal: only new listings are fetched in full
-#   ./scripts/publish.sh --full       # re-enrich every item (after a taxonomy change)
 #   ./scripts/publish.sh --local      # rebuild and check locally, do not deploy or ping
 #
 # Order matters and is not arbitrary:
@@ -69,17 +68,23 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-FULL=""
 LOCAL=""
 IF_NEEDED=""
 for arg in "$@"; do
   case "$arg" in
-    --full)  FULL="--full" ;;
     --local) LOCAL="1" ;;
     --if-needed) IF_NEEDED="1" ;;
     *) echo "unknown option: $arg" >&2; exit 2 ;;
   esac
 done
+
+# One publish at a time (25 Dec 2026). Two things start this now, launchd and the daily Claude
+# task that reads the closet, and after a restart they can start together. The second waits for
+# the first, then does its own run: it is the one holding the fresh closet.
+if [ -z "${PUBLISH_LOCKED:-}" ]; then
+  export PUBLISH_LOCKED=1
+  exec /usr/bin/lockf -k -t 1800 .publish.lock "$PWD/scripts/publish.sh" "$@"
+fi
 
 step() { CURRENT_STEP="$1"; printf '\n\033[1m== %s\033[0m\n' "$1"; }
 
@@ -112,13 +117,12 @@ CURRENT_STEP="starting"
 # The dashboard alone was not enough: from 24 to 30 Oct 2026 every push was rejected and
 # nobody saw it. A failed run also comments on the owner issue, at most once a day.
 ALERT_STAMP="$(dirname "$0")/../.publish-alert-stamp"
-alert() {
+alert() {                        # alert <message>
   [ "$(cat "$ALERT_STAMP" 2>/dev/null)" = "$(date +%Y-%m-%d)" ] && return
-  gh issue comment 3 --repo jpysh/indianinprague \
-    --body "Daily publish failed at step: $CURRENT_STEP. The live site did not update. See .sync.log on the Mac." \
+  gh issue comment 3 --repo jpysh/indianinprague --body "$1" \
     >/dev/null 2>&1 && date +%Y-%m-%d > "$ALERT_STAMP"
 }
-trap 'code=$?; [ $code -ne 0 ] && { status failed "$CURRENT_STEP" "the run stopped here — see .sync.log"; alert; }; exit $code' EXIT
+trap 'code=$?; [ $code -ne 0 ] && { status failed "$CURRENT_STEP" "the run stopped here — see .sync.log"; alert "Daily publish failed at step: $CURRENT_STEP. The live site did not update. See .sync.log on the Mac."; }; exit $code' EXIT
 
 # ONCE A DAY, WHENEVER THE MACHINE HAPPENS TO BE ON (added 17 Aug 2026)
 # ---------------------------------------------------------------------
@@ -176,7 +180,13 @@ if [ -z "$LOCAL" ]; then
 fi
 
 step "1/14 sync from Vinted"
-node scripts/sync-vinted.mjs $FULL
+node scripts/sync-vinted.mjs
+# The sync keeps the last good closet when it has no fresh one, and the site still publishes.
+# That must not go unnoticed for long, so say it once the closet is more than 3 days old.
+CLOSET_DAYS=$(node -p 'Math.floor((Date.now() - Date.parse(require("./data/catalog.json").syncedAt)) / 864e5)')
+if [ -z "$LOCAL" ] && [ "$CLOSET_DAYS" -ge 3 ]; then
+  alert "Vinted pieces on the site are $CLOSET_DAYS days old: the closet could not be read (holiday mode, a robot check, or the daily Claude task not running). The rest of the site still updates." || true
+fi
 
 # GOVINDA, ONCE A WEEK (25 Aug 2026).
 #
@@ -320,7 +330,10 @@ step "13/14 commit what is about to be published"
 #   git add -n -- '*.html'                      # exit 0
 #   git add -n -- '*.html' ':!inventory.html'   # exit 1
 # .gitignore is the guard now; a second one that changes the exit code is a liability.
-PUBLISHED=( '*.html' '*.txt' sitemap.xml assets images edge data content )
+# vendors/govinda/data joined on 25 Dec 2026: the weekly Govinda sync writes it and the shelf
+# pages are built from it, but it was never committed, so Cloudflare rebuilt every page from
+# last autumn's stock and the 'build' check on GitHub failed after every publish.
+PUBLISHED=( '*.html' '*.txt' sitemap.xml assets images edge data content vendors/govinda/data )
 
 # `git add` first, and not only because of modified files: build-images writes NEW
 # derivatives every time a listing gains a photo, and build-shop can write a page that did
