@@ -17,6 +17,9 @@
 // Claude never translates Govinda (owner, 25 Dec 2026): DeepL or their Czech original, else English.
 // Czech for Govinda pieces is their own original text, taken from translations.json.
 //
+// Before anything is sent, a DeepL text of the same English already held in
+// data/i18n/<lang>.json (translate.mjs) is copied in, over a Claude text too: never pay twice.
+//
 // Source: wardrobe/desc/<id>.txt, written by build-shop.mjs (run that first).
 // Store:  data/i18n/desc/<lang>.json  {id: {src: hash-of-English, text}}  — committed.
 // Output: wardrobe/desc/<lang>/<id>.txt, which shop.js fetches on pages in that language.
@@ -160,6 +163,27 @@ for (const [id, en] of english)
   if (id.startsWith("govinda-") && !current("cs", id) && originals.has(tidy(en))) put("cs", id, originals.get(tidy(en)), "govinda-original");
 
 const items = new Map(json(path.join(ROOT, "data/catalog.json")).items.map((x) => [String(x.id), x]));
+
+// translate.mjs has often bought the full description of a Vinted piece already, live or since
+// sold. Entries with `via` did not come from DeepL. The two hashes differ because the text here
+// has its line breaks flattened, so the English is compared both ways.
+const flat = (t) => t.replace(/\s+/g, " ").trim();
+const pieces = new Map([...json(path.join(ROOT, "data/archive.json"), { items: [] }).items.map((x) => [String(x.id), x]), ...items]);
+for (const lang of ONLY) {
+  const bought = json(path.join(ROOT, `data/i18n/${lang}.json`), {}).entries ?? {};
+  let n = 0;
+  for (const [id, en] of english) {
+    const raw = pieces.get(id)?.description, b = bought[`item.${id}.description`];
+    if (!raw || !b || b.via || b.src !== hash(raw) || flat(raw) !== en) continue;
+    if (current(lang, id) && stores.get(lang)[id].via !== VIA) continue;
+    const text = clean(en, flat(b.text));
+    if (validate(en, text, lang)) continue;
+    put(lang, id, text);
+    n++;
+  }
+  if (n) console.log(`${lang}: ${n} already bought from DeepL, reused`);
+}
+
 const rank = (id) => govinda(id) ? 3 : !/^\d+$/.test(id) ? 0 : items.has(id) && !items.get(id).sold ? 1 : 2;
 const queue = ONLY.flatMap((lang) => [...english.keys()].filter((id) => !current(lang, id)).map((id) => ({ lang, id, rank: rank(id), n: english.get(id).length })))
   .sort((a, b) => a.rank - b.rank || ONLY.indexOf(a.lang) - ONLY.indexOf(b.lang));
