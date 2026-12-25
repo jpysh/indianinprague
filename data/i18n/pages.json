@@ -1,41 +1,41 @@
 {
   "_comment": "Written by build-i18n.mjs. Derived — safe to delete.",
-  "generated": "2026-12-25T19:29:00.674Z",
+  "generated": "2026-12-25T19:42:32.632Z",
   "report": {
     "ru": {
-      "pages": 154,
-      "noindexed": 2,
-      "totalMissing": 86
+      "pages": 156,
+      "noindexed": 0,
+      "totalMissing": 0
     },
     "fr": {
-      "pages": 154,
-      "noindexed": 4,
-      "totalMissing": 232
+      "pages": 156,
+      "noindexed": 0,
+      "totalMissing": 0
     },
     "de": {
-      "pages": 154,
-      "noindexed": 19,
-      "totalMissing": 2145
+      "pages": 156,
+      "noindexed": 0,
+      "totalMissing": 0
     },
     "it": {
-      "pages": 154,
-      "noindexed": 19,
-      "totalMissing": 2145
+      "pages": 156,
+      "noindexed": 0,
+      "totalMissing": 0
     },
     "es": {
-      "pages": 154,
-      "noindexed": 19,
-      "totalMissing": 2145
+      "pages": 156,
+      "noindexed": 0,
+      "totalMissing": 0
     },
     "pl": {
-      "pages": 154,
-      "noindexed": 19,
-      "totalMissing": 2145
+      "pages": 156,
+      "noindexed": 0,
+      "totalMissing": 0
     },
     "cs": {
-      "pages": 154,
-      "noindexed": 19,
-      "totalMissing": 2153
+      "pages": 156,
+      "noindexed": 0,
+      "totalMissing": 0
     }
   }
 }
