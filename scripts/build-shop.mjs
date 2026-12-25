@@ -29,7 +29,7 @@
 
 import { readFile, writeFile, rm, mkdir, readdir } from "node:fs/promises";
 import { vendorItems } from "./vendor-items.mjs";
-import { alwaysOn } from "./always-on.mjs";
+import { alwaysOn, onToteShelf } from "./always-on.mjs";
 import { productNode, itemSlug } from "./product-node.mjs";
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
@@ -65,7 +65,7 @@ const CATEGORIES = [
     sub: "quilted cotton · handmade",
     noun: "quilted tote bags",
     title: "Quilted Cotton Tote Bags, Handmade in India",
-    h1: ["Quilted", "tote bags"],
+    h1: ["", "Quilted tote bags"],
     lead: "Large cotton totes, block printed and quilted by hand in Rajasthan. Order on WhatsApp: I ship across Europe and confirm the postage before you pay.",
     expo: ["TOTE BAGS", "most loved", "handmade · quilted cotton"],
   },
@@ -1017,7 +1017,8 @@ async function main() {
   // The always-on bags replace every Vinted listing of the same prints, sold or live.
   const { items: totes, replaces } = alwaysOn(ROOT);
   const shown = (i) => !i.hidden && !replaces.has(String(i.id));
-  const sold = archive.filter(shown);
+  const shelved = (i) => (onToteShelf(i) ? { ...i, category: "Tote Bags" } : i);
+  const sold = archive.filter(shown).map(shelved);
 
   // Vendor stock joins the closet here and nowhere earlier: data/catalog.json stays purely
   // Vinted, so sync-vinted.mjs can keep rewriting it wholesale without touching any of this.
@@ -1031,7 +1032,7 @@ async function main() {
     ...i,
     subcategory: i.subcategory || (i.crumbs?.length ? i.crumbs[i.crumbs.length - 1].name : ""),
   });
-  const available = [...totes, ...catalog.items.filter(shown).map(withSub), ...vendor];
+  const available = [...totes, ...catalog.items.filter(shown).map(withSub).map(shelved), ...vendor];
 
   // The shared clock. One line per item: id -> the date this build first saw it.
   //
@@ -1530,20 +1531,32 @@ async function main() {
     `<span class="tcz">${available.length} pieces for sale${sold.length ? ` · ${sold.length} sold` : ""}</span>` +
     `<span class="more">Open the wardrobe →</span></div></a>`;
 
-  // The tote banner, above the hero: a collage of the covers over a solid text panel (never
-  // text on a photo, DESIGN.md §6). Six covers on a phone, all of them on a wide screen.
-  indexHtml = replaceRegion(indexHtml, "SHOP:TOTES",
-    `<a class="totes" href="/wardrobe/tote-bags">` +
-    `<div class="totes-pics" aria-hidden="true">` +
-    totes.map((t, i) => {
-      const e = manifest[t.photo];
-      const q = e.v ? `?v=${e.v}` : "";
-      return `<img src="/${e.variants[0].webp}${q}" alt="" width="${e.variants[0].w}" height="${e.variants[0].h}"` +
-        ` ${i < 6 ? (i ? "" : 'fetchpriority="high" ') : 'loading="lazy" '}decoding="async">`;
-    }).join("") +
-    `</div><div class="totes-text"><div class="wrap"><p class="eyebrow">Most loved</p>` +
-    `<h2>Quilted tote bags</h2><p>Block printed and quilted by hand in Rajasthan.</p>` +
-    `<span class="btn saf">See all ${totes.length} prints →</span></div></div></a>`, "index.html");
+  // The homepage hero is the totes: every print, each photo linking to its own card. Phones
+  // show the first six.
+  const pics = totes.map((t, i) => {
+    const e = manifest[t.photo];
+    const q = e.v ? `?v=${e.v}` : "";
+    const srcset = e.variants.map((v) => `/${v.webp}${q} ${v.w}w`).join(", ");
+    return `<a href="/wardrobe/tote-bags#${itemSlug(t)}"><img src="/${e.variants[0].webp}${q}" srcset="${srcset}"` +
+      ` sizes="(min-width:801px) 15vw, 34vw" alt="${esc(t.title)}" width="${e.variants[0].w}" height="${e.variants[0].h}"` +
+      ` ${i ? "" : 'fetchpriority="high" '}decoding="async"></a>`;
+  }).join("\n    ");
+  indexHtml = replaceRegion(indexHtml, "SHOP:TOTES", `<div class="hero">
+  <div class="hero-pics">
+    ${pics}
+  </div>
+  <div class="hero-text">
+    <p class="eyebrow">Most loved</p>
+    <h1>Quilted tote bags</h1>
+    <p class="sub">Block printed and quilted by hand in Rajasthan.</p>
+    <a class="btn saf" href="/wardrobe/tote-bags">See all ${totes.length} bags →</a>
+    <form class="hero-search" action="/wardrobe" method="get" role="search">
+      <label class="vh" for="hero-q">Search the wardrobe</label>
+      <input type="search" id="hero-q" name="q" placeholder="Incense, japa beads, soap…" autocomplete="off" enterkeyhint="search">
+      <button class="btn" type="submit">Search</button>
+    </form>
+  </div>
+</div>`, "index.html");
 
   await writeFile(indexPath, replaceRegion(
     indexHtml, "SHOP:GRID", `<div class="tiles">\n    ${tiles}\n    ${allTile}\n  </div>`, "index.html"));

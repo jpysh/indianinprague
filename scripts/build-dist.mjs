@@ -430,6 +430,7 @@ for (const f of ["wardrobe.cards", "wardrobe/books.cards", "wardrobe/meditation.
   const twice = [...replaces].filter((id) => cards.includes(`-${id}"`));
   if (twice.length) throw new Error("Vinted listings shown beside their always-on tote: " + twice.join(", "));
   const first = [...cards.matchAll(/<div class="piece[^>]*? id="([^"]+)"/g)].slice(0, items.filter((i) => i.inStock).length);
+  if (/ id="[^"]*\btote\b/.test(await readFile(path.join(DIST, "wardrobe/fashion.cards"), "utf8"))) throw new Error("a tote is on the Fashion shelf; it belongs on Tote Bags only");
   if (first.some((m) => !m[1].includes("-tote-"))) throw new Error("the wardrobe does not open with the always-on totes");
 }
 

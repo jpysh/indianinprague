@@ -42,3 +42,9 @@ export function alwaysOn(root) {
   })).sort((a, b) => b.favourites - a.favourites);
   return { items, replaces: new Set(cfg.bags.flatMap((b) => b.vinted)) };
 }
+
+// Any other tote from Vinted, sold ones included, sits on the tote shelf and not in Fashion
+// (owner, 25 Dec 2026). Its stored category stays "Fashion": the sync owns that field.
+export const onToteShelf = (i) =>
+  i.category === "Tote Bags" ||
+  (i.category === "Fashion" && !i.vendor && (i.vintedCategory === "Women Tote bags" || /\btote\b/i.test(i.title || "")));

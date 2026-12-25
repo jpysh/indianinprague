@@ -65,6 +65,7 @@
 .tile-all .tbody{padding:18px 14px;gap:6px;justify-content:center}
 .tile-all h3{font-size:var(--fs-m);color:var(--magenta)}
 .tile-all .more{
+  overflow-wrap:anywhere;hyphens:auto;
   margin-top:8px;font-size:var(--fs-2xs);letter-spacing:.06em;text-transform:uppercase;color:var(--saffron);
 }
 
@@ -77,66 +78,35 @@
   .tile:hover{transform:none}
 }
 
-/* ---------- tote banner ---------- */
-
-/* One link: the whole banner goes to the totes. Photos carry no text; the words sit on their
-   own solid ground below them (DESIGN.md §6). */
-.totes{display:block;color:var(--bone);background:var(--void-2);border-bottom:1px solid rgba(var(--shade),.2)}
-.totes-pics{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
-.totes-pics img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 70%}
-.totes-pics img:nth-child(n+7){display:none}
-.totes-text{padding-block:20px 24px}
-.totes h2{font-size:clamp(1.75rem,1rem + 3.4vw,3.25rem);line-height:1.15;font-weight:600;margin:4px 0 6px}
-.totes .eyebrow{color:var(--magenta)}
-.totes .btn{margin-top:16px}
-.totes:focus-visible{outline:3px solid var(--magenta);outline-offset:-3px}
-@media (min-width:801px){
-  .totes-pics{grid-template-columns:repeat(11,1fr)}
-  .totes-pics img{aspect-ratio:2/5}
-  .totes-pics img:nth-child(n+7){display:block}
-}
-
 /* ---------- hero ---------- */
 
-.hero{position:relative;border-bottom:1px solid rgba(var(--shade),.22);overflow:hidden}
-
-.hero-bg{
-  position:absolute;inset:0;z-index:0;
-  background:
-    radial-gradient(60% 80% at 12% 20%, rgba(155,59,119,.20), transparent 55%),
-    radial-gradient(55% 70% at 88% 15%, rgba(232,169,60,.28), transparent 50%),
-    radial-gradient(70% 90% at 75% 95%, rgba(200,67,46,.20), transparent 55%),
-    radial-gradient(50% 60% at 40% 70%, rgba(126,138,40,.16), transparent 55%),
-    var(--void);
-}
-.hero-bg::after{
-  content:"";position:absolute;inset:0;opacity:.10;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='hg'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.6' numOctaves='3'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23hg)'/%3E%3C/svg%3E");
-}
-
-/* padding-block, not the shorthand — see the note on .sec-inner in site.css.
-   `padding:52px 0 48px` cancelled .wrap`s inline gutter and put the hero hard against
-   both screen edges. */
-.hero-inner{position:relative;z-index:2;padding-block:32px 32px}
-/* line-height must stay above 1 here: the b is a highlight block whose background box is
-   taller than the em, so at 1.0 the second line's block bit into the first one's. This
-   face's background box measures 1.30em, so anything under that overlaps no matter the
-      clamp size; 1.4 leaves a clean sliver of daylight from 34px up to 86px. */
-.hero h1{font-weight:300;font-size:clamp(1.75rem,1rem + 3vw,3rem);line-height:1.4;letter-spacing:-.02em;max-width:16ch;color:#F2EFE6}
-.hero h1 b{font-weight:600;color:var(--on-fill);background:var(--fill);padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-/* Shares the heading column with the H1 above it, same reasoning as .page-head in site.css:
-   the two used to be 826px and 490px, which is a ragged edge rather than a step. */
-.hero .sub{margin-top:14px;color:var(--bone-dim);font-size:var(--fs-l);max-width:var(--head-col)}
-/* Homepage search hands off to the wardrobe's own search (?q=), so it is a plain form and
-   works with no JavaScript. 16px text stops iPhone Safari zooming in on focus. */
-.hero-search{margin-top:20px;display:flex;gap:8px;max-width:var(--head-col)}
-.hero-search input{flex:1;min-width:0;min-height:44px;padding:10px 14px;font:inherit;font-size:16px;color:var(--bone);background:transparent;border:1px solid var(--bone);border-radius:0}
+/* One hero: the always-on totes. A mosaic of every print, each photo linking to its bag, and a
+   solid text panel beside it (below it on a phone). Text never sits on a photo (DESIGN.md §6). */
+.hero{background:var(--void-2);border-bottom:1px solid rgba(var(--shade),.2)}
+.hero-pics{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.hero-pics a{position:relative;aspect-ratio:1/1}
+.hero-pics a:nth-child(n+7){display:none}
+.hero-pics img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 75%}
+.hero-pics a:focus-visible{outline:3px solid var(--saffron);outline-offset:-3px;z-index:1}
+.hero-text{padding:20px var(--gutter) 24px}
+.hero .eyebrow{color:var(--magenta)}
+.hero h1{font-weight:600;font-size:clamp(2.125rem,1.2rem + 3.6vw,4.25rem);line-height:1.08;letter-spacing:-.02em;margin:8px 0 12px;overflow-wrap:break-word;hyphens:auto}
+.hero .sub{font-size:var(--fs-l)}
+.hero-text>.btn{margin-top:20px}
+/* Hands off to the wardrobe's own search (?q=), so it is a plain form and works with no
+   JavaScript. 16px text stops iPhone Safari zooming in on focus. */
+.hero-search{margin-top:24px;display:flex;gap:8px;max-width:30rem}
+.hero-search input{flex:1;min-width:0;min-height:44px;padding:10px 14px;font:inherit;font-size:16px;color:var(--bone);background:var(--void);border:1px solid var(--bone);border-radius:0}
 .hero-search input::placeholder{color:var(--bone-dim);opacity:1}
+.hero-search .btn{background:transparent;color:var(--bone)}
+.hero-search .btn:hover{background:var(--bone);color:var(--void)}
 
-/* The decorative "PRAHA / IND MMXXVI" corner stamp was removed 17 Aug 2026 — it named the
-   city and the year, both of which the page says in words that do something. */
-
-@media (min-width:641px){
-  .hero-inner{padding-block:48px 48px}
-  .hero .sub{margin-top:16px}
+@media (min-width:801px){
+  .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(620px,calc(100svh - 150px))}
+  .hero-text{order:-1;align-self:center;padding:32px 40px 32px max(var(--gutter),calc((100vw - var(--wrap,1280px))/2 + var(--gutter)))}
+  /* Eleven prints in a 4 x 3 mosaic: the most loved one takes two rows. */
+  .hero-pics{grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(3,minmax(0,1fr))}
+  .hero-pics a{aspect-ratio:auto;min-height:150px}
+  .hero-pics a:nth-child(n+7){display:block}
+  .hero-pics a:first-child{grid-row:span 2}
 }
