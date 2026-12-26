@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T20:38:15.598Z",
-  "count": 8227,
+  "generated": "2026-12-26T06:15:11.006Z",
+  "count": 8229,
   "entries": {
     "attr.color.blue": {
       "text": "Blau",
@@ -33076,6 +33076,14 @@
     "attr.color.navy": {
       "text": "Marineblau",
       "src": "fb2fc1b3b8cc"
+    },
+    "text.0da295c7d477": {
+      "text": "1.732 Artikel zum Verkauf · 225 verkauft",
+      "src": "0da295c7d477"
+    },
+    "text.43ead7a1dea5": {
+      "text": "33 Fremdsprachen im Bücherregal.",
+      "src": "43ead7a1dea5"
     }
   }
 }

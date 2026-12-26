@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T20:50:01.787Z",
-  "count": 8223,
+  "generated": "2026-12-26T06:15:11.913Z",
+  "count": 8225,
   "entries": {
     "item.9313828257.title": {
       "text": "Háčkované kancelářské šaty",
@@ -35185,6 +35185,14 @@
       "text": "Krišna Góvinda,\"pasáček krav\", se vrací z lesa k rodičům Yašódě a Nandovi Maharáji.",
       "src": "95afd31227cc",
       "via": "govinda-cs"
+    },
+    "text.0da295c7d477": {
+      "text": "1732 kusů na prodej · 225 prodáno",
+      "src": "0da295c7d477"
+    },
+    "text.43ead7a1dea5": {
+      "text": "33 cizích jazyků v knihovně.",
+      "src": "43ead7a1dea5"
     }
   }
 }

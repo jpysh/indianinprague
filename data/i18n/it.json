@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T20:38:15.681Z",
-  "count": 8224,
+  "generated": "2026-12-26T06:15:11.193Z",
+  "count": 8226,
   "entries": {
     "attr.color.blue": {
       "text": "Blu",
@@ -33065,6 +33065,14 @@
     "attr.color.navy": {
       "text": "Blu navy",
       "src": "fb2fc1b3b8cc"
+    },
+    "text.0da295c7d477": {
+      "text": "1732 pezzi in vendita · 225 venduti",
+      "src": "0da295c7d477"
+    },
+    "text.43ead7a1dea5": {
+      "text": "33 lingue straniere nella libreria.",
+      "src": "43ead7a1dea5"
     }
   }
 }

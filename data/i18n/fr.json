@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T20:38:15.508Z",
-  "count": 8404,
+  "generated": "2026-12-26T06:15:10.793Z",
+  "count": 8406,
   "entries": {
     "attr.color.blue": {
       "text": "Bleu",
@@ -33786,6 +33786,14 @@
     "attr.color.navy": {
       "text": "Bleu marine",
       "src": "fb2fc1b3b8cc"
+    },
+    "text.0da295c7d477": {
+      "text": "1 732 pièces en vente · 225 vendues",
+      "src": "0da295c7d477"
+    },
+    "text.43ead7a1dea5": {
+      "text": "33 langues étrangères dans la bibliothèque.",
+      "src": "43ead7a1dea5"
     }
   }
 }

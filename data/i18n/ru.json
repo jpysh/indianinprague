@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T20:38:15.414Z",
-  "count": 8422,
+  "generated": "2026-12-26T06:15:10.593Z",
+  "count": 8424,
   "entries": {
     "attr.color.blue": {
       "text": "Синий",
@@ -33856,6 +33856,14 @@
     "text.405cb8c0f926": {
       "text": "Очень хорошо · Темно-синий",
       "src": "405cb8c0f926"
+    },
+    "text.0da295c7d477": {
+      "text": "1732 лота выставлены на продажу · 225 продано",
+      "src": "0da295c7d477"
+    },
+    "text.43ead7a1dea5": {
+      "text": "На книжной полке представлено 33 иностранных языка.",
+      "src": "43ead7a1dea5"
     }
   }
 }

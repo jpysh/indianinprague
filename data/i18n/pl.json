@@ -6,8 +6,8 @@
     "",
     "  src   hash of the English this was translated from; a mismatch means retranslate"
   ],
-  "generated": "2026-12-25T20:38:15.858Z",
-  "count": 8224,
+  "generated": "2026-12-26T06:15:11.693Z",
+  "count": 8226,
   "entries": {
     "attr.color.blue": {
       "text": "Niebieski",
@@ -33065,6 +33065,14 @@
     "attr.color.navy": {
       "text": "Granatowy",
       "src": "fb2fc1b3b8cc"
+    },
+    "text.0da295c7d477": {
+      "text": "1732 sztuki na sprzedaż · 225 sprzedanych",
+      "src": "0da295c7d477"
+    },
+    "text.43ead7a1dea5": {
+      "text": "33 języki obce na półce z książkami.",
+      "src": "43ead7a1dea5"
     }
   }
 }
